@@ -1,0 +1,17 @@
+{
+  "public_base": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main",
+  "patches": "patches.json",
+  "audit_mode": "warn",
+  "sources": [
+    {
+      "name": "AiCode",
+      "url": "https://raw.githubusercontent.com/jieapi/AiCode-Plugins-Store/main/index.json",
+      "package": "release"
+    },
+    {
+      "name": "Nox",
+      "url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/index.json",
+      "package": "package_url"
+    }
+  ]
+}

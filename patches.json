@@ -1,0 +1,52 @@
+{
+  "_comment": [
+    "重打包映射层：只处理上游清单不合 AiVerse 规则、且无法靠改索引解决的插件。",
+    "每次同步都会对上游新下载的包重新套补丁，所以上游发新版时会自动跟着重打包。",
+    "new_publisher 必须是小写 ASCII，且等于 new_id 的第一段（AiVerse 的硬约束）。",
+    "repository 写 store：表示改成仓库自身地址（重打包后的包确实由本仓库产出）。",
+    "retire_if_upstream_ok: 一旦上游 publisher 自己变成合法 ASCII，补丁自动失效、回到薄镜像。"
+  ],
+  "version": 1,
+  "patches": {
+    "一束挽风.header-disguise": {
+      "new_id": "yyds0399.header-disguise",
+      "new_publisher": "yyds0399",
+      "repository": "store",
+      "description_append": {
+        "default": " Repacked for AiVerse compatibility; original author is 一束挽风 on the Nox plugin store.",
+        "zh-CN": "（AiVerse 兼容重打包版，原作者：一束挽风 @ Nox 插件商店）"
+      },
+      "retire_if_upstream_ok": true
+    },
+    "一束挽风.pojia-gateway": {
+      "new_id": "yyds0399.pojia-gateway",
+      "new_publisher": "yyds0399",
+      "repository": "store",
+      "description_append": {
+        "default": " Repacked for AiVerse compatibility; original author is 一束挽风 on the Nox plugin store.",
+        "zh-CN": "（AiVerse 兼容重打包版，原作者：一束挽风 @ Nox 插件商店）"
+      },
+      "retire_if_upstream_ok": true
+    },
+    "一束挽风.turn-guard": {
+      "new_id": "yyds0399.turn-guard",
+      "new_publisher": "yyds0399",
+      "repository": "store",
+      "description_append": {
+        "default": " Repacked for AiVerse compatibility; original author is 一束挽风 on the Nox plugin store.",
+        "zh-CN": "（AiVerse 兼容重打包版，原作者：一束挽风 @ Nox 插件商店）"
+      },
+      "retire_if_upstream_ok": true
+    },
+    "一束挽风.wb-gateway": {
+      "new_id": "yyds0399.wb-gateway",
+      "new_publisher": "yyds0399",
+      "repository": "store",
+      "description_append": {
+        "default": " Repacked for AiVerse compatibility; original author is 一束挽风 on the Nox plugin store.",
+        "zh-CN": "（AiVerse 兼容重打包版，原作者：一束挽风 @ Nox 插件商店）"
+      },
+      "retire_if_upstream_ok": true
+    }
+  }
+}

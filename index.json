@@ -619,6 +619,27 @@
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/raccoon.gateway.png"
     },
     {
+      "id": "sensenova.gateway",
+      "name": {
+        "default": "SenseNova Image",
+        "zh-CN": "商汤生图"
+      },
+      "description": {
+        "default": "An image-generation-first local gateway for SenseNova (SenseTime): text-to-image and image editing on the U series. Every image is generated straight to disk and previewed in the chat first — you decide whether to upload or keep it. Multi-key pool with automatic rotation.",
+        "zh-CN": "专为 AI 生图做的商汤（SenseNova）本地网关：文生图、参考图改图，U 系列模型开箱即用。图片生成后立刻落盘并在聊天里先给你预览，你确认满意再决定上不上传、要不要保存，不满意就重生成；多 API Key 池自动轮换，掉一个不影响出图。"
+      },
+      "author": "sensenova",
+      "repository": "https://github.com/Hakusho1dhsj/wuziqi",
+      "version": "1.4.0",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "tool"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/sensenova.gateway_1.4.0.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/sensenova.gateway.png"
+    },
+    {
       "id": "wxichen.dsh-pet",
       "name": {
         "default": "DSH Pet",

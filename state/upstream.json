@@ -296,6 +296,15 @@
     "upstream_sha256": "407e878a0b93eb85329565d0ac39fcdb59546267b1f988dec22bc67e040b1980",
     "version": "1.0.3"
   },
+  "sensenova.gateway": {
+    "patched": false,
+    "sha256": "5482d754d351cab758352d53ca269eead0b182560fedbc3dad1b6966e2f68263",
+    "source": "AiCode",
+    "upstream_id": "sensenova.gateway",
+    "upstream_package_url": null,
+    "upstream_sha256": "5482d754d351cab758352d53ca269eead0b182560fedbc3dad1b6966e2f68263",
+    "version": "1.4.0"
+  },
   "wxichen.dsh-pet": {
     "patched": false,
     "sha256": "164904a038a75ce60ada7bafd2e8dd8471c3a35d7fe034353877e117e0274de5",

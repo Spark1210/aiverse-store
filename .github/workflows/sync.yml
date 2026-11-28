@@ -1,0 +1,60 @@
+name: Sync upstream plugin stores
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # 每 6 小时跟一次上游
+  workflow_dispatch:
+  # 只改工具链/配置时立即重跑；同步提交只碰 index/packages/icons/state，不会再触发，无循环。
+  push:
+    paths:
+      - "tools/**"
+      - "sources.json"
+      - "patches.json"
+      - ".github/workflows/sync.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: store-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 输出目录就是仓库根：index.json 在根、packages/ 也在根，
+      # 这样即使客户端走「列 packages/ 目录」的回退路径也能找到包。
+      - name: Sync
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 tools/sync_upstream.py \
+            --config sources.json \
+            --out . \
+            --public-base "https://raw.githubusercontent.com/${{ github.repository }}/main"
+
+      - name: Audit
+        run: |
+          if ls packages/*.zip >/dev/null 2>&1; then
+            python3 tools/audit_plugin.py --audit-mode warn packages/*.zip | tail -20
+          fi
+
+      - name: Commit
+        run: |
+          mkdir -p packages icons state
+          git config user.name "store-sync"
+          git config user.email "store-sync@users.noreply.github.com"
+          git add index.json packages icons state
+          if git diff --cached --quiet; then
+            echo "上游无变化"
+          else
+            git commit -m "chore: sync upstream $(date -u +%F)"
+            git push
+          fi

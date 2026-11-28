@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: "0 */6 * * *"   # 每 6 小时跟一次上游
   workflow_dispatch:
-  # 只改工具链/配置时立即重跑；同步提交只碰 index/packages/icons/state，不会再触发，无循环。
+  # 只改工具链/配置时立刻重跑；同步提交只碰 index/packages/icons/state，不会再触发，无循环。
   push:
     paths:
       - "tools/**"
@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: store-sync
@@ -29,22 +30,62 @@ jobs:
         with:
           python-version: "3.12"
 
+      # 先留一份上一轮的 state，用来判断本轮谁是新来的、谁是升版的。
+      - name: Snapshot previous state
+        run: |
+          git show HEAD:state/upstream.json > /tmp/state_before.json 2>/dev/null \
+            || echo '{}' > /tmp/state_before.json
+
       # 输出目录就是仓库根：index.json 在根、packages/ 也在根，
       # 这样即使客户端走「列 packages/ 目录」的回退路径也能找到包。
       - name: Sync
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          set -o pipefail
           python3 tools/sync_upstream.py \
             --config sources.json \
             --out . \
-            --public-base "https://raw.githubusercontent.com/${{ github.repository }}/main"
+            --public-base "https://raw.githubusercontent.com/${{ github.repository }}/main" \
+            2>&1 | tee /tmp/sync.log
 
       - name: Audit
         run: |
           if ls packages/*.zip >/dev/null 2>&1; then
             python3 tools/audit_plugin.py --audit-mode warn packages/*.zip | tail -20
           fi
+
+      # 每轮榜单写进 Actions 运行页顶部，不用点进日志翻。
+      - name: Summary
+        if: always()
+        run: |
+          if [ -f /tmp/sync.log ]; then
+            python3 tools/summary.py --log /tmp/sync.log --before /tmp/state_before.json \
+              --summary /tmp/summary.md --fail /tmp/fail_count || true
+            cat /tmp/summary.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      # 有插件被拒/抓不到就开 issue；已有未关闭的告警则不再重复开。
+      - name: Alert on rejects
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          n=$(cat /tmp/fail_count 2>/dev/null || echo 0)
+          if [ "${n:-0}" -eq 0 ]; then
+            echo "本轮无失败，不告警"
+            exit 0
+          fi
+          gh label create sync-alert --color B60205 --description "同步未通过的插件" >/dev/null 2>&1 || true
+          open=$(gh issue list --label sync-alert --state open --json number --jq 'length')
+          if [ "$open" -gt 0 ]; then
+            echo "已有未关闭的告警 issue（$open 个），跳过创建"
+            exit 0
+          fi
+          gh issue create \
+            --title "同步告警：${n} 个插件未通过（$(date -u +%F)）" \
+            --label sync-alert \
+            --body-file /tmp/summary.md
 
       - name: Commit
         run: |

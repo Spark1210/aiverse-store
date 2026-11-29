@@ -118,11 +118,11 @@
   },
   "dsh.purge": {
     "patched": false,
-    "sha256": "cdc19425e0ce5a5167789bf4b26ccd4f7a279eadddecb25daa1d387acd566697",
+    "sha256": "48f0508e7ecee7c4d948a4d607fcf7ba913b0eafe3465dbe6feec1f6b45cc580",
     "source": "AiCode",
     "upstream_id": "dsh.purge",
     "upstream_package_url": null,
-    "upstream_sha256": "cdc19425e0ce5a5167789bf4b26ccd4f7a279eadddecb25daa1d387acd566697",
+    "upstream_sha256": "48f0508e7ecee7c4d948a4d607fcf7ba913b0eafe3465dbe6feec1f6b45cc580",
     "version": "1.0.1"
   },
   "jieapi.backup-helper": {
@@ -253,20 +253,20 @@
   },
   "lcs.mcp-market": {
     "patched": false,
-    "sha256": "0d08d7894431dafad0aa5c13ed65163bc2796f1c8cd09991685c369ec4aa904f",
+    "sha256": "3acd9bf3c2ea5b1fb0c047f523e2d68b6893f15c7eaa93de6a7b5d383832c73e",
     "source": "AiCode",
     "upstream_id": "lcs.mcp-market",
     "upstream_package_url": null,
-    "upstream_sha256": "0d08d7894431dafad0aa5c13ed65163bc2796f1c8cd09991685c369ec4aa904f",
+    "upstream_sha256": "3acd9bf3c2ea5b1fb0c047f523e2d68b6893f15c7eaa93de6a7b5d383832c73e",
     "version": "1.0.5"
   },
   "lcs.workbuddy": {
     "patched": false,
-    "sha256": "beb9bc9ad8f47c33f5bf09999728f3d2af4a0521c914efaa273955f5122e6a7f",
+    "sha256": "07c84ed08993674c86fba7ea2a655efa6308980d58501a5682b4a9b84790cee3",
     "source": "AiCode",
     "upstream_id": "lcs.workbuddy",
     "upstream_package_url": null,
-    "upstream_sha256": "beb9bc9ad8f47c33f5bf09999728f3d2af4a0521c914efaa273955f5122e6a7f",
+    "upstream_sha256": "07c84ed08993674c86fba7ea2a655efa6308980d58501a5682b4a9b84790cee3",
     "version": "1.0.0"
   },
   "liulei92.gpt-gateway": {
@@ -289,20 +289,20 @@
   },
   "raccoon.gateway": {
     "patched": false,
-    "sha256": "407e878a0b93eb85329565d0ac39fcdb59546267b1f988dec22bc67e040b1980",
+    "sha256": "c064270a6323426eee01a8b2d9f394a05dc779ab7fd95049248a2492caa5a087",
     "source": "AiCode",
     "upstream_id": "raccoon.gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "407e878a0b93eb85329565d0ac39fcdb59546267b1f988dec22bc67e040b1980",
+    "upstream_sha256": "c064270a6323426eee01a8b2d9f394a05dc779ab7fd95049248a2492caa5a087",
     "version": "1.0.3"
   },
   "sensenova.gateway": {
     "patched": false,
-    "sha256": "5482d754d351cab758352d53ca269eead0b182560fedbc3dad1b6966e2f68263",
+    "sha256": "054d658e4e533eee2aae87b8237d03da3f24d6d8ca562864e6f18ec9aef914e4",
     "source": "AiCode",
     "upstream_id": "sensenova.gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "5482d754d351cab758352d53ca269eead0b182560fedbc3dad1b6966e2f68263",
+    "upstream_sha256": "054d658e4e533eee2aae87b8237d03da3f24d6d8ca562864e6f18ec9aef914e4",
     "version": "1.4.0"
   },
   "wxichen.dsh-pet": {

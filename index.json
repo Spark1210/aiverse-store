@@ -335,6 +335,26 @@
       "homepage": "https://github.com/jieapi/aicode-plugins"
     },
     {
+      "id": "jieapi.lm-fingerprint",
+      "name": {
+        "default": "LLM Fingerprint Detector",
+        "zh-CN": "模型指纹检测"
+      },
+      "description": {
+        "default": "Detect the language model behind an API by sampling first-instinct integers through your configured AiCode providers, then scoring them locally with the lmfpd reference bank.",
+        "zh-CN": "让已配置的模型随手写几百个整数，再用 lmfpd 参考库在本地识别 API 背后的大语言模型。"
+      },
+      "author": "jieapi",
+      "repository": "https://github.com/jieapi/aicode-plugins",
+      "version": "0.2.5",
+      "license": "MIT",
+      "tags": [
+        "tool",
+        "ui"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jieapi.lm-fingerprint_0.2.5.zip"
+    },
+    {
       "id": "jieapi.magpie-gateway",
       "name": {
         "default": "Magpie Gateway",
@@ -578,6 +598,26 @@
       "tags": [],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.gpt-gateway_1.0.1.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.gpt-gateway.png"
+    },
+    {
+      "id": "local.session-rollover",
+      "name": {
+        "zh-CN": "会话自动续接",
+        "default": "Session Rollover"
+      },
+      "description": {
+        "zh-CN": "检测供应商会话轮数上限错误，自动创建新会话并发送任务交接记录继续执行。不会调用摘要模型；失败状态和防重复记录保存在插件数据区。",
+        "default": "Creates a new chat and sends a local handoff when a provider conversation turn limit stops the main session. No summarization model is used."
+      },
+      "author": "local",
+      "repository": "https://github.com/chenjing1855/session-rollover-plugin",
+      "version": "1.0.2",
+      "license": "MIT",
+      "tags": [
+        "integration"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/local.session-rollover_1.0.2.zip",
+      "homepage": "https://github.com/chenjing1855/session-rollover-plugin"
     },
     {
       "id": "moss.armor-deepseek",

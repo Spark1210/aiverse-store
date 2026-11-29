@@ -161,6 +161,15 @@
     "upstream_sha256": "a58cf62a555bbdfc9242018452a154788626de308c638cefa94919d6161a014c",
     "version": "0.1.0"
   },
+  "jieapi.lm-fingerprint": {
+    "patched": false,
+    "sha256": "cde94d9c1dd8673078df8c24a66c3d0d2a58e9c62730c32d5b1cafb721cdb293",
+    "source": "AiCode",
+    "upstream_id": "jieapi.lm-fingerprint",
+    "upstream_package_url": null,
+    "upstream_sha256": "cde94d9c1dd8673078df8c24a66c3d0d2a58e9c62730c32d5b1cafb721cdb293",
+    "version": "0.2.5"
+  },
   "jieapi.magpie-gateway": {
     "patched": false,
     "sha256": "e1bdf35d0068e4e3a1d856bce986bc6edf67c37ea12ef3f6e46e383809a0e467",
@@ -277,6 +286,15 @@
     "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/liulei92.gpt-gateway_1.0.1.zip",
     "upstream_sha256": "7308656e76d618ee49ae3fcd83971915cf0c3b19bcc6ed019bcaf7dad32d003b",
     "version": "1.0.1"
+  },
+  "local.session-rollover": {
+    "patched": false,
+    "sha256": "bbbcb49dbe3828d2df46be397a4d829e7faa2b45e39bace2a43524fbc09a4a4f",
+    "source": "AiCode",
+    "upstream_id": "local.session-rollover",
+    "upstream_package_url": null,
+    "upstream_sha256": "bbbcb49dbe3828d2df46be397a4d829e7faa2b45e39bace2a43524fbc09a4a4f",
+    "version": "1.0.2"
   },
   "moss.armor-deepseek": {
     "patched": false,

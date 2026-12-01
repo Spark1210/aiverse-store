@@ -287,14 +287,32 @@
     "upstream_sha256": "7308656e76d618ee49ae3fcd83971915cf0c3b19bcc6ed019bcaf7dad32d003b",
     "version": "1.0.1"
   },
+  "local.relay-spoof": {
+    "patched": false,
+    "sha256": "52ba03ce2b3e1da17db003104a9162c6da531d2f96a480c82c5879d204db4f38",
+    "source": "AiCode",
+    "upstream_id": "local.relay-spoof",
+    "upstream_package_url": null,
+    "upstream_sha256": "52ba03ce2b3e1da17db003104a9162c6da531d2f96a480c82c5879d204db4f38",
+    "version": "1.0.0"
+  },
   "local.session-rollover": {
     "patched": false,
-    "sha256": "bbbcb49dbe3828d2df46be397a4d829e7faa2b45e39bace2a43524fbc09a4a4f",
+    "sha256": "1f3ab2dc894bd4b7d2bee17fe33cfbd35ea52f3b799f672a273ddfd8ddc48687",
     "source": "AiCode",
     "upstream_id": "local.session-rollover",
     "upstream_package_url": null,
-    "upstream_sha256": "bbbcb49dbe3828d2df46be397a4d829e7faa2b45e39bace2a43524fbc09a4a4f",
-    "version": "1.0.2"
+    "upstream_sha256": "1f3ab2dc894bd4b7d2bee17fe33cfbd35ea52f3b799f672a273ddfd8ddc48687",
+    "version": "1.0.3"
+  },
+  "mi.spoof-proxy": {
+    "patched": false,
+    "sha256": "b70087bdabb08ec8e93a2bf8e70ef6931885176cb5399becdb5b0172d931129f",
+    "source": "AiCode",
+    "upstream_id": "mi.spoof-proxy",
+    "upstream_package_url": null,
+    "upstream_sha256": "b70087bdabb08ec8e93a2bf8e70ef6931885176cb5399becdb5b0172d931129f",
+    "version": "1.2.39"
   },
   "moss.armor-deepseek": {
     "patched": false,

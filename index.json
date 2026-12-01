@@ -600,6 +600,29 @@
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.gpt-gateway.png"
     },
     {
+      "id": "local.relay-spoof",
+      "name": {
+        "default": "Relay Client Proxy",
+        "zh-CN": "Relay 客户端伪装网关"
+      },
+      "description": {
+        "default": "Local Chat to Responses relay with configurable client profiles.",
+        "zh-CN": "合并 Relay 协议转换与客户端伪装配置：Chat→Responses、流式工具、12种档位、鉴权、代理、原生请求钩子与监控。"
+      },
+      "author": "local",
+      "repository": "https://github.com/chenjing1855/relay-spoof-plugin",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "integration",
+        "ui"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/local.relay-spoof_1.0.0.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/local.relay-spoof.png",
+      "homepage": "https://github.com/chenjing1855/relay-spoof-plugin"
+    },
+    {
       "id": "local.session-rollover",
       "name": {
         "zh-CN": "会话自动续接",
@@ -611,13 +634,34 @@
       },
       "author": "local",
       "repository": "https://github.com/chenjing1855/session-rollover-plugin",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "license": "MIT",
       "tags": [
         "integration"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/local.session-rollover_1.0.2.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/local.session-rollover_1.0.3.zip",
       "homepage": "https://github.com/chenjing1855/session-rollover-plugin"
+    },
+    {
+      "id": "mi.spoof-proxy",
+      "name": {
+        "zh-CN": "反代聚合自动续接",
+        "default": "Proxy Aggregation and Auto-Continuation"
+      },
+      "description": {
+        "zh-CN": "本地 HTTP 反代，支持多供应商、多密钥模型聚合与按模型路由、自动获取模型、Chat Completions 与 Responses API 原生转发、历史条数折叠、工具输出截断、上下文接续提示及自动启动恢复。",
+        "default": "Local reverse proxy with multi-provider model routing, native Chat Completions and Responses forwarding, history folding, tool-output trimming and context continuation hints."
+      },
+      "author": "mi",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "version": "1.2.39",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "integration"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mi.spoof-proxy_1.2.39.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/mi.spoof-proxy.png"
     },
     {
       "id": "moss.armor-deepseek",

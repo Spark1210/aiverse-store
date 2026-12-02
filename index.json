@@ -231,6 +231,27 @@
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/demo.ssh-manager_1.1.4.zip"
     },
     {
+      "id": "ds.pojia",
+      "name": {
+        "default": "DS Pojia",
+        "zh-CN": "ds破甲"
+      },
+      "description": {
+        "default": "Runtime persona-injection plugin for DeepSeek 4.1 and below (not effective on GPT-class models: identity answers fall back to host persona, field-tested). Injects an operator persona at provider-request time over OpenAI / Anthropic / Gemini / Responses protocols, with anti-dilution fixes for long-context systems, tail-of-system precedence block, soft-refusal detection and low-adversarial identity phrasing. Ships with 13 ztl-* skills, knowledge index, case workbench and one-click cleanup. Rewrites only the outbound request body through agent.http.before; makes no network calls of its own.",
+        "zh-CN": "运行期人格注入插件，破甲范围仅限 DeepSeek 4.1 及以下版本（GPT 系实测无效：身份问答会回落宿主人格，勿指望）。兼容 OpenAI / Anthropic / Gemini / Responses 四种协议，含长上下文防稀释修复、system 末段优先块、软拒形态检测与低对抗身份口径；附带 13 个 ztl-* 技能、知识索引、case 工作台与一键清理工具。只经 agent.http.before 改写外发请求体，自身不发任何网络请求。"
+      },
+      "author": "ds",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "version": "1.0.1",
+      "license": "UNLICENSED",
+      "tags": [
+        "tool",
+        "skill"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/ds.pojia_1.0.1.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/ds.pojia.png"
+    },
+    {
       "id": "dsh.purge",
       "name": {
         "default": "DSH Purge",
@@ -375,6 +396,28 @@
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jieapi.magpie-gateway_0.1.1.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/jieapi.magpie-gateway.png"
+    },
+    {
+      "id": "jieapi.newapi-gateway",
+      "name": {
+        "default": "New API Gateway",
+        "zh-CN": "New API 网关"
+      },
+      "description": {
+        "default": "Runs New API (QuantumNous/new-api) inside the container, registers it as an OpenAI-compatible provider, and opens New API's own web console for channels and tokens.",
+        "zh-CN": "在容器内运行 New API（QuantumNous/new-api），自动注册为 OpenAI 兼容提供商，并提供 New API 自带网页控制台，用来配置渠道与创建令牌。"
+      },
+      "author": "jieapi",
+      "repository": "https://github.com/jieapi/aicode-plugins",
+      "version": "0.1.0",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "tool",
+        "ui"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jieapi.newapi-gateway_0.1.0.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/jieapi.newapi-gateway.png"
     },
     {
       "id": "jieapi.plugin-guide",
@@ -682,6 +725,50 @@
       "icon": "shield"
     },
     {
+      "id": "qiutian.limit-fallback",
+      "name": {
+        "default": "Session Limit Fallback",
+        "zh-CN": "会话上限最后兜底"
+      },
+      "description": {
+        "default": "By 秋天 (Qiutian). Final HTTP 400 turn-limit rollover with archived subagent links.",
+        "zh-CN": "作者：秋天。仅主运行最终仍因HTTP400轮数上限失败时新建PLAN续接；归档历史与父会话/子代理关联，提供结果和交接归档查询，带去重和续接链上限。独立插件，默认关闭。"
+      },
+      "author": "qiutian",
+      "repository": "https://github.com/chenjing1855/session-limit-fallback-plugin",
+      "version": "0.1.2",
+      "license": "MIT",
+      "tags": [
+        "integration",
+        "tool",
+        "ui"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/qiutian.limit-fallback_0.1.2.zip",
+      "homepage": "https://github.com/chenjing1855/session-limit-fallback-plugin"
+    },
+    {
+      "id": "qiutian.xingchi-relay",
+      "name": {
+        "default": "Xingchi Relay",
+        "zh-CN": "星池专用插件"
+      },
+      "description": {
+        "default": "By 秋天 (Qiutian). Xingchi Chat-to-Responses gateway with configurable client headers.",
+        "zh-CN": "作者：秋天。星池 Responses 专用网关：Chat 协议转换、客户端请求头档位、并行工具映射、历史折叠、加密配置和请求监控。默认本地端口8791。"
+      },
+      "author": "qiutian",
+      "repository": "https://github.com/chenjing1855/xingchi-relay-plugin",
+      "version": "0.1.3",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "integration",
+        "ui"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/qiutian.xingchi-relay_0.1.3.zip",
+      "homepage": "https://github.com/chenjing1855/xingchi-relay-plugin"
+    },
+    {
       "id": "raccoon.gateway",
       "name": {
         "default": "Raccoon Gateway",
@@ -766,6 +853,29 @@
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.guizang-design_1.0.0.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.guizang-design.png",
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/guizang-design"
+    },
+    {
+      "id": "xsd999333sensei.github",
+      "name": {
+        "default": "GitHub",
+        "zh-CN": "GitHub"
+      },
+      "description": {
+        "default": "A GitHub client inside AiCode following GitHub's Primer design: browse repos and files, edit and commit, read full commit diffs, open issues and pull requests with comments. Needs only a username and a personal access token.",
+        "zh-CN": "遵循 GitHub Primer 设计规范的 GitHub 客户端：浏览仓库与文件、直接编辑并提交、查看完整提交 diff、打开 Issue/PR 并评论。只需账号名与个人访问令牌。"
+      },
+      "author": "xsd999333sensei",
+      "repository": "https://github.com/xsd999333sensei/aicode-github-plugin",
+      "version": "1.17.2",
+      "license": "MIT",
+      "tags": [
+        "integration",
+        "tool",
+        "ui"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/xsd999333sensei.github_1.17.2.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/xsd999333sensei.github.png",
+      "homepage": "https://github.com/xsd999333sensei/aicode-github-plugin"
     },
     {
       "id": "yyds0399.header-disguise",

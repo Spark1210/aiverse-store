@@ -356,6 +356,28 @@
       "homepage": "https://github.com/jieapi/aicode-plugins"
     },
     {
+      "id": "jieapi.kilo-gateway",
+      "name": {
+        "default": "Kilo Gateway",
+        "zh-CN": "Kilo 网关"
+      },
+      "description": {
+        "default": "Connects Kilo AI Gateway (ai-gateway.kilo.ai) as an OpenAI-compatible provider, scans free models on startup and registers them automatically.",
+        "zh-CN": "把 Kilo AI Gateway（ai-gateway.kilo.ai）接入为 OpenAI 兼容提供商，插件启动时扫描免费模型并自动注册。免费模型可匿名使用，填写 Kilo API Key 后走账号额度。"
+      },
+      "author": "jieapi",
+      "repository": "https://github.com/jieapi/aicode-plugins",
+      "version": "0.1.0",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "integration"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jieapi.kilo-gateway_0.1.0.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/jieapi.kilo-gateway.png",
+      "homepage": "https://github.com/jieapi/aicode-plugins"
+    },
+    {
       "id": "jieapi.lm-fingerprint",
       "name": {
         "default": "LLM Fingerprint Detector",
@@ -707,6 +729,28 @@
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/mi.spoof-proxy.png"
     },
     {
+      "id": "mo-557.aicode-fairy-pet",
+      "name": {
+        "default": "Fairy Pet",
+        "zh-CN": "Fairy 桌宠"
+      },
+      "description": {
+        "default": "A floating fairy pet for AiCode: a hand-drawn eye that blinks, glances around, sleeps when idle and turns drowsy with a scan light while AI works. It shows run status in a bubble, reacts to taps and drags with edge snapping and fling inertia, and supports five palettes, size and motion tweaks, an editable line library and AI tools.",
+        "zh-CN": "AiCode 悬浮桌宠：手绘眼睛会眨眼、张望，闲置时入睡，AI 工作时半睁眼并带扫描光；气泡显示思考、工具调用、重试与完成状态，支持点击互动、拖动贴边与惯性甩出，以及五套配色、尺寸与浮动调节、可编辑台词库和 AI 工具控制。"
+      },
+      "author": "mo-557",
+      "repository": "https://github.com/mo-557520/aicode-fairy-pet",
+      "version": "0.12.7",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "tool"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mo-557.aicode-fairy-pet_0.12.7.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/mo-557.aicode-fairy-pet.png",
+      "homepage": "https://github.com/mo-557520/aicode-fairy-pet"
+    },
+    {
       "id": "moss.armor-deepseek",
       "name": {
         "default": "Armor Console (DeepSeek v2.4)",
@@ -817,25 +861,25 @@
         "zh-CN": "AiCode 桌宠"
       },
       "description": {
-        "default": "A floating desktop pet adapted from dsh-pet for AiCode. It plays transparent animations, reacts to AiCode runs, speaks lines generated from a persona, and can be controlled by AI tools.",
-        "zh-CN": "将 dsh-pet 适配到 AiCode 的悬浮桌宠：播放透明动画、响应 AiCode 运行状态、按人设生成台词，并支持 AI 工具控制与摸头喂食互动。"
+        "default": "A floating desktop pet for AiCode with canvas-rendered alpha animations. Follows your agent's activity with mood, sleep, and 106 animations (15 bundled, the rest downloadable). Speech is voiced through your configured TTS.",
+        "zh-CN": "AiCode 悬浮桌宠：canvas 逐帧渲染透明动画，跟随 AI 运行状态联动心情与睡眠，共 106 个动作（内置 15 个，其余按需下载）。台词通过已配置的 TTS 以语音播出。"
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "0.10.0",
+      "version": "1.0.1",
       "license": "MIT",
       "tags": [
         "ui",
         "other"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.dsh-pet_0.10.0.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.dsh-pet_1.0.1.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.dsh-pet.png"
     },
     {
       "id": "wxichen.guizang-design",
       "name": {
-        "default": "Guizang Design",
-        "zh-CN": "歸藏设计"
+        "default": "Design Studio",
+        "zh-CN": "设计工坊"
       },
       "description": {
         "default": "Port of the guizang-design DSH plugin: web decks, social cards, page layout, de-AI editing and a voice profile, sharing one design system, plus a work library that keeps every piece you deliver.",
@@ -843,39 +887,16 @@
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "1.0.0",
+      "version": "1.1.2",
       "license": "AGPL-3.0",
       "tags": [
         "skill",
         "ui",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.guizang-design_1.0.0.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.guizang-design_1.1.2.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.guizang-design.png",
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/guizang-design"
-    },
-    {
-      "id": "xsd999333sensei.github",
-      "name": {
-        "default": "GitHub",
-        "zh-CN": "GitHub"
-      },
-      "description": {
-        "default": "A GitHub client inside AiCode following GitHub's Primer design: browse repos and files, edit and commit, read full commit diffs, open issues and pull requests with comments. Needs only a username and a personal access token.",
-        "zh-CN": "遵循 GitHub Primer 设计规范的 GitHub 客户端：浏览仓库与文件、直接编辑并提交、查看完整提交 diff、打开 Issue/PR 并评论。只需账号名与个人访问令牌。"
-      },
-      "author": "xsd999333sensei",
-      "repository": "https://github.com/xsd999333sensei/aicode-github-plugin",
-      "version": "1.17.2",
-      "license": "MIT",
-      "tags": [
-        "integration",
-        "tool",
-        "ui"
-      ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/xsd999333sensei.github_1.17.2.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/xsd999333sensei.github.png",
-      "homepage": "https://github.com/xsd999333sensei/aicode-github-plugin"
     },
     {
       "id": "yyds0399.header-disguise",

@@ -797,19 +797,19 @@
         "zh-CN": "星池专用插件"
       },
       "description": {
-        "default": "By 秋天 (Qiutian). Xingchi Chat-to-Responses gateway with configurable client headers.",
-        "zh-CN": "作者：秋天。星池 Responses 专用网关：Chat 协议转换、客户端请求头档位、并行工具映射、历史折叠、加密配置和请求监控。默认本地端口8791。"
+        "default": "By 秋天 (Qiutian). Xingchi gateway with automatic port fallback and encrypted configuration.",
+        "zh-CN": "作者：秋天。星池 Responses 专用网关：Chat 协议转换、客户端请求头档位、并行工具映射、历史折叠、加密配置和请求监控。默认端口19861，端口占用自动顺延并保存；提供商连接地址需在设置中核对。"
       },
       "author": "qiutian",
       "repository": "https://github.com/chenjing1855/xingchi-relay-plugin",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "license": "MIT",
       "tags": [
         "provider",
         "integration",
         "ui"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/qiutian.xingchi-relay_0.1.3.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/qiutian.xingchi-relay_0.1.4.zip",
       "homepage": "https://github.com/chenjing1855/xingchi-relay-plugin"
     },
     {
@@ -866,13 +866,13 @@
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "license": "MIT",
       "tags": [
         "ui",
         "other"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.dsh-pet_1.0.1.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.dsh-pet_1.1.0.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.dsh-pet.png"
     },
     {
@@ -887,14 +887,14 @@
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "1.1.2",
-      "license": "AGPL-3.0",
+      "version": "1.1.3",
+      "license": "AGPL-3.0-only",
       "tags": [
         "skill",
         "ui",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.guizang-design_1.1.2.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.guizang-design_1.1.3.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.guizang-design.png",
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/guizang-design"
     },

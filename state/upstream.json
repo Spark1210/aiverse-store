@@ -370,12 +370,12 @@
   },
   "qiutian.xingchi-relay": {
     "patched": false,
-    "sha256": "a8b6e406ef8ef777161acca21d279e1ca34de19ec083bedf012faa124d23e860",
+    "sha256": "3ad97344ea5fa3ddb52790a3112df23241344913880d94fd75213683cd1a5eb6",
     "source": "AiCode",
     "upstream_id": "qiutian.xingchi-relay",
     "upstream_package_url": null,
-    "upstream_sha256": "a8b6e406ef8ef777161acca21d279e1ca34de19ec083bedf012faa124d23e860",
-    "version": "0.1.3"
+    "upstream_sha256": "3ad97344ea5fa3ddb52790a3112df23241344913880d94fd75213683cd1a5eb6",
+    "version": "0.1.4"
   },
   "raccoon.gateway": {
     "patched": false,
@@ -397,21 +397,21 @@
   },
   "wxichen.dsh-pet": {
     "patched": false,
-    "sha256": "4dc9b79ec420d6e7107ef80fcf40c90372631244bee913f90d5c828791d6c320",
+    "sha256": "37d81334d231308214aa64980b5853430460219e9f7cef9ce7e60e0c6cd44545",
     "source": "AiCode",
     "upstream_id": "wxichen.dsh-pet",
     "upstream_package_url": null,
-    "upstream_sha256": "4dc9b79ec420d6e7107ef80fcf40c90372631244bee913f90d5c828791d6c320",
-    "version": "1.0.1"
+    "upstream_sha256": "37d81334d231308214aa64980b5853430460219e9f7cef9ce7e60e0c6cd44545",
+    "version": "1.1.0"
   },
   "wxichen.guizang-design": {
     "patched": false,
-    "sha256": "e535e8f61879141c942547907601ab557827150a2bafdd0c41d89f7e8fa7fe84",
+    "sha256": "2acd6884bb6ed5a1be9192a84a84e5e234b3d899b4b75777d3a8f6b9b0dea1d0",
     "source": "AiCode",
     "upstream_id": "wxichen.guizang-design",
     "upstream_package_url": null,
-    "upstream_sha256": "e535e8f61879141c942547907601ab557827150a2bafdd0c41d89f7e8fa7fe84",
-    "version": "1.1.2"
+    "upstream_sha256": "2acd6884bb6ed5a1be9192a84a84e5e234b3d899b4b75777d3a8f6b9b0dea1d0",
+    "version": "1.1.3"
   },
   "xsd999333sensei.github": {
     "patched": false,

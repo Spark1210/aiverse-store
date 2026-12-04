@@ -558,19 +558,19 @@
     {
       "id": "jinghan.spoof-proxy",
       "name": {
-        "default": "Client Spoof Proxy",
-        "zh-CN": "客户端伪装反代"
+        "zh-CN": "客户端伪装反代",
+        "default": "Client Spoof Proxy"
       },
       "description": {
-        "default": "Local reverse proxy that spoofs whitelisted coding clients, with multi-upstream routing by model.",
-        "zh-CN": "本地 HTTP 反代：把请求伪装成 Codex / Claude Code 等白名单客户端转发到中转站，绕开「仅支持编程客户端」的 403。支持多上游聚合，按请求 model 自动路由。"
+        "zh-CN": "本地 HTTP 反代：把请求伪装成 Codex / Claude Code 等白名单客户端转发到中转站，绕开「仅支持编程客户端」的 403。支持多上游聚合，按请求 model 自动路由。",
+        "default": "Local reverse proxy that spoofs whitelisted coding clients, with multi-upstream routing by model."
       },
       "author": "jinghan",
       "repository": "https://github.com/jinghan/spoof-proxy",
-      "version": "1.1.0",
+      "version": "1.1.3",
       "license": "MIT",
       "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jinghan.spoof-proxy_1.1.0.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jinghan.spoof-proxy_1.1.3.zip",
       "icon": "shield"
     },
     {
@@ -706,6 +706,24 @@
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/local.session-rollover_1.0.3.zip",
       "homepage": "https://github.com/chenjing1855/session-rollover-plugin"
+    },
+    {
+      "id": "magpie.gateway",
+      "name": {
+        "default": "Magpie Gateway",
+        "zh-CN": "Magpie 网关"
+      },
+      "description": {
+        "default": "Installs magpie inside the app's Linux environment, keeps its local gateway (or gateway plus web console) running, and adds a native panel for status, start mode, ports, web key and the install proxy. Installs by downloading the release binary directly, verifies its sha256, degrades gracefully when the container has no CA store, and reports exactly why an install failed.",
+        "zh-CN": "在 App 的 Linux 环境里自动安装 magpie，托管它的本地网关（或网关 + 网页控制台），并提供原生面板查看状态、启动/停止、切换启动方式、改端口与网页 key、配置安装代理。安装走直连下载 + sha256 校验，容器缺 CA 包时自动降级，失败时给出具体原因与环境自检。"
+      },
+      "author": "magpie",
+      "repository": "https://github.com/htwdwu/magpie-gateway",
+      "version": "1.4.0",
+      "license": "MIT",
+      "tags": [],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/magpie.gateway_1.4.0.zip",
+      "icon": "server"
     },
     {
       "id": "mi.spoof-proxy",
@@ -897,6 +915,28 @@
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.guizang-design_1.1.3.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.guizang-design.png",
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/guizang-design"
+    },
+    {
+      "id": "wxichen.yunget",
+      "name": {
+        "default": "YunGet Netdisk",
+        "zh-CN": "云取网盘"
+      },
+      "description": {
+        "default": "Give the AI netdisk hands: resolve share links from Quark, UC, Xunlei, 123pan, 115, 139, GuangYa, Lanzou and Baidu, download into the working environment, upload local files back, and manage the drive itself - create folders, rename, move, delete, create share links and save other people's shares. SMS-code and password logins included. Protocol layer is an independent TypeScript implementation based on YunGet (AGPL-3.0); UI follows the AiCode plugin design system.",
+        "zh-CN": "让 AI 直接操作网盘：解析夸克、UC、迅雷、123、115、139、光鸭、蓝奏云与百度的分享链接，把文件高速下载到当前环境，把本地文件上传回网盘，还能建文件夹、改名、移动、删除、建分享与转存别人的分享。支持短信验证码与账号密码登录。协议层参考 YunGet（AGPL-3.0）独立用 TypeScript 实现，界面遵循 AiCode 插件设计系统。"
+      },
+      "author": "wxichen",
+      "repository": "https://github.com/wxichen/aicode-plugins",
+      "version": "1.6.0",
+      "license": "AGPL-3.0-only",
+      "tags": [
+        "tool",
+        "integration"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.yunget_1.6.0.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.yunget.png",
+      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/yunget"
     },
     {
       "id": "yyds0399.header-disguise",

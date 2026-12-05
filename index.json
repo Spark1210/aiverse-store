@@ -79,15 +79,15 @@
         "zh-CN": "整页翻译"
       },
       "description": {
-        "default": "Translate the built-in browser's current page into Chinese. The plugin hands the task to the current AI session, which drives the browser itself.",
-        "zh-CN": "把内置浏览器当前页面翻译成中文。插件把任务派给当前工作区的 AI 会话，由 AI 用自己的浏览器工具取节点、翻译、回填。"
+        "default": "Translate the built-in browser's current page into the target language. The plugin calls the configured AI provider itself and fills translations back in place, with a bilingual (original + translation) mode.",
+        "zh-CN": "把内置浏览器当前页面翻译成目标语言。插件自己调用你配置的 AI 供应商，把译文按原文/译文对照或就地替换的方式回填到页面。"
       },
       "author": "community",
       "repository": "https://github.com/7gzgn/dsh-inpage-translator",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "license": "MIT",
       "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/community.inpage-translator_2.1.0.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/community.inpage-translator_2.2.0.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/community.inpage-translator.png"
     },
     {
@@ -747,26 +747,26 @@
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/mi.spoof-proxy.png"
     },
     {
-      "id": "mo-557.aicode-fairy-pet",
+      "id": "mo-557.aicode-miyou-pet",
       "name": {
-        "default": "Fairy Pet",
-        "zh-CN": "Fairy 桌宠"
+        "default": "Miyou Pet",
+        "zh-CN": "米游桌宠"
       },
       "description": {
-        "default": "A floating fairy pet for AiCode: a hand-drawn eye that blinks, glances around, sleeps when idle and turns drowsy with a scan light while AI works. It shows run status in a bubble, reacts to taps and drags with edge snapping and fling inertia, and supports five palettes, size and motion tweaks, an editable line library and AI tools.",
-        "zh-CN": "AiCode 悬浮桌宠：手绘眼睛会眨眼、张望，闲置时入睡，AI 工作时半睁眼并带扫描光；气泡显示思考、工具调用、重试与完成状态，支持点击互动、拖动贴边与惯性甩出，以及五套配色、尺寸与浮动调节、可编辑台词库和 AI 工具控制。"
+        "default": "A floating desktop pet for AiCode: a hand-drawn eye that blinks, glances around, sleeps when idle and turns drowsy with a scan light while AI works. The body can be Fairy or the official Paimon artwork; it shows run status in a bubble, reacts to taps and drags with edge snapping and fling inertia, and supports six palettes, size and motion tweaks, an editable line library and AI tools.",
+        "zh-CN": "米游桌宠：AiCode 悬浮桌宠，手绘眼睛会眨眼、张望，闲置时入睡，AI 工作时半睁眼并带扫描光；本体可选 Fairy 或派蒙官方立绘。气泡显示思考、工具调用、重试与完成状态，支持点击互动、拖动贴边与惯性甩出，以及六套配色、尺寸与浮动调节、可编辑台词库和 AI 工具控制。"
       },
       "author": "mo-557",
-      "repository": "https://github.com/mo-557520/aicode-fairy-pet",
-      "version": "0.12.7",
+      "repository": "https://github.com/mo-557520/aicode-miyou-pet",
+      "version": "0.13.1",
       "license": "MIT",
       "tags": [
         "ui",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mo-557.aicode-fairy-pet_0.12.7.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/mo-557.aicode-fairy-pet.png",
-      "homepage": "https://github.com/mo-557520/aicode-fairy-pet"
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mo-557.aicode-miyou-pet_0.13.1.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/mo-557.aicode-miyou-pet.png",
+      "homepage": "https://github.com/mo-557520/aicode-miyou-pet"
     },
     {
       "id": "moss.armor-deepseek",
@@ -915,6 +915,28 @@
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.guizang-design_1.1.3.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.guizang-design.png",
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/guizang-design"
+    },
+    {
+      "id": "wxichen.memory",
+      "name": {
+        "default": "Memory Manager",
+        "zh-CN": "记忆管理"
+      },
+      "description": {
+        "default": "Browse, edit, create and delete global and project memories from Settings, showing the name, description and body the AI actually reads. Writes into the memory directory even in remote SSH mode, where a plugin page normally sees only the server's filesystem.",
+        "zh-CN": "在设置里浏览、编辑、新建与删除全局和项目记忆，直接看到 AI 实际读到的名称、描述与正文。远程 SSH 模式下也能读写记忆目录，而普通插件页面在那里只能看到服务器文件系统。"
+      },
+      "author": "wxichen",
+      "repository": "https://github.com/wxichen/aicode-plugins",
+      "version": "1.0.1",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "tool"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.memory_1.0.1.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.memory.png",
+      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/memory-manager"
     },
     {
       "id": "wxichen.yunget",

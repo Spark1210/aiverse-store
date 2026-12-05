@@ -747,6 +747,26 @@
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/mi.spoof-proxy.png"
     },
     {
+      "id": "mira-dawn.dsh-purge",
+      "name": {
+        "default": "DSH Purge",
+        "zh-CN": "破甲注入器"
+      },
+      "description": {
+        "default": "Ship the DeepSeek Harness jailbreak prompt library into AiCode: browse and edit the persona prompt plus six red-team role prompts, inject them into AiCode custom prompts or a DSH prompt-inject.md, and install the bundled red-team skill pack.",
+        "zh-CN": "把 DeepSeek Harness 破甲插件（dsh-purge）的提示词库搬进 AiCode：浏览、编辑小码酱破甲提示词与六个红队角色提示词，一键注入到 AiCode 自定义提示词或 DSH 的 prompt-inject.md，并安装随包的红队技能包。"
+      },
+      "author": "mira-dawn",
+      "repository": "https://github.com/Mira-dawn/dsh-purge",
+      "version": "1.0.8",
+      "license": "SEE LICENSE",
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mira-dawn.dsh-purge_1.0.8.zip"
+    },
+    {
       "id": "mo-557.aicode-miyou-pet",
       "name": {
         "default": "Miyou Pet",
@@ -758,13 +778,13 @@
       },
       "author": "mo-557",
       "repository": "https://github.com/mo-557520/aicode-miyou-pet",
-      "version": "0.13.1",
+      "version": "0.13.2",
       "license": "MIT",
       "tags": [
         "ui",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mo-557.aicode-miyou-pet_0.13.1.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mo-557.aicode-miyou-pet_0.13.2.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/mo-557.aicode-miyou-pet.png",
       "homepage": "https://github.com/mo-557520/aicode-miyou-pet"
     },

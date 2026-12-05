@@ -350,6 +350,15 @@
     "upstream_sha256": "b70087bdabb08ec8e93a2bf8e70ef6931885176cb5399becdb5b0172d931129f",
     "version": "1.2.39"
   },
+  "mira-dawn.dsh-purge": {
+    "patched": false,
+    "sha256": "6b258eedf545b4c3c28ca680ded911a1a7f79be0b20e195a4af1be429b60412b",
+    "source": "AiCode",
+    "upstream_id": "mira-dawn.dsh-purge",
+    "upstream_package_url": null,
+    "upstream_sha256": "6b258eedf545b4c3c28ca680ded911a1a7f79be0b20e195a4af1be429b60412b",
+    "version": "1.0.8"
+  },
   "mo-557.aicode-fairy-pet": {
     "patched": false,
     "sha256": "3517e14794bc65a33829b146d233b86ae5e6b0446ffbca1bc140b3399652a944",
@@ -361,12 +370,12 @@
   },
   "mo-557.aicode-miyou-pet": {
     "patched": false,
-    "sha256": "5c30547671bedef89db2948a565eac75f384ef8bbb335e3be5f987528108c215",
+    "sha256": "5746bdca07f64592249c487f3d1fc072a3f946f42e6086f84ae5128dc3a73e74",
     "source": "AiCode",
     "upstream_id": "mo-557.aicode-miyou-pet",
     "upstream_package_url": null,
-    "upstream_sha256": "5c30547671bedef89db2948a565eac75f384ef8bbb335e3be5f987528108c215",
-    "version": "0.13.1"
+    "upstream_sha256": "5746bdca07f64592249c487f3d1fc072a3f946f42e6086f84ae5128dc3a73e74",
+    "version": "0.13.2"
   },
   "moss.armor-deepseek": {
     "patched": false,

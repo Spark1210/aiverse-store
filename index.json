@@ -778,13 +778,13 @@
       },
       "author": "mo-557",
       "repository": "https://github.com/mo-557520/aicode-miyou-pet",
-      "version": "0.13.2",
+      "version": "0.13.4",
       "license": "MIT",
       "tags": [
         "ui",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mo-557.aicode-miyou-pet_0.13.2.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mo-557.aicode-miyou-pet_0.13.4.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/mo-557.aicode-miyou-pet.png",
       "homepage": "https://github.com/mo-557520/aicode-miyou-pet"
     },
@@ -970,13 +970,13 @@
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "license": "AGPL-3.0-only",
       "tags": [
         "tool",
         "integration"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.yunget_1.6.0.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.yunget_1.6.1.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.yunget.png",
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/yunget"
     },

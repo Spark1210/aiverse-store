@@ -370,12 +370,12 @@
   },
   "mo-557.aicode-miyou-pet": {
     "patched": false,
-    "sha256": "5746bdca07f64592249c487f3d1fc072a3f946f42e6086f84ae5128dc3a73e74",
+    "sha256": "c62761be88039a268291088424e80ec5fe5eaa3f5ab270f9383e5dc90f24b925",
     "source": "AiCode",
     "upstream_id": "mo-557.aicode-miyou-pet",
     "upstream_package_url": null,
-    "upstream_sha256": "5746bdca07f64592249c487f3d1fc072a3f946f42e6086f84ae5128dc3a73e74",
-    "version": "0.13.2"
+    "upstream_sha256": "c62761be88039a268291088424e80ec5fe5eaa3f5ab270f9383e5dc90f24b925",
+    "version": "0.13.4"
   },
   "moss.armor-deepseek": {
     "patched": false,
@@ -451,12 +451,12 @@
   },
   "wxichen.yunget": {
     "patched": false,
-    "sha256": "2554c8f033a8faba5b739ebcc96123cf5acfa1e5e81a9a7b5009af015824307b",
+    "sha256": "7423597328acae9d8891f564bc7dd68fcd1cb3fe5e19a635edc0cee58504148e",
     "source": "AiCode",
     "upstream_id": "wxichen.yunget",
     "upstream_package_url": null,
-    "upstream_sha256": "2554c8f033a8faba5b739ebcc96123cf5acfa1e5e81a9a7b5009af015824307b",
-    "version": "1.6.0"
+    "upstream_sha256": "7423597328acae9d8891f564bc7dd68fcd1cb3fe5e19a635edc0cee58504148e",
+    "version": "1.6.1"
   },
   "xsd999333sensei.github": {
     "patched": false,

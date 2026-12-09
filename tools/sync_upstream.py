@@ -1,20 +1,17 @@
 #!/usr/bin/env python3
-"""把 AiCode / Nox 插件商店的 index.json 转换成 AiVerse 可直接安装的商店仓库。
+"""把 AiCode / Nox / liulei92 插件商店的 index.json 转换成 AiVerse 可直接安装的商店仓库。
 
-干的事：拉上游 index -> 解析每个插件的包（Nox: package_url；AiCode: GitHub Release 资产）
--> 按 AiVerse 的 manifest 规则静态校验 -> 必要吰重打包 -> 落地 packages/ 与 icons/ -> 重写 index.json。
+干的事：拉上游 index -> 解析每个插件的包（Release 资产或 package_url）
+-> 按 AiVerse 的 manifest 规则静态校验 -> 必要時重打包 -> 落地 packages/ 与 icons/ -> 重写 index.json。
 
 用法：
   python3 tools/sync_upstream.py --config sources.json --out dist --dry-run
-  python3 tools/sync_upstream.py --config sources.json --out dist
   GITHUB_TOKEN=xxx python3 tools/sync_upstream.py ...   # 解析 Release 资产需要 token
 
 设计要点（对应 AiVerse 客户端的硬约束）：
   1. index 的 id / author / repository / version 必须与包内 plugin.json 完全一致，
      否则安装预览会以 FIELD_INVALID / REPOSITORY_MISMATCH 拒绕。
-     => 所以「薄镜像」不改包，只补 package_url；要改包就必须连 index 一起改。
-  2. 客户端优先用 package_url 直链下载，命中就不再调 GitHub API 列 packages/ 目录，
-     顺带避开未登录 60 次/小时的限流。
+  2. 客户端优先用 package_url 直链下载，命中就不再调 GitHub API 列 packages/ 目录。
   3. 幂等：内容 sha256 没变就不落盘、不提交；上游下架的插件默认移除。
 """
 
@@ -136,7 +133,6 @@ def api_range_ok(text: str) -> bool:
     t = text.strip()
     m = re.match(r"^(\^|~|>=|=)?(\d+)\.(\d+)\.(\d+)(?:\s+[<>]=?\d+\.\d+\.\d+)?$", t)
     if not m:
-        # >=1.0.0 <2.0.0 这种双边界
         m2 = re.match(r"^>=(\d+\.\d+\.\d+)\s+<(\d+\.\d+\.\d+)$", t)
         if not m2:
             return False
@@ -201,7 +197,6 @@ def check_manifest(m: dict, host_api=HOST_API) -> tuple[list[str], list[str]]:
         errs.append(f"id 非法:{pid}")
     pub = m.get("publisher", "")
     if not isinstance(pub, str) or not PUBLISHER.match(pub):
-        # 中文发布者目前会被 AiVerse 直接拒绝（官方文档已明示）
         errs.append(f"publisher 非法（需小写 ASCII）:{pub}")
     elif mm and pid.split(".")[0] != pub:
         errs.append(f"publisher != id 首段:{pub}")
@@ -249,7 +244,6 @@ def check_manifest(m: dict, host_api=HOST_API) -> tuple[list[str], list[str]]:
             errs.append(f"slot 未知:{slot}")
         page, handler, confirm = e.get("page"), e.get("handler"), e.get("confirm")
         if slot in DATA_ONLY:
-            # 数据选项只写 id/title/icon，既没有 page 也没有 handler
             if page or handler or confirm:
                 errs.append("backup.data 只接受 id/title/icon")
         elif bool(page) == bool(handler):
@@ -359,7 +353,7 @@ TEXT_PATCH_EXT = {
 
 
 def ascii_id_ok(pid: str) -> bool:
-    """id 两段是否都已是 ASCII 小写字母开头（补丁退役判据）。"""
+    """id 两段是否都已是 ASCII 小写字母开头（补丁退役的必要条件，不是充分条件）。"""
     parts = pid.split(".")
     return len(parts) == 2 and all(re.match(r"^[a-z][a-z0-9-]{0,31}$", p) for p in parts)
 
@@ -507,8 +501,13 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
             # 补丁每次同步都对「刚下载的上游包」重新执行，所以上游发新版会自动跟着重打包。
             patched = False
             if patch:
-                if patch.get("retire_if_upstream_ok") and ascii_id_ok(manifest.get("id", "")) \
-                        and PUBLISHER.match(manifest.get("publisher", "")):
+                mid = manifest.get("id", "")
+                mpub = manifest.get("publisher", "")
+                # 退役必须同时满足：id 两段 ASCII、publisher 合法、且 publisher 等于 id 首段。
+                # 少了最后一条，像 plan.planfirst 这种 id 全 ASCII 但 publisher 与首段不符的包
+                # 会被误判成「上游已合规」，补丁被跳过，包又掉回去。
+                if patch.get("retire_if_upstream_ok") and ascii_id_ok(mid) \
+                        and PUBLISHER.match(mpub) and mid.split(".")[0] == mpub:
                     report.append({"source": name, "id": pid, "status": "INFO",
                                    "why": "上游已合规，补丁自动退役"})
                 else:
@@ -523,8 +522,6 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
             errs += arch_errs
 
             # 包是唯一事实来源：index 一律跟着包内 plugin.json 的四项走。
-            # 上游 index 的 repository / author / version 经常与包内不一致（Nox 有 12 个），
-            # 照抄上游会让 AiVerse 在预览阶段以 REPOSITORY_MISMATCH / FIELD_INVALID 拒绕安装。
             if final_id != pid and not patched:
                 errs.append(f"包内 id 与索引 id 不一致，疑似错包:{final_id}")
             mrepo = manifest.get("repository", "")
@@ -549,7 +546,7 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
                 report.append({"source": name, "id": pid, "status": "REJECT", "why": errs, "warns": warns})
                 continue
 
-            # 同一 id 可能同时出现在两个上游；不做「先到先得」，取版本最高的那份。
+            # 同一 id 可能同时出现在多个上游；不做「先到先得」，取版本最高的那份。
             prev = best.get(final_id)
             if prev and semver_key(mversion) <= semver_key(prev["version"]):
                 report.append({"source": name, "id": pid, "status": "SKIP",

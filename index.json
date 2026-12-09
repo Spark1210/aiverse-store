@@ -19,7 +19,8 @@
         "integration",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/aiverse.qq-bot_0.2.0.zip"
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/aiverse.qq-bot_0.2.0.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/aiverse.qq-bot.png"
     },
     {
       "id": "bigorange.github-mcp",
@@ -914,6 +915,25 @@
         "skill"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mira-dawn.dsh-purge_1.0.8.zip"
+    },
+    {
+      "id": "mira-dawn.planfirst",
+      "name": {
+        "default": "Plan First",
+        "zh-CN": "先问后做"
+      },
+      "description": {
+        "default": "Force every development request through plan-first workflow: propose a plan, ask clarifying questions with selectable options, and only touch files after explicit approval.",
+        "zh-CN": "把「先给方案 → 结构化反问 → 用户同意 → 才开始执行」固化为强制流程：未获批准前拦截写文件与跑命令，每轮对话自动复位批准状态。"
+      },
+      "author": "mira-dawn",
+      "repository": "https://github.com/Spark1210/aiverse-store",
+      "version": "1.1.1",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mira-dawn.planfirst_1.1.1.zip"
     },
     {
       "id": "mo-557.aicode-miyou-pet",

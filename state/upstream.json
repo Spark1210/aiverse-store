@@ -422,6 +422,15 @@
     "upstream_sha256": "6b258eedf545b4c3c28ca680ded911a1a7f79be0b20e195a4af1be429b60412b",
     "version": "1.0.8"
   },
+  "mira-dawn.planfirst": {
+    "patched": true,
+    "sha256": "6e07557bce4961152a11afb19b115eac47911c3168fa7fc931523e409ac56184",
+    "source": "AiCode",
+    "upstream_id": "plan.planfirst",
+    "upstream_package_url": null,
+    "upstream_sha256": "8551e19cf862dea10a74b1fc9588e78bd1544cb4bf087908c66abc314a7926f5",
+    "version": "1.1.1"
+  },
   "mo-557.aicode-fairy-pet": {
     "patched": false,
     "sha256": "3517e14794bc65a33829b146d233b86ae5e6b0446ffbca1bc140b3399652a944",

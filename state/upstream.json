@@ -1,4 +1,13 @@
 {
+  "aiverse.qq-bot": {
+    "patched": false,
+    "sha256": "8f8c1a9d997a534c6814e28ae182eac111630b49ec2d4307475d740a500e0eaa",
+    "source": "AiCode",
+    "upstream_id": "aiverse.qq-bot",
+    "upstream_package_url": null,
+    "upstream_sha256": "8f8c1a9d997a534c6814e28ae182eac111630b49ec2d4307475d740a500e0eaa",
+    "version": "0.2.0"
+  },
   "bigorange.github-mcp": {
     "patched": false,
     "sha256": "dc5f612f146d891551bebd82195e8a9ea6a7648e03eb2d49616d52e20cc0fcf1",
@@ -305,14 +314,68 @@
     "upstream_sha256": "07c84ed08993674c86fba7ea2a655efa6308980d58501a5682b4a9b84790cee3",
     "version": "1.0.0"
   },
+  "liulei92.clip": {
+    "patched": false,
+    "sha256": "48d36e6f078895ed92263c91e0dd272ca9ab5003ed61a4b0c5918090ce10e864",
+    "source": "liulei92",
+    "upstream_id": "liulei92.clip",
+    "upstream_package_url": null,
+    "upstream_sha256": "48d36e6f078895ed92263c91e0dd272ca9ab5003ed61a4b0c5918090ce10e864",
+    "version": "1.0.3"
+  },
+  "liulei92.dumate-gateway": {
+    "patched": false,
+    "sha256": "c74bdd8a3f49b728f989a2652db4d9addbf0d48b4a5517cb6b4d8c8ae28c7897",
+    "source": "liulei92",
+    "upstream_id": "liulei92.dumate-gateway",
+    "upstream_package_url": null,
+    "upstream_sha256": "c74bdd8a3f49b728f989a2652db4d9addbf0d48b4a5517cb6b4d8c8ae28c7897",
+    "version": "1.0.18"
+  },
   "liulei92.gpt-gateway": {
     "patched": false,
-    "sha256": "7308656e76d618ee49ae3fcd83971915cf0c3b19bcc6ed019bcaf7dad32d003b",
-    "source": "Nox",
+    "sha256": "78a211052de71b12e3620f57c9df0551a972666579a278e7a9801692f9badc73",
+    "source": "liulei92",
     "upstream_id": "liulei92.gpt-gateway",
-    "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/liulei92.gpt-gateway_1.0.1.zip",
-    "upstream_sha256": "7308656e76d618ee49ae3fcd83971915cf0c3b19bcc6ed019bcaf7dad32d003b",
-    "version": "1.0.1"
+    "upstream_package_url": null,
+    "upstream_sha256": "78a211052de71b12e3620f57c9df0551a972666579a278e7a9801692f9badc73",
+    "version": "1.0.6"
+  },
+  "liulei92.prompt-presets": {
+    "patched": false,
+    "sha256": "e039996954f1b9dbb5e072a005318a01fa3a8989b5f9a9f832f27593b9eae816",
+    "source": "liulei92",
+    "upstream_id": "liulei92.prompt-presets",
+    "upstream_package_url": null,
+    "upstream_sha256": "e039996954f1b9dbb5e072a005318a01fa3a8989b5f9a9f832f27593b9eae816",
+    "version": "0.1.11"
+  },
+  "liulei92.purge-lab": {
+    "patched": false,
+    "sha256": "bffb0d9e5ea13061c9ea9d81d4abe980542601ffdc0d7508f72243cf25658ce7",
+    "source": "liulei92",
+    "upstream_id": "liulei92.purge-lab",
+    "upstream_package_url": null,
+    "upstream_sha256": "bffb0d9e5ea13061c9ea9d81d4abe980542601ffdc0d7508f72243cf25658ce7",
+    "version": "1.2.1"
+  },
+  "liulei92.sv-parser": {
+    "patched": false,
+    "sha256": "117a7831eb6c79946976d027cc13a37fe85998caae64a9cdba12c36561bdec0c",
+    "source": "liulei92",
+    "upstream_id": "liulei92.sv-parser",
+    "upstream_package_url": null,
+    "upstream_sha256": "117a7831eb6c79946976d027cc13a37fe85998caae64a9cdba12c36561bdec0c",
+    "version": "1.0.7"
+  },
+  "liulei92.teleai-gateway": {
+    "patched": false,
+    "sha256": "aa5c04e221d3b4abe5863e491252c017a8b3584dff3e5e09fdd2cc236775394d",
+    "source": "liulei92",
+    "upstream_id": "liulei92.teleai-gateway",
+    "upstream_package_url": null,
+    "upstream_sha256": "aa5c04e221d3b4abe5863e491252c017a8b3584dff3e5e09fdd2cc236775394d",
+    "version": "1.0.2"
   },
   "local.relay-spoof": {
     "patched": false,

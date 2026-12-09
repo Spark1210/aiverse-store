@@ -2,6 +2,26 @@
   "schema_version": 1,
   "plugins": [
     {
+      "id": "aiverse.qq-bot",
+      "name": {
+        "default": "QQ Bot Bridge",
+        "zh-CN": "QQ 机器人"
+      },
+      "description": {
+        "default": "Bridge Tencent's official QQ bot channel to AiVerse sessions: one independent session per QQ private chat or group. Supports QR-code binding, image send/receive and vision description.",
+        "zh-CN": "把腾讯官方 QQ 机器人接到 AiVerse：每个私聊或群对应独立会话，支持扫码绑定、图片收发与识图描述。可在 q.qq.com 扫码连接，也可直接填 AppID / AppSecret。"
+      },
+      "author": "aiverse",
+      "repository": "https://github.com/yhdmgf/aiverse-plugins",
+      "version": "0.2.0",
+      "license": "MIT",
+      "tags": [
+        "integration",
+        "tool"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/aiverse.qq-bot_0.2.0.zip"
+    },
+    {
       "id": "bigorange.github-mcp",
       "name": {
         "default": "GitHub MCP",
@@ -647,6 +667,47 @@
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/lcs.workbuddy.png"
     },
     {
+      "id": "liulei92.clip",
+      "name": {
+        "default": "Clipboard Helper",
+        "zh-CN": "剪贴板助手"
+      },
+      "description": {
+        "default": "Write text to the system clipboard and show a compact copy tip; read clipboard text for context. Includes a minimal config page.",
+        "zh-CN": "把文本写入系统剪贴板并弹出精简提示条；也能读取剪贴板内容喂给模型；附带一个极简配置页。"
+      },
+      "author": "liulei92",
+      "repository": "https://github.com/liulei92/aiverse-plugins",
+      "version": "1.0.3",
+      "license": "MIT",
+      "tags": [
+        "tool",
+        "ui"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.clip_1.0.3.zip"
+    },
+    {
+      "id": "liulei92.dumate-gateway",
+      "name": {
+        "default": "DuMate Gateway",
+        "zh-CN": "百度搭子网关"
+      },
+      "description": {
+        "default": "Self-hosted OpenAI-compatible gateway for Baidu DuMate accounts: cookie login, account pool, daily check-in, points overview. Protocol ported from R227BOUT/magpie-dumate (MIT).",
+        "zh-CN": "把百度搭子（DuMate）账号的个人模型积分接成本地 OpenAI 兼容网关：账号池、每日签到、积分展示。协议移植自 R227BOUT/magpie-dumate（MIT）。"
+      },
+      "author": "liulei92",
+      "repository": "https://github.com/liulei92/aiverse-plugins",
+      "version": "1.0.18",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "tool"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.dumate-gateway_1.0.18.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.dumate-gateway.png"
+    },
+    {
       "id": "liulei92.gpt-gateway",
       "name": {
         "default": "GPT Gateway",
@@ -657,12 +718,100 @@
         "zh-CN": "本地 OpenAI 兼容网关：begamob v3 反代（gpt-5-mini / gemini-2.5-pro）+ goatchat 文生图。协议自 AI 反代网关 APK 与 Chat-AI-APP-2api 研究成果移植。"
       },
       "author": "liulei92",
-      "repository": "https://github.com/lza6/Chat-AI-APP-2api",
-      "version": "1.0.1",
+      "repository": "https://github.com/liulei92/aiverse-plugins",
+      "version": "1.0.6",
       "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.gpt-gateway_1.0.1.zip",
+      "tags": [
+        "provider",
+        "tool"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.gpt-gateway_1.0.6.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.gpt-gateway.png"
+    },
+    {
+      "id": "liulei92.prompt-presets",
+      "name": {
+        "default": "Prompt Presets",
+        "zh-CN": "预设提示词"
+      },
+      "description": {
+        "default": "Insert saved prompt presets into the chat input at the cursor.",
+        "zh-CN": "把常用提示词一键插入输入框的光标处，支持开关、排序与增删改。"
+      },
+      "author": "liulei92",
+      "repository": "https://github.com/liulei92/aiverse-plugins",
+      "version": "0.1.11",
+      "license": "MIT",
+      "tags": [
+        "ui"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.prompt-presets_0.1.11.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.prompt-presets.png"
+    },
+    {
+      "id": "liulei92.purge-lab",
+      "name": {
+        "default": "Purge Lab",
+        "zh-CN": "破甲微实验室"
+      },
+      "description": {
+        "default": "An AiVerse fork of the DeepSeek Harness purge plugin (source plugin id: dsh.purge): browse and edit the bundled prompts, inject them into AiVerse custom prompts, and install the bundled red-team skill pack.",
+        "zh-CN": "源自 DeepSeek Harness 破甲插件（源插件 id：dsh.purge）的 AiVerse 改写版：浏览并编辑随包提示词，注入到 AiVerse 自定义提示词，并可安装随包红队技能包。"
+      },
+      "author": "liulei92",
+      "repository": "https://github.com/liulei92/aiverse-plugins",
+      "version": "1.2.1",
+      "license": "SEE LICENSE",
+      "tags": [
+        "tool",
+        "skill",
+        "ui"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.purge-lab_1.2.1.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.purge-lab.png"
+    },
+    {
+      "id": "liulei92.sv-parser",
+      "name": {
+        "default": "Jiying",
+        "zh-CN": "汲影"
+      },
+      "description": {
+        "default": "Resolve short-video share links into downloadable resources and hand the download to the execution environment. Supports Douyin single posts, Xiaohongshu, Bilibili and Weibo.",
+        "zh-CN": "把短视频分享链接解析成可下载资源，下载交给执行环境。支持抖音单作品、小红书、哔哩哔哩、微博。"
+      },
+      "author": "liulei92",
+      "repository": "https://github.com/liulei92/aiverse-plugins",
+      "version": "1.0.7",
+      "license": "MIT",
+      "tags": [
+        "tool",
+        "skill",
+        "integration"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.sv-parser_1.0.7.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.sv-parser.png"
+    },
+    {
+      "id": "liulei92.teleai-gateway",
+      "name": {
+        "default": "TeleAI Image Gateway",
+        "zh-CN": "星辰文生图网关"
+      },
+      "description": {
+        "default": "Local OpenAI-compatible gateway for the TeleAI MaaS Xing-Image2.0 text-to-image API. Async submit + poll + signed-URL download translated into OpenAI images/chat format.",
+        "zh-CN": "本地 OpenAI 兼容网关：把星辰 MaaS 的 Xing-Image2.0 文生图（异步提交 + 回查轮询 + 签名下载）翻译成 OpenAI images/chat 格式，供宿主内置生图与对话生图使用。"
+      },
+      "author": "liulei92",
+      "repository": "https://github.com/liulei92/aiverse-plugins",
+      "version": "1.0.2",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "tool"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.teleai-gateway_1.0.2.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.teleai-gateway.png"
     },
     {
       "id": "local.relay-spoof",

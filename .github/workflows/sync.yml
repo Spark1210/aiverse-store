@@ -97,6 +97,7 @@ jobs:
       - name: Commit
         run: |
           mkdir -p packages icons state
+          python3 tools/prune.py .
           git config user.name "store-sync"
           git config user.email "store-sync@users.noreply.github.com"
           git add index.json packages icons state
@@ -104,5 +105,15 @@ jobs:
             echo "上游无变化"
           else
             git commit -m "chore: sync upstream $(date -u +%F)"
-            git push
+            # 同步跑到一半时如果有人手动推了代码，直接 push 会 non-fast-forward 失败：
+            # 先 rebase 到远端再推，最多试 3 次。
+            for i in 1 2 3; do
+              if git fetch origin main && git rebase --autostash origin/main; then
+                git push origin HEAD:main && exit 0
+              fi
+              echo "第 $i 次推送失败，1 分钟后重试"
+              sleep 60
+            done
+            echo "推送连续失败，本轮放弃提交" >&2
+            exit 1
           fi

@@ -1,6 +1,8 @@
 # aiverse-store
 
-AiVerse 的第三方插件商店镜像：同步 [AiCode-Plugins-Store](https://github.com/jieapi/AiCode-Plugins-Store) 与 [Nox-Plugins-Store](https://github.com/xzyy03/Nox-Plugins-Store) 的上游插件，按 AiVerse 的安装规则校验后重新托管，每 6 小时自动跟一次。
+AiVerse 的第三方插件商店镜像：同步 [AiCode-Plugins-Store](https://github.com/jieapi/AiCode-Plugins-Store)、[Nox-Plugins-Store](https://github.com/xzyy03/Nox-Plugins-Store)、[liulei92/aiverse-plugins](https://github.com/liulei92/aiverse-plugins) 的上游插件，按 AiVerse 的安装规则校验后重新托管，每 6 小时自动跟一次。
+
+当前：上游 68 条记录，去重后 65 个条目，**62 个可安装**（全部通过索引校验、清单校验、包审计与四项一致性检查）。
 
 ## 怎么用
 
@@ -15,30 +17,33 @@ https://raw.githubusercontent.com/Spark1210/aiverse-store/main/index.json
 | 路径 | 说明 |
 |---|---|
 | `index.json` | 生成的商店索引（勿手改） |
-| `packages/` | 镜像的插件包，`package_url` 直链指向这里 |
+| `packages/` | 镜像的插件包，`package_url` 直链指向这里；每轮只保留在架版本 |
 | `icons/` | 镜像的分类图标 |
 | `state/upstream.json` | 每个插件的上游来源 / 版本 / sha256 / 是否重打包 |
-| `sources.json` | 上游地址、审计级别 |
-| `patches.json` | 重打包映射（中文 publisher 等例外） |
-| `tools/sync_upstream.py` | 转换器 |
-| `tools/audit_plugin.py` | 包审计 |
+| `sources.json` | 上游地址、`public_base`、`audit_mode`、`overrides` |
+| `patches.json` | 重打包映射：改 id / publisher / repository 的条目 |
+| `tools/sync_upstream.py` | 转换器：拉上游 → 解析包 → 校验 → 重打包 → 写 index |
+| `tools/audit_plugin.py` | 包审计：硬拦可执行产物、路径越界、凭据外传 |
+| `tools/summary.py` | 生成 Actions 摘要与告警正文 |
+| `tools/prune.py` | 按 index 清理残留包与 state 幽灵条目 |
 
-## 同步规则
+## 同步逻辑
 
-- **包内 `plugin.json` 是唯一事实来源**：索引的 `id` / `author` / `repository` / `version` 一律跟着包走，不照抄上游索引（Nox 有一批条目 `repository` 填的是商店仓库，照抄会被 AiVerse 判 `REPOSITORY_MISMATCH`）。
-- 同一 id 出现在两个上游时，按语义化版本取高的那份。
-- 上游 publisher 必须是 ASCII，否则走 `patches.json` 重打包改名（当前 4 个 `一束挽风.*`）。补丁对每次新下载的上游包重新执行，上游一更新就自动重打包；上游自己合规后补丁自动退役。
-- 审计默认 `warn`：可执行产物、路径越界、凭据外传直接拦截；`eval` / `su` / `pm install` 只记警告。要严格模式改 `sources.json` 的 `audit_mode` 为 `strict`。
+1. 拉三个上游的 `index.json`，逐条解析包：AiCode / liulei92 去自己仓库的 Release 找 `{id}_{version}.zip`，Nox 用 `package_url` 直链。
+2. 按 AiVerse 规则校验 `plugin.json`：未知顶层字段与未实现贡献类型直接拒，`publisher` 必须等于 `id` 首段，`repository` 必须是 github.com，`pluginApi` 范围要含 `1.0.0`。
+3. 索引四项（`id`/`author`/`repository`/`version`）**以包内清单为准**，不照抄上游索引——否则安装时会 `REPOSITORY_MISMATCH`。
+4. 同一 `id` 出现在多个上游时，取语义化版本最高的那份。
+5. 上游 `publisher` 不合规的条目，按 `patches.json` 重打包：改 `id`/`publisher`/`repository`，并把包内写死的旧 `id` 全量替换；补丁每次同步都重新执行，所以上游发新版会自动跟着重打包。
+6. 有 `REJECT`/`FAIL` 时开 `sync-alert` issue，内容有变化才追加评论。
 
-## 本地跑
+## 已被正确拒掉的 3 个
 
-```bash
-GITHUB_TOKEN=xxx python3 tools/sync_upstream.py --config sources.json --out . \
-  --public-base https://raw.githubusercontent.com/Spark1210/aiverse-store/main --dry-run
-```
+AiVerse 没实现它们要用的能力，镜像救不回来：
 
-`--dry-run` 只打印榜单，不写盘。
+- `jieapi.vue-language`：`contributes.languages`
+- `arsnyeon.ds-harness-remote`：`executionBackends` / `sessions` / `workflows`，以及未支持的 hook `chat.model.changed`
+- `wxichen.imbridge`：包内清单有 AiVerse 不认的顶层字段 `homepage`
 
-## 版权
+## 注意
 
-包体均来自上游仓库，许可证见各包内 `license`。重打包的条目已在 `description` 里保留原作者署名。
+全量镜像等于把这些插件挂在本仓库名下分发。`audit_mode` 默认 `warn`（`eval`/`su`/`pm install` 之类只记警告），要一刀切把它改成 `strict`，届时网关类插件会大面积被拒。各插件 `license` 不同，镜像保留原 `license` 与 `author`，重打包条目在 `description` 里署名原作者。

@@ -4,7 +4,7 @@
     "每次同步都会对上游新下载的包重新套补丁，所以上游发新版时会自动跟着重打包。",
     "new_publisher 必须是小写 ASCII，且等于 new_id 的第一段（AiVerse 的硬约束）。",
     "repository 写 store：表示改成仓库自身地址（重打包后的包确实由本仓库产出）。",
-    "retire_if_upstream_ok: 一旦上游 publisher 自己变成合法 ASCII，补丁自动失效、回到薄镜像。"
+    "retire_if_upstream_ok: 一旦上游 publisher 自己变成合法 ASCII 且与 id 首段一致，补丁自动失效、回到薄镜像。"
   ],
   "version": 1,
   "patches": {
@@ -45,6 +45,16 @@
       "description_append": {
         "default": " Repacked for AiVerse compatibility; original author is 一束挽风 on the Nox plugin store.",
         "zh-CN": "（AiVerse 兼容重打包版，原作者：一束挽风 @ Nox 插件商店）"
+      },
+      "retire_if_upstream_ok": true
+    },
+    "plan.planfirst": {
+      "new_id": "mira-dawn.planfirst",
+      "new_publisher": "mira-dawn",
+      "repository": "store",
+      "description_append": {
+        "default": " Repacked for AiVerse compatibility: upstream shipped id plan.planfirst with publisher mira-dawn; renamed to mira-dawn.planfirst.",
+        "zh-CN": "（AiVerse 兼容重打包版：上游包 id 为 plan.planfirst、publisher 为 mira-dawn，不满足「id 首段=publisher」，已改名为 mira-dawn.planfirst）"
       },
       "retire_if_upstream_ok": true
     }

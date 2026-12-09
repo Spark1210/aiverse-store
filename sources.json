@@ -4,6 +4,11 @@
   "audit_mode": "warn",
   "sources": [
     {
+      "name": "liulei92",
+      "url": "https://raw.githubusercontent.com/liulei92/aiverse-plugins/main/index.json",
+      "package": "release"
+    },
+    {
       "name": "AiCode",
       "url": "https://raw.githubusercontent.com/jieapi/AiCode-Plugins-Store/main/index.json",
       "package": "release"

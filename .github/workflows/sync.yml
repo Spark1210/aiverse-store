@@ -65,7 +65,7 @@ jobs:
             cat /tmp/summary.md >> "$GITHUB_STEP_SUMMARY"
           fi
 
-      # 有插件被拒/抓不到就开 issue；已有未关闭的告警则不再重复开。
+      # 有插件被拒/抓不到就开 issue；已有未关闭的，内容变了才追加评论，不变就跳过。
       - name: Alert on rejects
         if: always()
         env:
@@ -79,7 +79,14 @@ jobs:
           gh label create sync-alert --color B60205 --description "同步未通过的插件" >/dev/null 2>&1 || true
           open=$(gh issue list --label sync-alert --state open --json number --jq 'length')
           if [ "$open" -gt 0 ]; then
-            echo "已有未关闭的告警 issue（$open 个），跳过创建"
+            num=$(gh issue list --label sync-alert --state open --json number --jq '.[0].number')
+            last=$(gh issue view "$num" --json comments --jq '.comments[-1].body // ""' 2>/dev/null || echo "")
+            if [ "$last" = "$(cat /tmp/summary.md)" ]; then
+              echo "失败集合与 issue #$num 上一条相同，跳过"
+              exit 0
+            fi
+            gh issue comment "$num" --body-file /tmp/summary.md
+            echo "已追加到 issue #$num"
             exit 0
           fi
           gh issue create \

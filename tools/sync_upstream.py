@@ -96,6 +96,14 @@ def ascii_url(url: str) -> str:
     return urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")
 
 
+def localize(url: str, base: Path) -> str:
+    """源地址与包地址允许写仓库内相对路径（自托管插件不进上游也能同步），
+    统一转成 file:// URI 走同一套 get_bytes。"""
+    if url.startswith(("http://", "https://", "file://")):
+        return url
+    return (base / url).resolve().as_uri()
+
+
 def get_bytes(url: str, limit: int = MAX_ARCHIVE, accept_json: bool = False) -> bytes:
     req = urllib.request.Request(ascii_url(url), headers=_headers(accept_json))
     try:
@@ -404,9 +412,9 @@ def repack(blob: bytes, patch: dict, old_id: str, store_repo: str) -> bytes:
     return out.getvalue()
 
 
-def resolve_nox(entry: dict) -> tuple[str, str] | None:
+def resolve_nox(entry: dict, repo_root: Path) -> tuple[str, str] | None:
     url = entry.get("package_url")
-    return (url, entry.get("version", "")) if url else None
+    return (localize(url, repo_root), entry.get("version", "")) if url else None
 
 
 def resolve_release(entry: dict, cache: dict) -> tuple[str, str] | None:
@@ -438,7 +446,7 @@ def load_config(path: Path) -> dict:
 
 
 def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
-                audit_mode: str, dry_run: bool) -> dict:
+                audit_mode: str, dry_run: bool, repo_root: Path) -> dict:
     store_repo = store_repo_url(public_base)
     packages_dir = out_dir / "packages"
     icons_dir = out_dir / "icons"
@@ -452,7 +460,7 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
     for src in cfg["sources"]:
         name = src["name"]
         try:
-            upstream = get_json(src["url"])
+            upstream = get_json(localize(src["url"], repo_root))
         except Exception as e:
             report.append({"source": name, "fatal": f"索引拉取失败: {e}"})
             continue
@@ -477,7 +485,7 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
                 report.append({"source": name, "id": pid, "status": "SKIP", "why": base_errs})
                 continue
 
-            resolved = resolve_nox(item) if src["package"] == "package_url" else resolve_release(item, release_cache)
+            resolved = resolve_nox(item, repo_root) if src["package"] == "package_url" else resolve_release(item, release_cache)
             if not resolved:
                 report.append({"source": name, "id": pid, "status": "FAIL", "why": "找不到可下载的插件包"})
                 continue
@@ -652,7 +660,7 @@ def main() -> int:
         patches = json.loads(patches_path.read_text(encoding="utf-8")).get("patches") or {}
 
     build_index(args.out, cfg, base.rstrip("/"), patches,
-                cfg.get("audit_mode", "warn"), args.dry_run)
+                cfg.get("audit_mode", "warn"), args.dry_run, args.config.parent.resolve())
     return 0
 
 

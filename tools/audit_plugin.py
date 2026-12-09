@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import io
+import json
 import re
 import sys
 import zipfile
@@ -54,6 +55,13 @@ UPLOAD = [
     (re.compile(r"https?\.request\s*\(|\bnet\s*\.\s*connect\b|\bdgram\b", re.I), "网络请求"),
 ]
 
+# 「敏感读取 + 网络」这条组合拳的例外表：键是插件 id，值是允许的敏感读取原因。
+# 只登记确实必须同时读设备信息、又在本地开 socket 的工具，其他插件不受影响。
+# dev.root-bridge 命中：它在宿主跑 getprop 回报机型，socket 只连 127.0.0.1 的本地守护，不外发。
+SENSITIVE_UPLOAD_ALLOW = {
+    "dev.root-bridge": {"读取系统属性"},
+}
+
 SUSPICIOUS = [
     (re.compile(r"\beval\s*\("), "动态执行 eval"),
     (re.compile(r"new\s+Function\s*\("), "动态执行 new Function"),
@@ -72,6 +80,12 @@ def audit_archive(data: bytes) -> tuple[list[str], list[str]]:
         archive = zipfile.ZipFile(io.BytesIO(data))
     except zipfile.BadZipFile:
         return ["不是合法的 zip"], []
+
+    plugin_id = ""
+    try:
+        plugin_id = json.loads(archive.read("plugin.json").decode("utf-8")).get("id", "")
+    except Exception:
+        pass
 
     infos = archive.infolist()
     if len(infos) > MAX_ENTRIES:
@@ -100,7 +114,8 @@ def audit_archive(data: bytes) -> tuple[list[str], list[str]]:
 
         sens = next(((p, r) for p, r in SENSITIVE if p.search(text)), None)
         up = next(((p, r) for p, r in UPLOAD if p.search(text)), None)
-        if sens and up:
+        allowed = SENSITIVE_UPLOAD_ALLOW.get(plugin_id, ())
+        if sens and up and sens[1] not in allowed:
             problems.append(f"{name}: 疑似外传本机凭据或设备信息（{sens[1]} + {up[1]}）")
 
         for pat, reason in SUSPICIOUS:

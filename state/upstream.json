@@ -125,6 +125,15 @@
     "upstream_sha256": "e3f3abf735ae523dc75859ff855c95b5f5324916d958fabca8df7df2ca318036",
     "version": "1.1.4"
   },
+  "dev.root-bridge": {
+    "patched": false,
+    "sha256": "0996fdb845d293a067e16aa2d1ffc7137baa433dd73c09683e464fa04b7bb20b",
+    "source": "local",
+    "upstream_id": "dev.root-bridge",
+    "upstream_package_url": "local/packages/dev.root-bridge_0.1.0.zip",
+    "upstream_sha256": "0996fdb845d293a067e16aa2d1ffc7137baa433dd73c09683e464fa04b7bb20b",
+    "version": "0.1.0"
+  },
   "ds.pojia": {
     "patched": false,
     "sha256": "0a38b82881a16da3b8d4969eb9bb4e758bf5879c7b0f92b9fba729a805681b74",

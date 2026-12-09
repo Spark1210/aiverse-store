@@ -252,6 +252,27 @@
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/demo.ssh-manager_1.1.4.zip"
     },
     {
+      "id": "dev.root-bridge",
+      "name": {
+        "default": "Root Bridge",
+        "zh-CN": "Root 桥接",
+        "en": "Root Bridge"
+      },
+      "description": {
+        "default": "Bridge the AiVerse container to the host Android as root via a static aarch64 daemon (no Shizuku, no ADB). One-time su bootstrap, then AI can exec host root commands.",
+        "zh-CN": "把 AiVerse 容器桥接到宿主 Android 的 root：通过一个静态 aarch64 守护进程（不依赖 Shizuku / ADB）。一次性 su 引导后，AI 即可执行宿主 root 命令。"
+      },
+      "author": "dev",
+      "repository": "https://github.com/Spark1210/aiverse-store",
+      "version": "0.1.0",
+      "license": "MIT",
+      "tags": [
+        "tool",
+        "integration"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/dev.root-bridge_0.1.0.zip"
+    },
+    {
       "id": "ds.pojia",
       "name": {
         "default": "DS Pojia",

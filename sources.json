@@ -17,6 +17,11 @@
       "name": "Nox",
       "url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/index.json",
       "package": "package_url"
+    },
+    {
+      "name": "local",
+      "url": "local/index.json",
+      "package": "package_url"
     }
   ]
 }

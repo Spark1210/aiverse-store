@@ -13,13 +13,13 @@
       },
       "author": "aiverse",
       "repository": "https://github.com/yhdmgf/aiverse-plugins",
-      "version": "0.2.0",
+      "version": "0.2.2",
       "license": "MIT",
       "tags": [
         "integration",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/aiverse.qq-bot_0.2.0.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/aiverse.qq-bot_0.2.2.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/aiverse.qq-bot.png"
     },
     {
@@ -720,13 +720,13 @@
       },
       "author": "liulei92",
       "repository": "https://github.com/liulei92/aiverse-plugins",
-      "version": "1.0.18",
+      "version": "1.0.19",
       "license": "MIT",
       "tags": [
         "provider",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.dumate-gateway_1.0.18.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.dumate-gateway_1.0.19.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.dumate-gateway.png"
     },
     {

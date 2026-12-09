@@ -1,12 +1,12 @@
 {
   "aiverse.qq-bot": {
     "patched": false,
-    "sha256": "8f8c1a9d997a534c6814e28ae182eac111630b49ec2d4307475d740a500e0eaa",
+    "sha256": "abe207675a3b73f7d479f37e599cb8019738b0d2374bbae8870ba9dc894763c3",
     "source": "AiCode",
     "upstream_id": "aiverse.qq-bot",
     "upstream_package_url": null,
-    "upstream_sha256": "8f8c1a9d997a534c6814e28ae182eac111630b49ec2d4307475d740a500e0eaa",
-    "version": "0.2.0"
+    "upstream_sha256": "abe207675a3b73f7d479f37e599cb8019738b0d2374bbae8870ba9dc894763c3",
+    "version": "0.2.2"
   },
   "bigorange.github-mcp": {
     "patched": false,
@@ -334,12 +334,12 @@
   },
   "liulei92.dumate-gateway": {
     "patched": false,
-    "sha256": "c74bdd8a3f49b728f989a2652db4d9addbf0d48b4a5517cb6b4d8c8ae28c7897",
+    "sha256": "3de92023c72b91bfb6f70007eba1fcca5d242f2704f449b43e9169a959a6fca7",
     "source": "liulei92",
     "upstream_id": "liulei92.dumate-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "c74bdd8a3f49b728f989a2652db4d9addbf0d48b4a5517cb6b4d8c8ae28c7897",
-    "version": "1.0.18"
+    "upstream_sha256": "3de92023c72b91bfb6f70007eba1fcca5d242f2704f449b43e9169a959a6fca7",
+    "version": "1.0.19"
   },
   "liulei92.gpt-gateway": {
     "patched": false,

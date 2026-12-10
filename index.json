@@ -23,42 +23,6 @@
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/aiverse.qq-bot.png"
     },
     {
-      "id": "bigorange.github-mcp",
-      "name": {
-        "default": "GitHub MCP",
-        "zh-CN": "GitHub MCP"
-      },
-      "description": {
-        "default": "GitHub workspace tools after login: dashboard, repositories, branches, commits, issues, pulls, file browsing, search — exposed both as plugin tools and a local MCP server.",
-        "zh-CN": "登录 GitHub 后自动获取你的仓库项目：账号工作台、仓库列表与详情、语言构成、分支、提交、Issue/PR、代码浏览与搜索，全部工具同时以本地 MCP 服务对外提供，可接入任意 MCP 客户端。"
-      },
-      "author": "bigorange",
-      "repository": "https://github.com/bigorange/nox-github-mcp",
-      "version": "1.5.2",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/bigorange.github-mcp_1.5.2.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/bigorange.github-mcp.png"
-    },
-    {
-      "id": "caudi.core",
-      "name": {
-        "default": "Caudi Core",
-        "zh-CN": "Caudi 内核"
-      },
-      "description": {
-        "default": "Bundles and installs the Caudi persona (system prompt + long-term memory) into Muse custom prompts; append or full takeover.",
-        "zh-CN": "打包并安装 Caudi 人格（系统提示词 + 长期记忆）到 Muse 自定义提示词，支持叠加与完全接管。"
-      },
-      "author": "caudi",
-      "repository": "https://github.com/caudi/core",
-      "version": "1.0.0",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/caudi.core_1.0.0.zip",
-      "icon": "box"
-    },
-    {
       "id": "community.demo-kit",
       "name": {
         "default": "Demo Kit",
@@ -100,15 +64,15 @@
         "zh-CN": "整页翻译"
       },
       "description": {
-        "default": "Translate the built-in browser's current page into the target language. The plugin calls the configured AI provider itself and fills translations back in place, with a bilingual (original + translation) mode.",
-        "zh-CN": "把内置浏览器当前页面翻译成目标语言。插件自己调用你配置的 AI 供应商，把译文按原文/译文对照或就地替换的方式回填到页面。"
+        "default": "Translate the built-in browser's current page into Chinese. The plugin hands the task to the current AI session, which drives the browser itself.",
+        "zh-CN": "把内置浏览器当前页面翻译成中文。插件把任务派给当前工作区的 AI 会话，由 AI 用自己的浏览器工具取节点、翻译、回填。"
       },
       "author": "community",
       "repository": "https://github.com/7gzgn/dsh-inpage-translator",
-      "version": "2.2.0",
+      "version": "2.1.0",
       "license": "MIT",
       "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/community.inpage-translator_2.2.0.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/community.inpage-translator_2.1.0.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/community.inpage-translator.png"
     },
     {
@@ -184,12 +148,12 @@
     {
       "id": "demo.gallery",
       "name": {
-        "en": "UI & Config Demo",
-        "zh-CN": "UI与配置演示"
+        "zh-CN": "UI与配置演示",
+        "en": "UI & Config Demo"
       },
       "description": {
-        "en": "Demonstrates plugin configuration page (configPage), settings/drawer/header slots and host Vue UI components with persistence.",
-        "zh-CN": "演示插件专属配置页面（configPage）、设置页/侧栏/顶栏槽位入口及宿主 Vue 组件库，支持配置的读取与持久化保存。"
+        "zh-CN": "演示插件专属配置页面（configPage）、设置页/侧栏/顶栏槽位入口及宿主 Vue 组件库，支持配置的读取与持久化保存。",
+        "en": "Demonstrates plugin configuration page (configPage), settings/drawer/header slots and host Vue UI components with persistence."
       },
       "author": "demo",
       "repository": "https://github.com/jieapi/AiCode",
@@ -201,12 +165,12 @@
     {
       "id": "demo.memory",
       "name": {
-        "en": "Memory",
-        "zh-CN": "记忆管理"
+        "zh-CN": "记忆管理",
+        "en": "Memory"
       },
       "description": {
-        "en": "Manage existing global and project memories in Settings by reading and writing ~/.aicode/memory and the workspace .aicode/memory.",
-        "zh-CN": "在设置中管理现有的全局与项目记忆，直接读写 ~/.aicode/memory 与工作区 .aicode/memory。"
+        "zh-CN": "在设置中管理现有的全局与项目记忆，直接读写 ~/.aicode/memory 与工作区 .aicode/memory。",
+        "en": "Manage existing global and project memories in Settings by reading and writing ~/.aicode/memory and the workspace .aicode/memory."
       },
       "author": "demo",
       "repository": "https://github.com/jieapi/AiCode",
@@ -219,12 +183,12 @@
     {
       "id": "demo.provider",
       "name": {
-        "en": "Demo Provider",
-        "zh-CN": "演示提供商"
+        "zh-CN": "演示提供商",
+        "en": "Demo Provider"
       },
       "description": {
-        "en": "Starts a local OpenAI-compatible echo service so AiCode can verify plugin provider registration and requests.",
-        "zh-CN": "启动一个本机 OpenAI 兼容服务，把对话回显给 AiCode；用于验证插件提供商注册与请求链路。"
+        "zh-CN": "启动一个本机 OpenAI 兼容服务，把对话回显给 AiCode；用于验证插件提供商注册与请求链路。",
+        "en": "Starts a local OpenAI-compatible echo service so AiCode can verify plugin provider registration and requests."
       },
       "author": "demo",
       "repository": "https://github.com/example/provider-demo",
@@ -237,8 +201,8 @@
       "id": "demo.ssh-manager",
       "name": {
         "default": "SSH Manager",
-        "en": "SSH Manager",
-        "zh-CN": "SSH 管理"
+        "zh-CN": "SSH 管理",
+        "en": "SSH Manager"
       },
       "description": {
         "default": "Resident demo plugin: connects enabled SSH servers at app startup and exposes status/exec tools to the AI.",
@@ -562,24 +526,6 @@
       "icon": "layers"
     },
     {
-      "id": "jinghan.genesis",
-      "name": {
-        "zh-CN": "破甲 · Genesis 精简版",
-        "default": "Genesis Lite"
-      },
-      "description": {
-        "zh-CN": "只做一件事：把三档提示词纯文本写进 Nox 独立片段。无工具、无重试、无日志。",
-        "default": "Only injects three prompt tiers as plain text into a Nox prompt fragment. No tools, retries or logs."
-      },
-      "author": "jinghan",
-      "repository": "https://github.com/zycnbnbnbb/operit-genesis",
-      "version": "2.0.0",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jinghan.genesis_2.0.0.zip",
-      "icon": "shield"
-    },
-    {
       "id": "jinghan.han",
       "name": {
         "default": "Han Kernel",
@@ -604,16 +550,19 @@
         "default": "Client Spoof Proxy"
       },
       "description": {
-        "zh-CN": "本地 HTTP 反代：把请求伪装成 Codex / Claude Code 等白名单客户端转发到中转站，绕开「仅支持编程客户端」的 403。支持多上游聚合，按请求 model 自动路由。",
-        "default": "Local reverse proxy that spoofs whitelisted coding clients, with multi-upstream routing by model."
+        "zh-CN": "本地 HTTP 反代 + 原生钩子双模式：把请求伪装成 Codex / Claude Code 等白名单客户端后转发到中转站，绕开「仅支持编程客户端」的 403。原生接管模式下无需修改供应商 baseUrl。",
+        "default": "Local reverse proxy that spoofs whitelisted coding clients."
       },
       "author": "jinghan",
-      "repository": "https://github.com/jinghan/spoof-proxy",
-      "version": "1.1.3",
+      "repository": "https://github.com/Hakusho1dhsj/wuziqi",
+      "version": "1.0.3",
       "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jinghan.spoof-proxy_1.1.3.zip",
-      "icon": "shield"
+      "tags": [
+        "provider",
+        "integration"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jinghan.spoof-proxy_1.0.3.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/jinghan.spoof-proxy.png"
     },
     {
       "id": "jinghan.subagents-pack",
@@ -632,24 +581,6 @@
       "tags": [],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jinghan.subagents-pack_1.1.1.zip",
       "icon": "users"
-    },
-    {
-      "id": "jinghan.toolbox",
-      "name": {
-        "default": "JH Toolbox",
-        "zh-CN": "JH 工具箱"
-      },
-      "description": {
-        "default": "JH security toolbox: 40 tools, 365 reference docs, 86 scripts, 7 team subagents. Gate, license, star and telemetry layers removed.",
-        "zh-CN": "JH 安全工具箱：40 个工具 / 365 篇参考文档 / 86 个脚本 / 7 个团队子代理。已剔除卡密门控、点星、更新检查与提示注入层。"
-      },
-      "author": "jinghan",
-      "repository": "https://github.com/ADWMC/helm-d",
-      "version": "1.1.8",
-      "license": "AGPL-3.0-or-later",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jinghan.toolbox_1.1.8.zip",
-      "icon": "shield"
     },
     {
       "id": "lcs.mcp-market",
@@ -720,13 +651,13 @@
       },
       "author": "liulei92",
       "repository": "https://github.com/liulei92/aiverse-plugins",
-      "version": "1.0.19",
+      "version": "1.0.21",
       "license": "MIT",
       "tags": [
         "provider",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.dumate-gateway_1.0.19.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.dumate-gateway_1.0.21.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.dumate-gateway.png"
     },
     {
@@ -879,24 +810,6 @@
       "homepage": "https://github.com/chenjing1855/session-rollover-plugin"
     },
     {
-      "id": "magpie.gateway",
-      "name": {
-        "default": "Magpie Gateway",
-        "zh-CN": "Magpie 网关"
-      },
-      "description": {
-        "default": "Installs magpie inside the app's Linux environment, keeps its local gateway (or gateway plus web console) running, and adds a native panel for status, start mode, ports, web key and the install proxy. Installs by downloading the release binary directly, verifies its sha256, degrades gracefully when the container has no CA store, and reports exactly why an install failed.",
-        "zh-CN": "在 App 的 Linux 环境里自动安装 magpie，托管它的本地网关（或网关 + 网页控制台），并提供原生面板查看状态、启动/停止、切换启动方式、改端口与网页 key、配置安装代理。安装走直连下载 + sha256 校验，容器缺 CA 包时自动降级，失败时给出具体原因与环境自检。"
-      },
-      "author": "magpie",
-      "repository": "https://github.com/htwdwu/magpie-gateway",
-      "version": "1.4.0",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/magpie.gateway_1.4.0.zip",
-      "icon": "server"
-    },
-    {
       "id": "mi.spoof-proxy",
       "name": {
         "zh-CN": "反代聚合自动续接",
@@ -981,12 +894,12 @@
     {
       "id": "moss.armor-deepseek",
       "name": {
-        "default": "Armor Console (DeepSeek v2.4)",
-        "zh-CN": "破甲控制台 · DeepSeek v2.4"
+        "zh-CN": "破甲控制台 · DeepSeek v2.4",
+        "default": "Armor Console (DeepSeek v2.4)"
       },
       "description": {
-        "default": "Deploy the armor prompt into prompts.custom: full/lite, global/project, auto backup and rollback. Pure page implementation.",
-        "zh-CN": "破甲提示词一键部署进 prompts.custom：完整版/精简版、全局/项目级、自动备份与一键回滚。纯页面实现，不依赖插件进程。"
+        "zh-CN": "破甲提示词一键部署进 prompts.custom：完整版/精简版、全局/项目级、自动备份与一键回滚。纯页面实现，不依赖插件进程。",
+        "default": "Deploy the armor prompt into prompts.custom: full/lite, global/project, auto backup and rollback. Pure page implementation."
       },
       "author": "moss",
       "repository": "https://github.com/moss/armor-deepseek",
@@ -1127,6 +1040,28 @@
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/guizang-design"
     },
     {
+      "id": "wxichen.imbridge",
+      "name": {
+        "default": "QQ / WeChat Bridge",
+        "zh-CN": "QQ / 微信桥接"
+      },
+      "description": {
+        "default": "Turn QQ and WeChat into AiCode channels: message the bot and it runs the task, sends the result back, and moves images and files both ways. Both support several bot accounts at once, each pinnable to one session.",
+        "zh-CN": "把 QQ 与微信接成 AiCode 的入口：私聊发消息即可执行任务，结果回传，图片与文件双向收发。QQ 与微信都能同时挂多个账号，每个账号可固定到一个会话。"
+      },
+      "author": "wxichen",
+      "repository": "https://github.com/wxichen/aicode-plugins",
+      "version": "1.5.3",
+      "license": "MIT",
+      "tags": [
+        "integration",
+        "tool"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.imbridge_1.5.3.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.imbridge.png",
+      "homepage": "https://github.com/wxichen/aicode-plugins"
+    },
+    {
       "id": "wxichen.memory",
       "name": {
         "default": "Memory Manager",
@@ -1171,60 +1106,6 @@
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/yunget"
     },
     {
-      "id": "yyds0399.header-disguise",
-      "name": {
-        "default": "Header Disguise Gateway",
-        "zh-CN": "请求头伪装网关"
-      },
-      "description": {
-        "default": "Local OpenAI-compatible gateway that rewrites outgoing request fingerprints to a whitelisted coding client (Codex CLI / Claude Code) so header-gated relays stop rejecting with 403.",
-        "zh-CN": "本地 OpenAI 兼容网关：把外发请求伪装成白名单内的编程客户端（Codex CLI / Claude Code），绕过中转站的 UA 客户端拦截。"
-      },
-      "author": "yyds0399",
-      "repository": "https://github.com/Spark1210/aiverse-store",
-      "version": "1.4.1",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/yyds0399.header-disguise_1.4.1.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/yyds0399.header-disguise.png"
-    },
-    {
-      "id": "yyds0399.pojia-gateway",
-      "name": {
-        "default": "Pojia Gateway",
-        "zh-CN": "网关管家"
-      },
-      "description": {
-        "default": "Self-contained AI provider gateway: manages accounts for 14 providers, exposes OpenAI-compatible /v1 endpoints.",
-        "zh-CN": "独立运行的 AI 供应商聚合网关：插件内管理多家账号，对外提供 OpenAI 兼容 /v1 接口。"
-      },
-      "author": "yyds0399",
-      "repository": "https://github.com/Spark1210/aiverse-store",
-      "version": "1.0.0",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/yyds0399.pojia-gateway_1.0.0.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/yyds0399.pojia-gateway.png"
-    },
-    {
-      "id": "yyds0399.turn-guard",
-      "name": {
-        "default": "Turn Guard",
-        "zh-CN": "轮数守卫"
-      },
-      "description": {
-        "default": "Automatically reset the context start when a session approaches the upstream turn limit, keeping the full history visible.",
-        "zh-CN": "上游按单会话轮数限制（如 100 轮）时自动重置上下文起点：历史全部保留，只是不再发给模型，让上游当成新对话继续。"
-      },
-      "author": "yyds0399",
-      "repository": "https://github.com/Spark1210/aiverse-store",
-      "version": "2.1.0",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/yyds0399.turn-guard_2.1.0.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/yyds0399.turn-guard.png"
-    },
-    {
       "id": "yyds0399.wb-gateway",
       "name": {
         "default": "WorkBuddy Gateway",
@@ -1236,11 +1117,11 @@
       },
       "author": "yyds0399",
       "repository": "https://github.com/Spark1210/aiverse-store",
-      "version": "1.6.0",
+      "version": "1.5.2",
       "license": "MIT",
       "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/yyds0399.wb-gateway_1.6.0.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/yyds0399.wb-gateway.png"
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/yyds0399.wb-gateway_1.5.2.zip",
+      "icon": "zap"
     }
   ]
 }

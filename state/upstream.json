@@ -8,24 +8,6 @@
     "upstream_sha256": "abe207675a3b73f7d479f37e599cb8019738b0d2374bbae8870ba9dc894763c3",
     "version": "0.2.2"
   },
-  "bigorange.github-mcp": {
-    "patched": false,
-    "sha256": "dc5f612f146d891551bebd82195e8a9ea6a7648e03eb2d49616d52e20cc0fcf1",
-    "source": "Nox",
-    "upstream_id": "bigorange.github-mcp",
-    "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/bigorange.github-mcp_1.5.2.zip",
-    "upstream_sha256": "dc5f612f146d891551bebd82195e8a9ea6a7648e03eb2d49616d52e20cc0fcf1",
-    "version": "1.5.2"
-  },
-  "caudi.core": {
-    "patched": false,
-    "sha256": "3c5f4864ef68e5986542da7273463191b44dd3a6868f027a8f6f8f4b149bcba7",
-    "source": "Nox",
-    "upstream_id": "caudi.core",
-    "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/caudi.core_1.0.0.zip",
-    "upstream_sha256": "3c5f4864ef68e5986542da7273463191b44dd3a6868f027a8f6f8f4b149bcba7",
-    "version": "1.0.0"
-  },
   "community.demo-kit": {
     "patched": false,
     "sha256": "2501effdc752c96d957c5600a7575d52a8ffbe3e5e51d5fe0363769f0b2ad6a8",
@@ -46,12 +28,12 @@
   },
   "community.inpage-translator": {
     "patched": false,
-    "sha256": "26887651e5134fb5d0915daa36a96d75f8b446c0a5b3833c81cfecdeb11fdccb",
+    "sha256": "2a79b16ef6aaea1a2aedfdaf4c5802c6d864a4567528c5c10e005d50871d12cd",
     "source": "Nox",
     "upstream_id": "community.inpage-translator",
-    "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/community.inpage-translator_2.2.0.zip",
-    "upstream_sha256": "26887651e5134fb5d0915daa36a96d75f8b446c0a5b3833c81cfecdeb11fdccb",
-    "version": "2.2.0"
+    "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/community.inpage-translator_2.1.0.zip",
+    "upstream_sha256": "2a79b16ef6aaea1a2aedfdaf4c5802c6d864a4567528c5c10e005d50871d12cd",
+    "version": "2.1.0"
   },
   "community.modef": {
     "patched": false,
@@ -260,15 +242,6 @@
     "upstream_sha256": "7b9869aef4eb22a23a0dd22564ccb7b5bf79fff3a86ff0a876a48902dae5e7ef",
     "version": "1.1.0"
   },
-  "jinghan.genesis": {
-    "patched": false,
-    "sha256": "ff0ca94ea1c18f333ae3846621cc27215066b60225d705f06c0f91662ca56ede",
-    "source": "Nox",
-    "upstream_id": "jinghan.genesis",
-    "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.genesis_2.0.0.zip",
-    "upstream_sha256": "ff0ca94ea1c18f333ae3846621cc27215066b60225d705f06c0f91662ca56ede",
-    "version": "2.0.0"
-  },
   "jinghan.han": {
     "patched": false,
     "sha256": "484c8ad1eb3ccf2928fc4235fd6a3200558f9749a3c7f3f12b794b496ca08492",
@@ -280,12 +253,12 @@
   },
   "jinghan.spoof-proxy": {
     "patched": false,
-    "sha256": "8e8ef3dd0f6016c4753bea16db4884b6c591fa9f203944da8258738aa07b2460",
-    "source": "Nox",
+    "sha256": "ffe8ca3988ade8224a1d542560f5d4cb15a0f6ba0cf3334dcbd352cb5dd6ab39",
+    "source": "AiCode",
     "upstream_id": "jinghan.spoof-proxy",
-    "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.spoof-proxy_1.1.3.zip",
-    "upstream_sha256": "8e8ef3dd0f6016c4753bea16db4884b6c591fa9f203944da8258738aa07b2460",
-    "version": "1.1.3"
+    "upstream_package_url": null,
+    "upstream_sha256": "ffe8ca3988ade8224a1d542560f5d4cb15a0f6ba0cf3334dcbd352cb5dd6ab39",
+    "version": "1.0.3"
   },
   "jinghan.subagents-pack": {
     "patched": false,
@@ -295,15 +268,6 @@
     "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.subagents-pack_1.1.1.zip",
     "upstream_sha256": "a50c0bf8d3b76cfe00641c6b58b0b7bf682f57e2d67d95211c1cdc31026af71d",
     "version": "1.1.1"
-  },
-  "jinghan.toolbox": {
-    "patched": false,
-    "sha256": "f658755e03593770b59ed9eeb472765b4b50df05180ed9902975a044ccbf997b",
-    "source": "Nox",
-    "upstream_id": "jinghan.toolbox",
-    "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.toolbox_1.1.8.zip",
-    "upstream_sha256": "f658755e03593770b59ed9eeb472765b4b50df05180ed9902975a044ccbf997b",
-    "version": "1.1.8"
   },
   "lcs.mcp-market": {
     "patched": false,
@@ -334,12 +298,12 @@
   },
   "liulei92.dumate-gateway": {
     "patched": false,
-    "sha256": "3de92023c72b91bfb6f70007eba1fcca5d242f2704f449b43e9169a959a6fca7",
+    "sha256": "e2a330a1f5eaf6de16ca408067999ef2ddb3926c10ce6f4a191021dd32c1b951",
     "source": "liulei92",
     "upstream_id": "liulei92.dumate-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "3de92023c72b91bfb6f70007eba1fcca5d242f2704f449b43e9169a959a6fca7",
-    "version": "1.0.19"
+    "upstream_sha256": "e2a330a1f5eaf6de16ca408067999ef2ddb3926c10ce6f4a191021dd32c1b951",
+    "version": "1.0.21"
   },
   "liulei92.gpt-gateway": {
     "patched": false,
@@ -403,15 +367,6 @@
     "upstream_package_url": null,
     "upstream_sha256": "1f3ab2dc894bd4b7d2bee17fe33cfbd35ea52f3b799f672a273ddfd8ddc48687",
     "version": "1.0.3"
-  },
-  "magpie.gateway": {
-    "patched": false,
-    "sha256": "8220008d90eca732eea9db5b090a15b747f54c016abb68759f847f4e39b48f9e",
-    "source": "Nox",
-    "upstream_id": "magpie.gateway",
-    "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/magpie.gateway_1.4.0.zip",
-    "upstream_sha256": "8220008d90eca732eea9db5b090a15b747f54c016abb68759f847f4e39b48f9e",
-    "version": "1.4.0"
   },
   "mi.spoof-proxy": {
     "patched": false,
@@ -512,6 +467,15 @@
     "upstream_sha256": "2acd6884bb6ed5a1be9192a84a84e5e234b3d899b4b75777d3a8f6b9b0dea1d0",
     "version": "1.1.3"
   },
+  "wxichen.imbridge": {
+    "patched": false,
+    "sha256": "70b53622c859bc331398efa6405fab9ec41ae35c637f8d448c7397a9319a0418",
+    "source": "AiCode",
+    "upstream_id": "wxichen.imbridge",
+    "upstream_package_url": null,
+    "upstream_sha256": "70b53622c859bc331398efa6405fab9ec41ae35c637f8d448c7397a9319a0418",
+    "version": "1.5.3"
+  },
   "wxichen.memory": {
     "patched": false,
     "sha256": "4ab37488875caf93c90a5034f3abf81dded81529e7ee38caecd2adccf727a147",
@@ -530,40 +494,13 @@
     "upstream_sha256": "7423597328acae9d8891f564bc7dd68fcd1cb3fe5e19a635edc0cee58504148e",
     "version": "1.6.1"
   },
-  "yyds0399.header-disguise": {
-    "patched": true,
-    "sha256": "6e1e8578822a5a3e92b4a77f2840bdd01c6e313f8d367841b93bb67fb3dd30eb",
-    "source": "Nox",
-    "upstream_id": "一束挽风.header-disguise",
-    "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/一束挽风.header-disguise_1.4.1.zip",
-    "upstream_sha256": "b4677aa33b40b1be0511ea10d5874d7221256e146431802c89ad64a2580f8263",
-    "version": "1.4.1"
-  },
-  "yyds0399.pojia-gateway": {
-    "patched": true,
-    "sha256": "59066ece3aa928ea190f07574ee2a65cfaf25700d6593bc2763f057cb521b9bf",
-    "source": "Nox",
-    "upstream_id": "一束挽风.pojia-gateway",
-    "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/一束挽风.pojia-gateway_1.0.0.zip",
-    "upstream_sha256": "ffae588ab8f5e279f61f4512e7e186b39f5032d0b997b805477ee6836bf4e17e",
-    "version": "1.0.0"
-  },
-  "yyds0399.turn-guard": {
-    "patched": true,
-    "sha256": "1206588b914c6a17c13ce35b6898d37207a31adf56b6df3b427ae510d0cdcca0",
-    "source": "Nox",
-    "upstream_id": "一束挽风.turn-guard",
-    "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/一束挽风.turn-guard_2.1.0.zip",
-    "upstream_sha256": "abeb5e881d1dc43d66df71126c17f7289476265970f30eb160fd32c836cd5b41",
-    "version": "2.1.0"
-  },
   "yyds0399.wb-gateway": {
     "patched": true,
-    "sha256": "a29271fe5d94deb20c630ced64d8f011f2ed9e240c7d247d4eded13e20b7ab31",
+    "sha256": "9b28bb1fc5f9526a93a743c27e2c6ac19ec1480c24e027beaa035750d9be684b",
     "source": "Nox",
     "upstream_id": "一束挽风.wb-gateway",
-    "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/一束挽风.wb-gateway_1.6.0.zip",
-    "upstream_sha256": "43a2dc295e85d44a4672f61edf63f923837172b0a9360fc3dde12550bc042034",
-    "version": "1.6.0"
+    "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/一束挽风.wb-gateway_1.5.2.zip",
+    "upstream_sha256": "b04edf8798ae03da58f4625d51f741177ec19d78320ae7347226dd8685cd8927",
+    "version": "1.5.2"
   }
 }

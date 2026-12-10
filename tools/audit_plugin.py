@@ -31,6 +31,16 @@ BLOCKED_EXTENSIONS = {
     ".bin", ".pyc", ".wasm",
 }
 
+# 后缀可以改也可以删，光看后缀拦不住可执行产物，补一层魔数判定。
+EXEC_MAGIC = (b"\x7fELF", b"MZ", b"PK\x03\x04", b"\xca\xfe\xba\xbe")
+
+# 确实需要随包分发二进制的插件登记在这里（id -> 允许的包内路径集合）。
+# dev.root-bridge：rootd-aarch64 是静态 aarch64 守护，源码 rootd.c 同包，
+# 安装时由插件自己 chmod、只落到 /data/local/tmp，不进系统路径。
+EXEC_ALLOW = {
+    "dev.root-bridge": {"daemon/prebuilt/rootd-aarch64"},
+}
+
 # 只扫描真正会被执行的脚本与配置；README 里的命令示例不算。
 TEXT_EXTENSIONS = {
     ".js", ".mjs", ".cjs", ".ts", ".html", ".htm", ".css", ".json",
@@ -97,8 +107,18 @@ def audit_archive(data: bytes) -> tuple[list[str], list[str]]:
             problems.append(f"路径越界：{name}")
             continue
         suffix = Path(name).suffix.lower()
-        if suffix in BLOCKED_EXTENSIONS:
-            problems.append(f"包含可执行文件：{name}")
+        blocked = suffix in BLOCKED_EXTENSIONS
+        if not blocked and not suffix:
+            try:
+                with archive.open(info) as fh:
+                    blocked = fh.read(4).startswith(EXEC_MAGIC)
+            except Exception:
+                blocked = False
+        if blocked:
+            if name in EXEC_ALLOW.get(plugin_id, ()):
+                suspicious.append(f"{name}: 随包分发的可执行产物（已在 EXEC_ALLOW 登记）")
+            else:
+                problems.append(f"包含可执行文件：{name}")
             continue
         if suffix not in TEXT_EXTENSIONS:
             continue

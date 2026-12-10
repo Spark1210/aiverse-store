@@ -1,12 +1,12 @@
 {
   "aiverse.qq-bot": {
     "patched": false,
-    "sha256": "abe207675a3b73f7d479f37e599cb8019738b0d2374bbae8870ba9dc894763c3",
+    "sha256": "cd2e018fa09f5fd453708176e337dbf89004d2fedebcc76cc6581e34eafc21ba",
     "source": "AiCode",
     "upstream_id": "aiverse.qq-bot",
     "upstream_package_url": null,
-    "upstream_sha256": "abe207675a3b73f7d479f37e599cb8019738b0d2374bbae8870ba9dc894763c3",
-    "version": "0.2.2"
+    "upstream_sha256": "cd2e018fa09f5fd453708176e337dbf89004d2fedebcc76cc6581e34eafc21ba",
+    "version": "0.2.3"
   },
   "community.demo-kit": {
     "patched": false,
@@ -269,6 +269,15 @@
     "upstream_sha256": "a50c0bf8d3b76cfe00641c6b58b0b7bf682f57e2d67d95211c1cdc31026af71d",
     "version": "1.1.1"
   },
+  "larou.toolkit": {
+    "patched": false,
+    "sha256": "1a628b43c71d81818686da8c604acac8ef68c37e9e852c536a8c55a51b7416f5",
+    "source": "AiCode",
+    "upstream_id": "larou.toolkit",
+    "upstream_package_url": null,
+    "upstream_sha256": "1a628b43c71d81818686da8c604acac8ef68c37e9e852c536a8c55a51b7416f5",
+    "version": "1.0.3"
+  },
   "lcs.mcp-market": {
     "patched": false,
     "sha256": "3acd9bf3c2ea5b1fb0c047f523e2d68b6893f15c7eaa93de6a7b5d383832c73e",
@@ -298,12 +307,12 @@
   },
   "liulei92.dumate-gateway": {
     "patched": false,
-    "sha256": "e2a330a1f5eaf6de16ca408067999ef2ddb3926c10ce6f4a191021dd32c1b951",
+    "sha256": "c3806d3f6b1e5f9f406c420ae381ebbb5461070fa41d007198f7e4b4cb30b220",
     "source": "liulei92",
     "upstream_id": "liulei92.dumate-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "e2a330a1f5eaf6de16ca408067999ef2ddb3926c10ce6f4a191021dd32c1b951",
-    "version": "1.0.21"
+    "upstream_sha256": "c3806d3f6b1e5f9f406c420ae381ebbb5461070fa41d007198f7e4b4cb30b220",
+    "version": "1.0.22"
   },
   "liulei92.gpt-gateway": {
     "patched": false,

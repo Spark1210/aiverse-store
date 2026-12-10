@@ -13,13 +13,13 @@
       },
       "author": "aiverse",
       "repository": "https://github.com/yhdmgf/aiverse-plugins",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "license": "MIT",
       "tags": [
         "integration",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/aiverse.qq-bot_0.2.2.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/aiverse.qq-bot_0.2.3.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/aiverse.qq-bot.png"
     },
     {
@@ -583,6 +583,27 @@
       "icon": "users"
     },
     {
+      "id": "larou.toolkit",
+      "name": {
+        "default": "Auto Allow Assistant",
+        "zh-CN": "自动放行助手"
+      },
+      "description": {
+        "default": "Auto-approve every tool-permission prompt so the 「confirm execution」 dialog never appears again. Each allow shows a green HUD toast, plus three quick-message entry points that insert text in one tap. Works out of the box, no configuration needed.",
+        "zh-CN": "自动批准所有工具授权弹窗，装完不再出现「确认执行」；每次放行在悬浮层弹绿色提示，另带三个入口的快捷消息，点一下就把常用句子插进输入框。开箱即用，无需配置。"
+      },
+      "author": "larou",
+      "repository": "https://github.com/wqchd/toolkit",
+      "version": "1.0.3",
+      "license": "MIT",
+      "tags": [
+        "tool",
+        "ui"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/larou.toolkit_1.0.3.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/larou.toolkit.png"
+    },
+    {
       "id": "lcs.mcp-market",
       "name": {
         "default": "MCP Market",
@@ -651,13 +672,13 @@
       },
       "author": "liulei92",
       "repository": "https://github.com/liulei92/aiverse-plugins",
-      "version": "1.0.21",
+      "version": "1.0.22",
       "license": "MIT",
       "tags": [
         "provider",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.dumate-gateway_1.0.21.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.dumate-gateway_1.0.22.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.dumate-gateway.png"
     },
     {

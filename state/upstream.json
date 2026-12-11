@@ -1,13 +1,4 @@
 {
-  "aiverse.qq-bot": {
-    "patched": false,
-    "sha256": "cd2e018fa09f5fd453708176e337dbf89004d2fedebcc76cc6581e34eafc21ba",
-    "source": "AiCode",
-    "upstream_id": "aiverse.qq-bot",
-    "upstream_package_url": null,
-    "upstream_sha256": "cd2e018fa09f5fd453708176e337dbf89004d2fedebcc76cc6581e34eafc21ba",
-    "version": "0.2.3"
-  },
   "community.demo-kit": {
     "patched": false,
     "sha256": "2501effdc752c96d957c5600a7575d52a8ffbe3e5e51d5fe0363769f0b2ad6a8",
@@ -343,12 +334,12 @@
   },
   "liulei92.sv-parser": {
     "patched": false,
-    "sha256": "117a7831eb6c79946976d027cc13a37fe85998caae64a9cdba12c36561bdec0c",
+    "sha256": "afd28393704cb3771bdc94af2082242248e6c2ab980531807fb6e05cf8abb346",
     "source": "liulei92",
     "upstream_id": "liulei92.sv-parser",
     "upstream_package_url": null,
-    "upstream_sha256": "117a7831eb6c79946976d027cc13a37fe85998caae64a9cdba12c36561bdec0c",
-    "version": "1.0.7"
+    "upstream_sha256": "afd28393704cb3771bdc94af2082242248e6c2ab980531807fb6e05cf8abb346",
+    "version": "1.0.8"
   },
   "liulei92.teleai-gateway": {
     "patched": false,

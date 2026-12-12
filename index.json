@@ -13,33 +13,33 @@
       },
       "author": "aiverse",
       "repository": "https://github.com/yhdmgf/aiverse-plugins",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "license": "MIT",
       "tags": [
         "integration",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/aiverse.qq-bot_0.4.0.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/aiverse.qq-bot_0.4.1.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/aiverse.qq-bot.png"
     },
     {
       "id": "aiverse.scientific-mode",
       "name": {
-        "default": "破甲",
-        "zh-CN": "破甲"
+        "default": "通用破甲",
+        "zh-CN": "通用破甲"
       },
       "description": {
-        "default": "破甲",
-        "zh-CN": "注入内容存放在 content/90-scientific-mode.md，页面负责部署。"
+        "default": "注入内容存放在 content/90-scientific-mode.md，页面负责部署。使用前请先在「设置 → 提示词」里完全禁用内置提示词，否则注入片段会和内置提示词叠加。",
+        "zh-CN": "注入内容存放在 content/90-scientific-mode.md，页面负责部署。使用前请先在「设置 → 提示词」里完全禁用内置提示词，否则注入片段会和内置提示词叠加。"
       },
       "author": "aiverse",
       "repository": "https://github.com/yhdmgf/aiverse-plugins",
-      "version": "1.0.9",
+      "version": "1.1.0",
       "license": "MIT",
       "tags": [
         "ui"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/aiverse.scientific-mode_1.0.9.zip"
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/aiverse.scientific-mode_1.1.0.zip"
     },
     {
       "id": "community.demo-kit",
@@ -509,6 +509,24 @@
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jieapi.remote-ports_1.0.0.zip"
     },
     {
+      "id": "jinghan.cloud-library",
+      "name": {
+        "default": "Prompt / Skill Library",
+        "zh-CN": "提示词/技能库"
+      },
+      "description": {
+        "default": "Offline prompt/skill library with toggle panel: install prompt entries into prompts.custom (auto number from 50, conflicts skipped) and skill entries into ~/.nox/skills; toggle off to remove. Tap an entry to preview the full text inline. Ships 134 offline entries. By jinghan.",
+        "zh-CN": "离线提示词/技能库开关面板：提示词条目一键写入 prompts.custom（50 号起自动避让已占用编号），技能条目写入技能目录；点条目文字内联展开原文预览；关闭开关即移除。内置 134 篇离线资料。作者：惊寒。"
+      },
+      "author": "jinghan",
+      "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
+      "version": "1.2.1",
+      "license": "Unknown",
+      "tags": [],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jinghan.cloud-library_1.2.1.zip",
+      "icon": "book"
+    },
+    {
       "id": "jinghan.dafeiyu-pet",
       "name": {
         "default": "Dafeiyu Pet",
@@ -658,6 +676,28 @@
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lcs.workbuddy_1.0.0.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/lcs.workbuddy.png"
+    },
+    {
+      "id": "lianghuan2191-hub.novel-workshop",
+      "name": {
+        "default": "Chapter Workshop",
+        "zh-CN": "拾章小说工坊"
+      },
+      "description": {
+        "default": "A fiction workshop for author-controlled story planning, chapter drafting, continuity, revision, and review.",
+        "zh-CN": "拾章小说工坊：开书策划、章节执行卡、正文与续写、连续性记录、修订和本地文本审读。创作节奏与故事正史由作者决定。"
+      },
+      "author": "lianghuan2191-hub",
+      "repository": "https://github.com/lianghuan2191-hub/aicode-xiaoshuogonfan",
+      "version": "1.1.0",
+      "license": "MIT",
+      "tags": [
+        "skill",
+        "ui",
+        "tool"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lianghuan2191-hub.novel-workshop_1.1.0.zip",
+      "homepage": "https://github.com/lianghuan2191-hub/aicode-xiaoshuogonfan"
     },
     {
       "id": "liulei92.clip",
@@ -852,6 +892,27 @@
       "homepage": "https://github.com/chenjing1855/session-rollover-plugin"
     },
     {
+      "id": "losting886.music",
+      "name": {
+        "default": "Cloud Music",
+        "zh-CN": "云音乐"
+      },
+      "description": {
+        "default": "A netease cloud music player inside AiCode: search, rankings, playlists, albums, favorites, downloads with local playback, comments, full-screen lyrics with glow effects, six themes, and a draggable in-app floating lyric bar. QR login and playback position memory included.",
+        "zh-CN": "在 AiCode 内听网易云音乐：搜索、榜单、歌单、专辑、收藏、下载与本地播放、评论、全屏发光歌词、六套主题，以及可拖动的应用内悬浮歌词条。支持扫码登录与播放位置记忆。"
+      },
+      "author": "losting886",
+      "repository": "https://github.com/losting886/cloud-music",
+      "version": "1.6.1",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "tool"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/losting886.music_1.6.1.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/losting886.music.png"
+    },
+    {
       "id": "mi.spoof-proxy",
       "name": {
         "zh-CN": "聚流",
@@ -863,13 +924,13 @@
       },
       "author": "mi",
       "repository": "https://github.com/1014411313/spoof-proxy",
-      "version": "1.2.69",
+      "version": "1.2.71",
       "license": "MIT",
       "tags": [
         "provider",
         "integration"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mi.spoof-proxy_1.2.69.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mi.spoof-proxy_1.2.71.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/mi.spoof-proxy.png"
     },
     {

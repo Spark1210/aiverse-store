@@ -1,21 +1,21 @@
 {
   "aiverse.qq-bot": {
     "patched": false,
-    "sha256": "bf18ffbd69d7ee8f0df9f85af8b902b613dcdbd697285cae970fcafcd4eef360",
+    "sha256": "fd97987bc20e5b1bb27d3c10eca9df63e025602fa3473071c2dec06f31dbc51c",
     "source": "AiCode",
     "upstream_id": "aiverse.qq-bot",
     "upstream_package_url": null,
-    "upstream_sha256": "bf18ffbd69d7ee8f0df9f85af8b902b613dcdbd697285cae970fcafcd4eef360",
-    "version": "0.4.0"
+    "upstream_sha256": "fd97987bc20e5b1bb27d3c10eca9df63e025602fa3473071c2dec06f31dbc51c",
+    "version": "0.4.1"
   },
   "aiverse.scientific-mode": {
     "patched": false,
-    "sha256": "ae300d64e2226522aefcb041ef2f606b05b9044bb3bb39067a51077de3d970ab",
+    "sha256": "dcbd0f8a580ef415c41d5537ce4d7661d12fe9af3cc59edd0b175d0d8a90497b",
     "source": "AiCode",
     "upstream_id": "aiverse.scientific-mode",
     "upstream_package_url": null,
-    "upstream_sha256": "ae300d64e2226522aefcb041ef2f606b05b9044bb3bb39067a51077de3d970ab",
-    "version": "1.0.9"
+    "upstream_sha256": "dcbd0f8a580ef415c41d5537ce4d7661d12fe9af3cc59edd0b175d0d8a90497b",
+    "version": "1.1.0"
   },
   "community.demo-kit": {
     "patched": false,
@@ -233,6 +233,15 @@
     "upstream_sha256": "3ae6f6c498ba8728e775b18019b2c16e9a102e1cd6ccbaa6cf432af5d7967835",
     "version": "1.0.0"
   },
+  "jinghan.cloud-library": {
+    "patched": false,
+    "sha256": "47f0361511aee1a33df75556f18f814a2c1434bd69fbba2749797032e0a1afc5",
+    "source": "Nox",
+    "upstream_id": "jinghan.cloud-library",
+    "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.cloud-library_1.2.1.zip",
+    "upstream_sha256": "47f0361511aee1a33df75556f18f814a2c1434bd69fbba2749797032e0a1afc5",
+    "version": "1.2.1"
+  },
   "jinghan.dafeiyu-pet": {
     "patched": false,
     "sha256": "6ae6c946d010f9c3645554e982ebc559151add937baae0c08f7e6d4baea5c2ff",
@@ -304,6 +313,15 @@
     "upstream_package_url": null,
     "upstream_sha256": "07c84ed08993674c86fba7ea2a655efa6308980d58501a5682b4a9b84790cee3",
     "version": "1.0.0"
+  },
+  "lianghuan2191-hub.novel-workshop": {
+    "patched": false,
+    "sha256": "50521752f8f30dc6814b8d0aa5649c8f56a92cce6071b828acca7aa6c981c5bd",
+    "source": "AiCode",
+    "upstream_id": "lianghuan2191-hub.novel-workshop",
+    "upstream_package_url": null,
+    "upstream_sha256": "50521752f8f30dc6814b8d0aa5649c8f56a92cce6071b828acca7aa6c981c5bd",
+    "version": "1.1.0"
   },
   "liulei92.clip": {
     "patched": false,
@@ -386,14 +404,23 @@
     "upstream_sha256": "1f3ab2dc894bd4b7d2bee17fe33cfbd35ea52f3b799f672a273ddfd8ddc48687",
     "version": "1.0.3"
   },
+  "losting886.music": {
+    "patched": false,
+    "sha256": "42f6967a4521381ab33feee135f41b982d2c0822e5305472396b1d43c0d860af",
+    "source": "AiCode",
+    "upstream_id": "losting886.music",
+    "upstream_package_url": null,
+    "upstream_sha256": "42f6967a4521381ab33feee135f41b982d2c0822e5305472396b1d43c0d860af",
+    "version": "1.6.1"
+  },
   "mi.spoof-proxy": {
     "patched": false,
-    "sha256": "4a68fb40b0fdf5baad33e960138298bb1fa4e9274f508af4d5ee6c58a246dc25",
+    "sha256": "4a23ffd26e5f7a785f0e3d12ccd2a2807e09acceed967c596d5203bcd466fa93",
     "source": "AiCode",
     "upstream_id": "mi.spoof-proxy",
     "upstream_package_url": null,
-    "upstream_sha256": "4a68fb40b0fdf5baad33e960138298bb1fa4e9274f508af4d5ee6c58a246dc25",
-    "version": "1.2.69"
+    "upstream_sha256": "4a23ffd26e5f7a785f0e3d12ccd2a2807e09acceed967c596d5203bcd466fa93",
+    "version": "1.2.71"
   },
   "mira-dawn.dsh-purge": {
     "patched": false,

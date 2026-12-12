@@ -2,6 +2,46 @@
   "schema_version": 1,
   "plugins": [
     {
+      "id": "aiverse.qq-bot",
+      "name": {
+        "default": "QQ Bot Bridge",
+        "zh-CN": "QQ 机器人"
+      },
+      "description": {
+        "default": "Turn Tencent's official QQ bot into an AI chat companion and remote driver: chat by default with swappable personas, or prefix /agent to run real tasks in an AiVerse session. QR-code binding, per-chat sessions, image handling, and result push-back when a run finishes.",
+        "zh-CN": "把腾讯官方 QQ 机器人变成陪聊入口：默认聊天，聊天内容写进 App 里的真实会话，随时能翻能接话。支持人格切换（内置大肥鱼口吻）、扫码绑定、图片收发与识图，任务跑完会把结果补发回 QQ。"
+      },
+      "author": "aiverse",
+      "repository": "https://github.com/yhdmgf/aiverse-plugins",
+      "version": "0.4.0",
+      "license": "MIT",
+      "tags": [
+        "integration",
+        "tool"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/aiverse.qq-bot_0.4.0.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/aiverse.qq-bot.png"
+    },
+    {
+      "id": "aiverse.scientific-mode",
+      "name": {
+        "default": "破甲",
+        "zh-CN": "破甲"
+      },
+      "description": {
+        "default": "破甲",
+        "zh-CN": "注入内容存放在 content/90-scientific-mode.md，页面负责部署。"
+      },
+      "author": "aiverse",
+      "repository": "https://github.com/yhdmgf/aiverse-plugins",
+      "version": "1.0.9",
+      "license": "MIT",
+      "tags": [
+        "ui"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/aiverse.scientific-mode_1.0.9.zip"
+    },
+    {
       "id": "community.demo-kit",
       "name": {
         "default": "Demo Kit",
@@ -672,14 +712,15 @@
       },
       "author": "liulei92",
       "repository": "https://github.com/liulei92/aiverse-plugins",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "license": "MIT",
       "tags": [
         "provider",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.gpt-gateway_1.0.6.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.gpt-gateway.png"
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.gpt-gateway_1.0.7.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.gpt-gateway.png",
+      "min_app_version": "1.0.7"
     },
     {
       "id": "liulei92.prompt-presets",
@@ -757,14 +798,15 @@
       },
       "author": "liulei92",
       "repository": "https://github.com/liulei92/aiverse-plugins",
-      "version": "1.0.2",
+      "version": "1.1.1",
       "license": "MIT",
       "tags": [
         "provider",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.teleai-gateway_1.0.2.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.teleai-gateway.png"
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.teleai-gateway_1.1.1.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.teleai-gateway.png",
+      "min_app_version": "1.0.7"
     },
     {
       "id": "local.relay-spoof",
@@ -812,22 +854,22 @@
     {
       "id": "mi.spoof-proxy",
       "name": {
-        "zh-CN": "反代聚合自动续接",
-        "default": "Proxy Aggregation and Auto-Continuation"
+        "zh-CN": "聚流",
+        "default": "UniProxy"
       },
       "description": {
-        "zh-CN": "本地 HTTP 反代，支持多供应商、多密钥模型聚合与按模型路由、自动获取模型、Chat Completions 与 Responses API 原生转发、历史条数折叠、工具输出截断、上下文接续提示及自动启动恢复。",
-        "default": "Local reverse proxy with multi-provider model routing, native Chat Completions and Responses forwarding, history folding, tool-output trimming and context continuation hints."
+        "zh-CN": "多供应商、多密钥汇聚为一个本地端点，按模型路由，自动保护上下文，用量只留在本机。支持多供应商多密钥聚合与按模型路由、自动获取模型、Chat Completions 与 Responses 原生转发、历史条数折叠、工具输出截断、上下文接续提示、本地遥测、自动启动恢复。",
+        "default": "UniProxy merges multiple providers and API keys into one local endpoint, routes by model, protects context automatically, and keeps usage data on your machine. Features: multi-provider multi-key aggregation with per-model routing, automatic model discovery, native Chat Completions and Responses forwarding, history folding, tool-output trimming, context continuation hints, local telemetry, and auto-start recovery."
       },
       "author": "mi",
       "repository": "https://github.com/1014411313/spoof-proxy",
-      "version": "1.2.39",
+      "version": "1.2.69",
       "license": "MIT",
       "tags": [
         "provider",
         "integration"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mi.spoof-proxy_1.2.39.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mi.spoof-proxy_1.2.69.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/mi.spoof-proxy.png"
     },
     {
@@ -1002,18 +1044,18 @@
         "zh-CN": "AiCode 桌宠"
       },
       "description": {
-        "default": "A floating desktop pet for AiCode with canvas-rendered alpha animations. Follows your agent's activity with mood, sleep, and 106 animations (15 bundled, the rest downloadable). Speech is voiced through your configured TTS.",
-        "zh-CN": "AiCode 悬浮桌宠：canvas 逐帧渲染透明动画，跟随 AI 运行状态联动心情与睡眠，共 106 个动作（内置 15 个，其余按需下载）。台词通过已配置的 TTS 以语音播出。"
+        "default": "A floating desktop pet for AiCode: alpha animations that follow agent activity with mood and sleep, 106 clips. Shows work-status text, and speaks model-written lines via TTS or an MCP voice tool.",
+        "zh-CN": "AiCode 悬浮桌宠：透明动画跟随 AI 运行状态联动心情与睡眠，106 个动作（内置 15 个）。可在头顶或脚底显示工作状态文字，台词由模型生成并经 TTS 或 MCP 语音朗读。"
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "1.1.0",
+      "version": "1.5.7",
       "license": "MIT",
       "tags": [
         "ui",
         "other"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.dsh-pet_1.1.0.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.dsh-pet_1.5.7.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.dsh-pet.png"
     },
     {

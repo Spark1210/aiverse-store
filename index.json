@@ -2,6 +2,26 @@
   "schema_version": 1,
   "plugins": [
     {
+      "id": "adcc.mmsp-bridge",
+      "name": {
+        "default": "MMSP Bridge",
+        "zh-CN": "MMSP 协议桥"
+      },
+      "description": {
+        "default": "Local MMSP protocol bridge for AiCode: converts Chat Completions to MMSP /stream, with chat, image input, tool calls and signature replay. Node.js 22+ required.",
+        "zh-CN": "填写 MMSP 服务地址和密钥，检查连接后按引导接入 AiCode。支持多服务、聊天、图片输入、工具调用及签名回放。需 Node.js 22+。"
+      },
+      "author": "adcc",
+      "repository": "https://github.com/qq1316174657/mmsp-bridge",
+      "version": "1.2.0",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "integration"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/adcc.mmsp-bridge_1.2.0.zip"
+    },
+    {
       "id": "aiverse.qq-bot",
       "name": {
         "default": "QQ Bot Bridge",
@@ -689,14 +709,14 @@
       },
       "author": "lianghuan2191-hub",
       "repository": "https://github.com/lianghuan2191-hub/aicode-xiaoshuogonfan",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "license": "MIT",
       "tags": [
         "skill",
         "ui",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lianghuan2191-hub.novel-workshop_1.1.0.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lianghuan2191-hub.novel-workshop_1.2.0.zip",
       "homepage": "https://github.com/lianghuan2191-hub/aicode-xiaoshuogonfan"
     },
     {
@@ -731,13 +751,13 @@
       },
       "author": "liulei92",
       "repository": "https://github.com/liulei92/aiverse-plugins",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "license": "MIT",
       "tags": [
         "provider",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.dumate-gateway_1.0.22.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.dumate-gateway_1.0.23.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.dumate-gateway.png"
     },
     {
@@ -752,15 +772,14 @@
       },
       "author": "liulei92",
       "repository": "https://github.com/liulei92/aiverse-plugins",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "license": "MIT",
       "tags": [
         "provider",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.gpt-gateway_1.0.7.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.gpt-gateway.png",
-      "min_app_version": "1.0.7"
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.gpt-gateway_1.0.8.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.gpt-gateway.png"
     },
     {
       "id": "liulei92.prompt-presets",
@@ -838,15 +857,14 @@
       },
       "author": "liulei92",
       "repository": "https://github.com/liulei92/aiverse-plugins",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "license": "MIT",
       "tags": [
         "provider",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.teleai-gateway_1.1.1.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.teleai-gateway.png",
-      "min_app_version": "1.0.7"
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.teleai-gateway_1.1.2.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.teleai-gateway.png"
     },
     {
       "id": "local.relay-spoof",
@@ -911,6 +929,28 @@
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/losting886.music_1.6.1.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/losting886.music.png"
+    },
+    {
+      "id": "losting886.shortflow",
+      "name": {
+        "default": "ShortFlow",
+        "zh-CN": "流光 · 短视频",
+        "en": "ShortFlow"
+      },
+      "description": {
+        "default": "Full-screen short-video feed inside AiCode: Bilibili feed, Douyin/Kuaishou link resolver, comments, like & collect, plus an AI session HUD that shows what every running session is thinking, its todo list and streaming answer — with an inline composer to append instructions.",
+        "zh-CN": "把短视频搬进 AiCode。B 站信息流直连，抖音/快手支持分享链接解析与 Cookie 登录；上下滑动刷视频、看评论、点赞收藏。顶部 AI HUD 实时显示每个会话正在思考/正在写什么、Todo 进度与流式正文，可就地追加指令、审批工具调用。含扫码登录、游客低清模式、断点续播、画质/手势/主题等 50+ 项可调参数。"
+      },
+      "author": "losting886",
+      "repository": "https://github.com/losting886/shortflow",
+      "version": "1.10.0",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "integration"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/losting886.shortflow_1.10.0.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/losting886.shortflow.png"
     },
     {
       "id": "mi.spoof-proxy",

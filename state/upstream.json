@@ -1,4 +1,13 @@
 {
+  "adcc.mmsp-bridge": {
+    "patched": false,
+    "sha256": "bcbe277d350a9765eafa1cda3378352bfaebb125651fed4318eaeac621fc8991",
+    "source": "AiCode",
+    "upstream_id": "adcc.mmsp-bridge",
+    "upstream_package_url": null,
+    "upstream_sha256": "bcbe277d350a9765eafa1cda3378352bfaebb125651fed4318eaeac621fc8991",
+    "version": "1.2.0"
+  },
   "aiverse.qq-bot": {
     "patched": false,
     "sha256": "fd97987bc20e5b1bb27d3c10eca9df63e025602fa3473071c2dec06f31dbc51c",
@@ -316,12 +325,12 @@
   },
   "lianghuan2191-hub.novel-workshop": {
     "patched": false,
-    "sha256": "50521752f8f30dc6814b8d0aa5649c8f56a92cce6071b828acca7aa6c981c5bd",
+    "sha256": "d73985420b950d34dac633db203e942bc4fd49f682bf83afd73e4acb973cdafe",
     "source": "AiCode",
     "upstream_id": "lianghuan2191-hub.novel-workshop",
     "upstream_package_url": null,
-    "upstream_sha256": "50521752f8f30dc6814b8d0aa5649c8f56a92cce6071b828acca7aa6c981c5bd",
-    "version": "1.1.0"
+    "upstream_sha256": "d73985420b950d34dac633db203e942bc4fd49f682bf83afd73e4acb973cdafe",
+    "version": "1.2.0"
   },
   "liulei92.clip": {
     "patched": false,
@@ -334,21 +343,21 @@
   },
   "liulei92.dumate-gateway": {
     "patched": false,
-    "sha256": "c3806d3f6b1e5f9f406c420ae381ebbb5461070fa41d007198f7e4b4cb30b220",
+    "sha256": "261dd744e8a9e35c5e12a783c5f2ace8d90f8b4c69ffd5bf972eeaa75e6948dd",
     "source": "liulei92",
     "upstream_id": "liulei92.dumate-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "c3806d3f6b1e5f9f406c420ae381ebbb5461070fa41d007198f7e4b4cb30b220",
-    "version": "1.0.22"
+    "upstream_sha256": "261dd744e8a9e35c5e12a783c5f2ace8d90f8b4c69ffd5bf972eeaa75e6948dd",
+    "version": "1.0.23"
   },
   "liulei92.gpt-gateway": {
     "patched": false,
-    "sha256": "708243f83e71fc3250b057cb2a502cef3b0102b6594ed8f9028969d9ec4a2ae1",
+    "sha256": "1f949a10563865cc8b6764aa632aa73ac8f27d084bb9370ef62f18debf021c23",
     "source": "liulei92",
     "upstream_id": "liulei92.gpt-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "708243f83e71fc3250b057cb2a502cef3b0102b6594ed8f9028969d9ec4a2ae1",
-    "version": "1.0.7"
+    "upstream_sha256": "1f949a10563865cc8b6764aa632aa73ac8f27d084bb9370ef62f18debf021c23",
+    "version": "1.0.8"
   },
   "liulei92.prompt-presets": {
     "patched": false,
@@ -379,12 +388,12 @@
   },
   "liulei92.teleai-gateway": {
     "patched": false,
-    "sha256": "5701c39d6af19b07cccebcb87af3668962161478f75e931d16c94ae4878ddcd7",
+    "sha256": "bc1c85d31459bcc4ec7b5000ddb33cddf6a066a49d7ed87337669977f01e8509",
     "source": "liulei92",
     "upstream_id": "liulei92.teleai-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "5701c39d6af19b07cccebcb87af3668962161478f75e931d16c94ae4878ddcd7",
-    "version": "1.1.1"
+    "upstream_sha256": "bc1c85d31459bcc4ec7b5000ddb33cddf6a066a49d7ed87337669977f01e8509",
+    "version": "1.1.2"
   },
   "local.relay-spoof": {
     "patched": false,
@@ -412,6 +421,15 @@
     "upstream_package_url": null,
     "upstream_sha256": "42f6967a4521381ab33feee135f41b982d2c0822e5305472396b1d43c0d860af",
     "version": "1.6.1"
+  },
+  "losting886.shortflow": {
+    "patched": false,
+    "sha256": "5f39c58acc36833916d1bf53cc379f8cb8bdad37f3dbea4e16791041cdab91b4",
+    "source": "AiCode",
+    "upstream_id": "losting886.shortflow",
+    "upstream_package_url": null,
+    "upstream_sha256": "5f39c58acc36833916d1bf53cc379f8cb8bdad37f3dbea4e16791041cdab91b4",
+    "version": "1.10.0"
   },
   "mi.spoof-proxy": {
     "patched": false,

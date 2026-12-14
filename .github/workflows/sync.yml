@@ -2,7 +2,7 @@ name: Sync upstream plugin stores
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # 每 6 小时跟一次上游
+    - cron: "17 */6 * * *"   # 每 6 小时跟一次上游（错开整点，减少 GitHub 调度延迟/丢弃）
   workflow_dispatch:
   # 只改工具链/配置时立刻重跑；同步提交只碰 index/packages/icons/state，不会再触发，无循环。
   push:
@@ -81,7 +81,15 @@ jobs:
           if [ "$open" -gt 0 ]; then
             num=$(gh issue list --label sync-alert --state open --json number --jq '.[0].number')
             last=$(gh issue view "$num" --json comments --jq '.comments[-1].body // ""' 2>/dev/null || echo "")
-            if [ "$last" = "$(cat /tmp/summary.md)" ]; then
+            # 按失败集合指纹去重（摘要尾部的 HTML 注释），摘要其他内容变化不再重复评论；
+            # 旧评论没有指纹时退回全文比对。
+            fp_new=$(grep -o 'sync-fail-fingerprint: [0-9a-f]*' /tmp/summary.md | awk '{print $2}' || true)
+            fp_old=$(printf '%s' "$last" | grep -o 'sync-fail-fingerprint: [0-9a-f]*' | awk '{print $2}' || true)
+            if [ -n "$fp_new" ] && [ "$fp_new" = "$fp_old" ]; then
+              echo "失败集合指纹与 issue #$num 上一条相同，跳过"
+              exit 0
+            fi
+            if [ -z "$fp_old" ] && [ "$last" = "$(cat /tmp/summary.md)" ]; then
               echo "失败集合与 issue #$num 上一条相同，跳过"
               exit 0
             fi

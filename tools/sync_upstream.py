@@ -13,6 +13,12 @@
      否则安装预览会以 FIELD_INVALID / REPOSITORY_MISMATCH 拒绕。
   2. 客户端优先用 package_url 直链下载，命中就不再调 GitHub API 列 packages/ 目录。
   3. 幂等：内容 sha256 没变就不落盘、不提交；上游下架的插件默认移除。
+  4. 抓取失败不立刻下架（keep-last-good）：FAIL/RETRY 时沿用上一轮的包与索引条目，
+     连续失败超过 MAX_STALE_ROUNDS 轮才真正下架并告警；插件从所有上游索引消失时直接下架。
+  5. GitHub API 暂时不可用（限流/5xx/网络）单独记 RETRY，与「资产不存在」区分，
+     不会因为一次限流把整仓插件误报成抓取失败。
+  6. 已知不兼容插件（sources.json 的 known_incompatible）降级为提示级 KNOWN，
+     不计入告警；拒绝原因一旦变化（出现预期外的新错误）立刻恢复 REJECT 告警。
 """
 
 from __future__ import annotations
@@ -39,6 +45,13 @@ MAX_ARCHIVE = 16 * 1024 * 1024
 MAX_ENTRIES = 512
 MAX_FILE = 4 * 1024 * 1024
 MAX_UNPACKED = 32 * 1024 * 1024
+# keep-last-good 的容忍轮数：每 6 小时一轮，8 轮约 48 小时。
+# 连续失败超过这个轮数仍恢复不了，才下架并计入告警，避免永久保留僵尸条目。
+MAX_STALE_ROUNDS = 8
+
+
+class ApiUnavailable(RuntimeError):
+    """GitHub API 暂时不可用（限流/5xx/网络），属于可重试的暂时失败，不是「资产不存在」。"""
 
 # ---------- AiVerse 侧常量（对齐 PluginManifestParser / PluginManifest / PluginIndexParser）----------
 TOP_KEYS = {
@@ -120,6 +133,19 @@ def get_bytes(url: str, limit: int = MAX_ARCHIVE, accept_json: bool = False) -> 
 
 def get_json(url: str):
     return json.loads(get_bytes(url, limit=MAX_INDEX, accept_json=True))
+
+
+def http_code(err: Exception) -> int | None:
+    m = re.search(r"HTTP (\d{3})", str(err))
+    return int(m.group(1)) if m else None
+
+
+def is_transient(err: Exception) -> bool:
+    """暂时失败：限流、服务端错误、网络问题——下一轮大概率自愈，不应触发下架/告警。"""
+    code = http_code(err)
+    if code is not None:
+        return code in (403, 408, 429) or code >= 500
+    return "网络失败" in str(err) or "timed out" in str(err).lower()
 
 
 # ------------------------------- 校验 -------------------------------
@@ -427,8 +453,13 @@ def resolve_release(entry: dict, cache: dict) -> tuple[str, str] | None:
     if (owner, repo) not in cache:
         try:
             cache[(owner, repo)] = get_json(f"{API}/repos/{owner}/{repo}/releases?per_page=100")
-        except RuntimeError:
-            cache[(owner, repo)] = []
+        except RuntimeError as e:
+            if http_code(e) == 404:
+                # 仓库不存在/转私有：资产确实拿不到，按「找不到包」处理
+                cache[(owner, repo)] = []
+            else:
+                # 限流/5xx/网络：不能把 API 故障误判成资产不存在，整仓插件会一起被误杀
+                raise ApiUnavailable(f"{owner}/{repo} releases 查询失败: {e}") from e
     releases = cache[(owner, repo)] or []
     want = f"{entry['id']}_{entry['version']}.zip"
     for rel in releases:
@@ -453,9 +484,28 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
     state_path = out_dir / "state" / "upstream.json"
     state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.is_file() else {}
 
+    # keep-last-good 需要上一轮的索引与状态：抓取失败时原样沿用上一轮条目。
+    prev_index_path = out_dir / "index.json"
+    prev_entries: dict[str, dict] = {}
+    if prev_index_path.is_file():
+        try:
+            for e in json.loads(prev_index_path.read_text(encoding="utf-8")).get("plugins") or []:
+                if e.get("id"):
+                    prev_entries[e["id"]] = e
+        except (json.JSONDecodeError, OSError):
+            prev_entries = {}
+    prev_state = dict(state)
+    # 上游 id -> 上一轮最终 id（补丁重打包的插件两者不同）
+    prev_final_by_upstream = {
+        (v.get("upstream_id") or k): k for k, v in prev_state.items() if isinstance(v, dict)
+    }
+    known_incompatible: dict = cfg.get("known_incompatible") or {}
+
     report: list[dict] = []
     best: dict[str, dict] = {}
     release_cache: dict = {}
+    # 本轮抓取层失败（FAIL/RETRY），按上游 id 记，用于 keep-last-good 判定
+    fetch_failures: dict[str, list[tuple[str, str]]] = {}
 
     for src in cfg["sources"]:
         name = src["name"]
@@ -485,16 +535,24 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
                 report.append({"source": name, "id": pid, "status": "SKIP", "why": base_errs})
                 continue
 
-            resolved = resolve_nox(item, repo_root) if src["package"] == "package_url" else resolve_release(item, release_cache)
+            try:
+                resolved = resolve_nox(item, repo_root) if src["package"] == "package_url" else resolve_release(item, release_cache)
+            except ApiUnavailable as e:
+                report.append({"source": name, "id": pid, "status": "RETRY", "why": f"GitHub API 暂时不可用: {e}"})
+                fetch_failures.setdefault(pid, []).append(("RETRY", str(e)))
+                continue
             if not resolved:
                 report.append({"source": name, "id": pid, "status": "FAIL", "why": "找不到可下载的插件包"})
+                fetch_failures.setdefault(pid, []).append(("FAIL", "找不到可下载的插件包"))
                 continue
             url, version = resolved
 
             try:
                 blob = get_bytes(url)
             except Exception as e:
-                report.append({"source": name, "id": pid, "status": "FAIL", "why": f"下载失败: {e}"})
+                status = "RETRY" if is_transient(e) else "FAIL"
+                report.append({"source": name, "id": pid, "status": status, "why": f"下载失败: {e}"})
+                fetch_failures.setdefault(pid, []).append((status, f"下载失败: {e}"))
                 continue
             upstream_sha = hashlib.sha256(blob).hexdigest()
 
@@ -502,6 +560,7 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
                 arch_errs = check_archive(zf)
                 if "plugin.json" not in zf.namelist():
                     report.append({"source": name, "id": pid, "status": "FAIL", "why": "包根缺 plugin.json"})
+                    fetch_failures.setdefault(pid, []).append(("FAIL", "包根缺 plugin.json"))
                     continue
                 manifest = json.loads(zf.read("plugin.json").decode("utf-8"))
 
@@ -551,7 +610,13 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
                         warns += [f"{tag}: {s}" for s in suspicious]
 
             if errs:
-                report.append({"source": name, "id": pid, "status": "REJECT", "why": errs, "warns": warns})
+                # 已知不兼容：拒绝原因全部命中预期清单时降级为提示，不进告警计数；
+                # 只要出现一个预期外的新错误，立刻恢复 REJECT，避免把新问题一起吞掉。
+                expected = known_incompatible.get(pid) or []
+                if expected and all(any(x in e for x in expected) for e in errs):
+                    report.append({"source": name, "id": pid, "status": "KNOWN", "why": errs, "warns": warns})
+                else:
+                    report.append({"source": name, "id": pid, "status": "REJECT", "why": errs, "warns": warns})
                 continue
 
             # 同一 id 可能同时出现在多个上游；不做「先到先得」，取版本最高的那份。
@@ -569,6 +634,36 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
                 "repo": mrepo, "warns": warns, "patched": patched,
                 "upstream_sha": upstream_sha, "upstream_id": pid,
             }
+
+    # keep-last-good：本轮抓取失败、但上一轮上架过且包还在的插件，沿用上一轮条目。
+    # 只救 FAIL/RETRY（抓取层问题）；REJECT/KNOWN 是校验层结论，不沿用旧包。
+    # 插件从所有上游索引消失时不会进 fetch_failures，照常下架。
+    ok_upstream_ids = {c["upstream_id"] for c in best.values()}
+    stale_entries: list[dict] = []
+    for pid, fails in sorted(fetch_failures.items()):
+        if pid in ok_upstream_ids or pid in best:
+            continue  # 另一个源已经成功拿到，不需要沿用
+        final_id = prev_final_by_upstream.get(pid) or pid
+        prev_entry = prev_entries.get(final_id)
+        prev_st = prev_state.get(final_id) or {}
+        if not prev_entry or final_id in best:
+            continue
+        prev_pkg = packages_dir / f"{final_id}_{prev_entry.get('version')}.zip"
+        rounds = int(prev_st.get("stale_rounds") or 0)
+        why = "；".join(f"{s}: {w}" for s, w in fails)
+        if rounds >= MAX_STALE_ROUNDS:
+            report.append({"source": prev_st.get("source", "-"), "id": final_id, "status": "FAIL",
+                           "why": f"连续 {rounds} 轮抓取失败仍未恢复，下架（{why}）"})
+            continue
+        if not prev_pkg.is_file():
+            report.append({"source": prev_st.get("source", "-"), "id": final_id, "status": "FAIL",
+                           "why": f"抓取失败且上一轮的包不在仓库里，无法沿用（{why}）"})
+            continue
+        stale_entries.append(prev_entry)
+        state[final_id] = {**prev_st, "stale_rounds": rounds + 1, "last_failure": why}
+        report.append({"source": prev_st.get("source", "-"), "id": final_id, "status": "STALE",
+                       "version": prev_entry.get("version", ""),
+                       "why": f"本轮抓取失败，沿用上一版（第 {rounds + 1}/{MAX_STALE_ROUNDS} 轮）：{why}"})
 
     # 落地：包 + 图标 + 索引条目
     entries = []
@@ -617,10 +712,12 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
             "upstream_id": c["upstream_id"], "upstream_sha256": c["upstream_sha"],
             "patched": c["patched"],
             "upstream_package_url": c["item"].get("package_url"),
+            "stale_rounds": 0,
         }
         report.append({"source": c["source"], "id": pid, "status": "OK",
                        "version": c["version"], "warns": c["warns"]})
 
+    entries.extend(stale_entries)
     index = {"schema_version": 1, "plugins": sorted(entries, key=lambda e: e["id"])}
     if not dry_run:
         out_dir.mkdir(parents=True, exist_ok=True)
@@ -630,13 +727,18 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
         state_path.write_text(json.dumps(state, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
                               encoding="utf-8")
 
-    ok = sum(1 for r in report if r["status"] == "OK")
-    print(f"\n可上架 {ok} 个，跳过/拒绝 {len(report) - ok} 个")
+    ok = sum(1 for r in report if r.get("status") == "OK")
+    stale = sum(1 for r in report if r.get("status") == "STALE")
+    print(f"\n可上架 {ok + stale} 个，跳过/拒绝 {len(report) - ok - stale} 个")
     for r in report:
-        if r["status"] == "OK":
+        if r.get("status") == "OK":
             print(f"  OK      {r['id']} {r['version']}")
+        elif r.get("status") == "STALE":
+            print(f"  STALE   {r['id']} {r['version']}  {r.get('why')}")
+        elif r.get("fatal"):
+            print(f"  FAIL    {r.get('source', '-')}  {r['fatal']}")
         else:
-            print(f"  {r['status']:<7} {r.get('id', '-')}  {r.get('why')}")
+            print(f"  {r.get('status', '-'):<7} {r.get('id', '-')}  {r.get('why')}")
     return index
 
 

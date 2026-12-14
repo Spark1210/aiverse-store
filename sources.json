@@ -2,6 +2,15 @@
   "public_base": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main",
   "patches": "patches.json",
   "audit_mode": "warn",
+  "known_incompatible": {
+    "jieapi.vue-language": ["UNSUPPORTED_CONTRIBUTION:languages"],
+    "arsnyeon.ds-harness-remote": [
+      "UNSUPPORTED_CONTRIBUTION:executionBackends",
+      "UNSUPPORTED_CONTRIBUTION:sessions",
+      "UNSUPPORTED_CONTRIBUTION:workflows",
+      "hook 事件未知:chat.model.changed"
+    ]
+  },
   "sources": [
     {
       "name": "liulei92",

@@ -359,6 +359,15 @@
     "upstream_sha256": "1f949a10563865cc8b6764aa632aa73ac8f27d084bb9370ef62f18debf021c23",
     "version": "1.0.8"
   },
+  "liulei92.loomy-gateway": {
+    "patched": false,
+    "sha256": "2ebb3b78459c05d3514776f0446b280ddc5d062f884da9882d2f51a37e72d02a",
+    "source": "liulei92",
+    "upstream_id": "liulei92.loomy-gateway",
+    "upstream_package_url": null,
+    "upstream_sha256": "2ebb3b78459c05d3514776f0446b280ddc5d062f884da9882d2f51a37e72d02a",
+    "version": "1.0.0"
+  },
   "liulei92.prompt-presets": {
     "patched": false,
     "sha256": "e039996954f1b9dbb5e072a005318a01fa3a8989b5f9a9f832f27593b9eae816",
@@ -433,12 +442,12 @@
   },
   "mi.spoof-proxy": {
     "patched": false,
-    "sha256": "4a23ffd26e5f7a785f0e3d12ccd2a2807e09acceed967c596d5203bcd466fa93",
+    "sha256": "9ccc5b5527aa9788f1aab64bd09dfe3b6bd35c6e5cf3f9e9bfb5eda5251c388a",
     "source": "AiCode",
     "upstream_id": "mi.spoof-proxy",
     "upstream_package_url": null,
-    "upstream_sha256": "4a23ffd26e5f7a785f0e3d12ccd2a2807e09acceed967c596d5203bcd466fa93",
-    "version": "1.2.71"
+    "upstream_sha256": "9ccc5b5527aa9788f1aab64bd09dfe3b6bd35c6e5cf3f9e9bfb5eda5251c388a",
+    "version": "1.2.76"
   },
   "mira-dawn.dsh-purge": {
     "patched": false,

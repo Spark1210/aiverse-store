@@ -782,6 +782,27 @@
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.gpt-gateway.png"
     },
     {
+      "id": "liulei92.loomy-gateway",
+      "name": {
+        "default": "Loomy Gateway",
+        "zh-CN": "Loomy 网关"
+      },
+      "description": {
+        "default": "Self-hosted OpenAI-compatible gateway for Loomy accounts: SMS sign-in, session paste, account pool, model catalog, chat, image generation, points and daily refresh. Request shapes ported from the Loomy client and aimod-cc/agent2api (MIT).",
+        "zh-CN": "把 Loomy 账号接成本地 OpenAI 兼容网关：短信登录、session 粘贴、账号池、模型目录、对话、生图、积分与每日刷新。请求形态移植自 Loomy 客户端与 aimod-cc/agent2api（MIT）。"
+      },
+      "author": "liulei92",
+      "repository": "https://github.com/liulei92/aiverse-plugins",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "tool"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.loomy-gateway_1.0.0.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.loomy-gateway.png"
+    },
+    {
       "id": "liulei92.prompt-presets",
       "name": {
         "default": "Prompt Presets",
@@ -964,13 +985,13 @@
       },
       "author": "mi",
       "repository": "https://github.com/1014411313/spoof-proxy",
-      "version": "1.2.71",
+      "version": "1.2.76",
       "license": "MIT",
       "tags": [
         "provider",
         "integration"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mi.spoof-proxy_1.2.71.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/mi.spoof-proxy_1.2.76.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/mi.spoof-proxy.png"
     },
     {

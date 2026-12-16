@@ -704,19 +704,19 @@
         "zh-CN": "签到网关"
       },
       "description": {
-        "default": "A local multi-site check-in dashboard for New API, Veloera, One API, Sub2API and compatible relay sites. The optional loopback OpenAI relay only uses separate upstream model keys explicitly opted into routing.",
-        "zh-CN": "多站点签到、余额与收益账本、定时任务、悬浮统计和 WebDAV 加密备份。可选本机 OpenAI 兼容网关，支持多上游顺序、轮询或低延迟路由。"
+        "default": "A local multi-site check-in dashboard for New API, Veloera, One API, Sub2API and compatible relay sites. The optional loopback OpenAI relay uses model keys or explicitly enabled Bearer login tokens.",
+        "zh-CN": "多站点签到、余额与收益账本、定时任务、悬浮统计和 WebDAV 加密备份。可选本机 OpenAI 兼容网关，支持模型 Key 或显式启用的网页登录 Bearer 令牌。"
       },
       "author": "lianghuan2191-hub",
       "repository": "https://github.com/lianghuan2191-hub/aicode-qiandaowanguan",
-      "version": "1.4.0",
+      "version": "1.4.2",
       "license": "MIT",
       "tags": [
         "provider",
         "tool",
         "ui"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lianghuan2191-hub.checkin-gateway_1.4.0.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lianghuan2191-hub.checkin-gateway_1.4.2.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/lianghuan2191-hub.checkin-gateway.png",
       "homepage": "https://github.com/lianghuan2191-hub/aicode-qiandaowanguan"
     },
@@ -732,14 +732,14 @@
       },
       "author": "lianghuan2191-hub",
       "repository": "https://github.com/lianghuan2191-hub/aicode-xiaoshuogonfan",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "license": "MIT",
       "tags": [
         "skill",
         "ui",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lianghuan2191-hub.novel-workshop_1.2.0.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lianghuan2191-hub.novel-workshop_1.2.1.zip",
       "homepage": "https://github.com/lianghuan2191-hub/aicode-xiaoshuogonfan"
     },
     {
@@ -1202,6 +1202,51 @@
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/sensenova.gateway_1.4.0.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/sensenova.gateway.png"
+    },
+    {
+      "id": "vanta.gateway",
+      "name": {
+        "default": "VantaGate",
+        "zh-CN": "VantaGate 网关"
+      },
+      "description": {
+        "default": "Local OpenAI-compatible gateway that pools free model channels into a single provider. Runs a resident HTTP server on 127.0.0.1:8888.",
+        "zh-CN": "本地 OpenAI 兼容网关，把多个免费模型渠道汇成一个供应商。插件常驻，在 127.0.0.1:8888 提供标准接口。"
+      },
+      "author": "vanta",
+      "repository": "https://github.com/Hye-steam/VantaCode",
+      "version": "1.0.184",
+      "license": "GPL-3.0",
+      "tags": [
+        "provider",
+        "integration"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/vanta.gateway_1.0.184.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/vanta.gateway.png",
+      "homepage": "https://github.com/Hye-steam/VantaCode"
+    },
+    {
+      "id": "wxichen.bohrium-gateway",
+      "name": {
+        "default": "Bohrium Gateway (Fixed)",
+        "zh-CN": "Bohrium 网关（修）"
+      },
+      "description": {
+        "default": "Connect a Bohrium account pool to AiCode: registers a local OpenAI-compatible model gateway backed by web-session direct model calls (scix/llm), supports WeChat QR, phone code, email code and password login plus credential import, and helps with the 10000 client photon benefit and daily tasks. Bohrium recently changed its API policy: the official API Key now only works with account balance, and invite / 7-item novice task activities are closed, so some legacy features are limited.",
+        "zh-CN": "把 Bohrium（玻尔）账号池接入 AiCode：注册本地 OpenAI 兼容模型网关（官方 API Key 现仅能使用账户余额，已改为网页登录态直调会话模型），支持微信扫码、手机号验证码、邮箱验证码、账号密码登录及凭证导入；登录后协助领取官方 Windows 客户端 10000 光子、自动完成每日任务，活动开放后自动完成新手任务。Bohrium 官方近期调整接口策略，插件内大部分依赖旧接口的能力已失效或受限；本插件不包含邀请码绑定。"
+      },
+      "author": "wxichen",
+      "repository": "https://github.com/wxichen/aicode-plugins",
+      "version": "1.0.6",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "integration",
+        "ui"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.bohrium-gateway_1.0.6.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.bohrium-gateway.png",
+      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/bohrium-gateway"
     },
     {
       "id": "wxichen.dsh-pet",

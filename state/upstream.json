@@ -361,23 +361,23 @@
   },
   "lianghuan2191-hub.checkin-gateway": {
     "patched": false,
-    "sha256": "89d7a554a27679347720968d9859c1e6b66ab09fc918c9ebadaf7343af898fe4",
+    "sha256": "c1bf07502fd050ca4c71a9fe34a0cfcb025b11d73975daddd3821f3129964e04",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "lianghuan2191-hub.checkin-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "89d7a554a27679347720968d9859c1e6b66ab09fc918c9ebadaf7343af898fe4",
-    "version": "1.4.0"
+    "upstream_sha256": "c1bf07502fd050ca4c71a9fe34a0cfcb025b11d73975daddd3821f3129964e04",
+    "version": "1.4.2"
   },
   "lianghuan2191-hub.novel-workshop": {
     "patched": false,
-    "sha256": "d73985420b950d34dac633db203e942bc4fd49f682bf83afd73e4acb973cdafe",
+    "sha256": "32fa5df8ba78d39fb1570e4e98af0da3a0804ae537c81c801ea0e6f36be86864",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "lianghuan2191-hub.novel-workshop",
     "upstream_package_url": null,
-    "upstream_sha256": "d73985420b950d34dac633db203e942bc4fd49f682bf83afd73e4acb973cdafe",
-    "version": "1.2.0"
+    "upstream_sha256": "32fa5df8ba78d39fb1570e4e98af0da3a0804ae537c81c801ea0e6f36be86864",
+    "version": "1.2.1"
   },
   "liulei92.clip": {
     "patched": false,
@@ -598,6 +598,26 @@
     "upstream_package_url": null,
     "upstream_sha256": "054d658e4e533eee2aae87b8237d03da3f24d6d8ca562864e6f18ec9aef914e4",
     "version": "1.4.0"
+  },
+  "vanta.gateway": {
+    "patched": false,
+    "sha256": "af62f51db45cabb8d82392f00fd5edeb3cfd6cad73db9e7b35c6580af9b28985",
+    "source": "AiCode",
+    "stale_rounds": 0,
+    "upstream_id": "vanta.gateway",
+    "upstream_package_url": null,
+    "upstream_sha256": "af62f51db45cabb8d82392f00fd5edeb3cfd6cad73db9e7b35c6580af9b28985",
+    "version": "1.0.184"
+  },
+  "wxichen.bohrium-gateway": {
+    "patched": false,
+    "sha256": "741bb05673f2c1ba03d4a4ac81bce503d7be7ca29899cf221c82cd7fabd87e59",
+    "source": "AiCode",
+    "stale_rounds": 0,
+    "upstream_id": "wxichen.bohrium-gateway",
+    "upstream_package_url": null,
+    "upstream_sha256": "741bb05673f2c1ba03d4a4ac81bce503d7be7ca29899cf221c82cd7fabd87e59",
+    "version": "1.0.6"
   },
   "wxichen.dsh-pet": {
     "patched": false,

@@ -709,14 +709,14 @@
       },
       "author": "lianghuan2191-hub",
       "repository": "https://github.com/lianghuan2191-hub/aicode-qiandaowanguan",
-      "version": "1.4.3",
+      "version": "1.4.4",
       "license": "MIT",
       "tags": [
         "provider",
         "tool",
         "ui"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lianghuan2191-hub.checkin-gateway_1.4.3.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lianghuan2191-hub.checkin-gateway_1.4.4.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/lianghuan2191-hub.checkin-gateway.png",
       "homepage": "https://github.com/lianghuan2191-hub/aicode-qiandaowanguan"
     },
@@ -1215,13 +1215,13 @@
       },
       "author": "vanta",
       "repository": "https://github.com/Hye-steam/VantaCode",
-      "version": "1.0.184",
+      "version": "1.0.185",
       "license": "GPL-3.0",
       "tags": [
         "provider",
         "integration"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/vanta.gateway_1.0.184.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/vanta.gateway_1.0.185.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/vanta.gateway.png",
       "homepage": "https://github.com/Hye-steam/VantaCode"
     },
@@ -1237,14 +1237,14 @@
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "1.0.10",
+      "version": "1.0.12",
       "license": "MIT",
       "tags": [
         "provider",
         "integration",
         "ui"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.bohrium-gateway_1.0.10.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.bohrium-gateway_1.0.12.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.bohrium-gateway.png",
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/bohrium-gateway"
     },

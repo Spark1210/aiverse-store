@@ -361,13 +361,13 @@
   },
   "lianghuan2191-hub.checkin-gateway": {
     "patched": false,
-    "sha256": "577c71b34ef1c9e59804d297af9dd845b95a752099214fab748e6f93b8c5d2de",
+    "sha256": "e75bb05097c13329fa760aa9f4c16ae6613519492b60bf255ac971b5609a2675",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "lianghuan2191-hub.checkin-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "577c71b34ef1c9e59804d297af9dd845b95a752099214fab748e6f93b8c5d2de",
-    "version": "1.4.3"
+    "upstream_sha256": "e75bb05097c13329fa760aa9f4c16ae6613519492b60bf255ac971b5609a2675",
+    "version": "1.4.4"
   },
   "lianghuan2191-hub.novel-workshop": {
     "patched": false,
@@ -601,23 +601,23 @@
   },
   "vanta.gateway": {
     "patched": false,
-    "sha256": "af62f51db45cabb8d82392f00fd5edeb3cfd6cad73db9e7b35c6580af9b28985",
+    "sha256": "1b785e437e5488682af86413558709b45682a938335b210f70e28aba20ee1197",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "vanta.gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "af62f51db45cabb8d82392f00fd5edeb3cfd6cad73db9e7b35c6580af9b28985",
-    "version": "1.0.184"
+    "upstream_sha256": "1b785e437e5488682af86413558709b45682a938335b210f70e28aba20ee1197",
+    "version": "1.0.185"
   },
   "wxichen.bohrium-gateway": {
     "patched": false,
-    "sha256": "53ad28c60ede46429ba6e8570a52aad5aee999d04bc18ba05959c2eeca238fcc",
+    "sha256": "0d29c53ba78f89e29f70e30011c977f28547e5a7882ce30b22d7c513a06ffff6",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.bohrium-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "53ad28c60ede46429ba6e8570a52aad5aee999d04bc18ba05959c2eeca238fcc",
-    "version": "1.0.10"
+    "upstream_sha256": "0d29c53ba78f89e29f70e30011c977f28547e5a7882ce30b22d7c513a06ffff6",
+    "version": "1.0.12"
   },
   "wxichen.dsh-pet": {
     "patched": false,

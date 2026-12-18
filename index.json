@@ -683,6 +683,28 @@
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/lcs.mcp-market.png"
     },
     {
+      "id": "lcs.skill-market",
+      "name": {
+        "default": "Skill Market",
+        "zh-CN": "技能市场"
+      },
+      "description": {
+        "default": "Search AI skills across SkillHub, ClaudeSkills.club, skills.sh and GitHub, preview SKILL.md, translate English skills into Chinese, and install a skill into ~/.aicode/skills with one tap so the next chat session can use it.",
+        "zh-CN": "跨站搜索 AI 技能：接入腾讯 SkillHub、ClaudeSkills.club、skills.sh 与 GitHub 四个技能站，关键词搜索、查看 SKILL.md 预览，内置英译中翻译（自动翻译描述与正文），一键安装到本应用的全局技能目录（~/.aicode/skills），新开会话即可使用。"
+      },
+      "author": "lcs",
+      "repository": "https://github.com/Hakusho1dhsj/wuziqi",
+      "version": "1.1.0",
+      "license": "MIT",
+      "tags": [
+        "skill",
+        "tool",
+        "ui"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lcs.skill-market_1.1.0.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/lcs.skill-market.png"
+    },
+    {
       "id": "lcs.workbuddy",
       "name": "WorkBuddy 助手",
       "description": "在容器内运行 WorkBuddy（codebuddy.ai / workbuddy.ai）本地 OpenAI 兼容网关：账号池轮换、令牌自动刷新、失败账号冷却，自动注入 WorkBuddy 专有请求头并支持 SSE 流式转发。面板可设备码登录或导入凭证、查看额度与成长任务、每日签到，并把 http://127.0.0.1:18913/v1 直接接进 AiCode 的 provider。",
@@ -732,14 +754,15 @@
       },
       "author": "lianghuan2191-hub",
       "repository": "https://github.com/lianghuan2191-hub/aicode-xiaoshuogonfan",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "license": "MIT",
       "tags": [
         "skill",
         "ui",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lianghuan2191-hub.novel-workshop_1.2.1.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lianghuan2191-hub.novel-workshop_1.3.0.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/lianghuan2191-hub.novel-workshop.png",
       "homepage": "https://github.com/lianghuan2191-hub/aicode-xiaoshuogonfan"
     },
     {
@@ -832,18 +855,18 @@
         "zh-CN": "Loomy 网关"
       },
       "description": {
-        "default": "Self-hosted OpenAI-compatible gateway for Loomy accounts: SMS sign-in, session paste, account pool, model catalog, chat, image generation and points refresh. Request shapes ported from the Loomy client and aimod-cc/agent2api (MIT).",
-        "zh-CN": "把 Loomy 账号接成本地 OpenAI 兼容网关：短信登录、session 粘贴、账号池、模型目录、对话、生图、积分刷新。请求形态移植自 Loomy 客户端与 aimod-cc/agent2api（MIT）。"
+        "default": "Self-hosted OpenAI-compatible gateway for Loomy accounts: SMS sign-in, session paste, account pool, model catalog, chat, image generation, points refresh and the daily website check-in (needs the loomy_web_session cookie). Request shapes ported from the Loomy client and aimod-cc/agent2api (MIT).",
+        "zh-CN": "把 Loomy 账号接成本地 OpenAI 兼容网关：短信登录、session 粘贴、账号池、模型目录、对话、生图、积分刷新，以及网页端的每日签到（需填 loomy_web_session 网页会话）。请求形态移植自 Loomy 客户端与 aimod-cc/agent2api（MIT）。"
       },
       "author": "liulei92",
       "repository": "https://github.com/liulei92/aiverse-plugins",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "license": "MIT",
       "tags": [
         "provider",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.loomy-gateway_1.0.4.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.loomy-gateway_1.0.5.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.loomy-gateway.png"
     },
     {
@@ -1224,29 +1247,6 @@
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/vanta.gateway_1.0.185.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/vanta.gateway.png",
       "homepage": "https://github.com/Hye-steam/VantaCode"
-    },
-    {
-      "id": "wxichen.bohrium-gateway",
-      "name": {
-        "default": "Bohrium Gateway (Fixed)",
-        "zh-CN": "Bohrium 网关（修）"
-      },
-      "description": {
-        "default": "Connect a Bohrium account pool to AiCode: registers a local OpenAI-compatible model gateway backed by web-session direct model calls (scix/llm), supports WeChat QR, phone code, email code and password login via the embedded official login page, and credential import. Bohrium currently only keeps the newcomer bonus quota: daily tasks, the Windows 10000 client photon benefit, the 7-item novice tasks and invite activities are closed; the official model gateway API Key now only works with account balance.",
-        "zh-CN": "把 Bohrium（玻尔）账号池接入 AiCode：注册本地 OpenAI 兼容模型网关（官方 API Key 现仅能使用账户余额，已改为网页登录态直调会话模型），登录页内嵌官方登录页，支持微信扫码、手机号验证码、邮箱验证码、账号密码登录及凭证导入。Bohrium 官方当前只保留新人赠送额度，每日任务、Windows 客户端 10000 光子、 7 项新手任务与邀请活动均已关闭；本插件不包含邀请码绑定。"
-      },
-      "author": "wxichen",
-      "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "1.0.12",
-      "license": "MIT",
-      "tags": [
-        "provider",
-        "integration",
-        "ui"
-      ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.bohrium-gateway_1.0.12.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.bohrium-gateway.png",
-      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/bohrium-gateway"
     },
     {
       "id": "wxichen.dsh-pet",

@@ -694,14 +694,14 @@
       },
       "author": "lcs",
       "repository": "https://github.com/Hakusho1dhsj/wuziqi",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "license": "MIT",
       "tags": [
         "skill",
         "tool",
         "ui"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lcs.skill-market_1.1.0.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lcs.skill-market_1.2.0.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/lcs.skill-market.png"
     },
     {
@@ -1021,23 +1021,23 @@
     {
       "id": "losting886.shortflow",
       "name": {
-        "default": "ShortFlow",
-        "zh-CN": "流光 · 短视频",
-        "en": "ShortFlow"
+        "default": "ShortFlow · 全新升级",
+        "zh-CN": "流光 · 短视频 [全新升级]",
+        "en": "ShortFlow [New Upgrade]"
       },
       "description": {
-        "default": "Full-screen short-video feed inside AiCode: Bilibili feed, Douyin/Kuaishou link resolver, comments, like & collect, plus an AI session HUD that shows what every running session is thinking, its todo list and streaming answer — with an inline composer to append instructions.",
-        "zh-CN": "把短视频搬进 AiCode。B 站信息流直连，抖音/快手支持分享链接解析与 Cookie 登录；上下滑动刷视频、看评论、点赞收藏。顶部 AI HUD 实时显示每个会话正在思考/正在写什么、Todo 进度与流式正文，可就地追加指令、审批工具调用。含扫码登录、游客低清模式、断点续播、画质/手势/主题等 50+ 项可调参数。"
+        "default": "A Bilibili-style client inside AiCode: five bottom-tab pages, a full video detail page (intro, collection, tags, related videos, like/coin/favorite/follow/share, UP card), Bilibili-style comments with reply previews and reply pages, plus an AI session dock with streaming answer and todo list. All panels are full pages, never modal sheets.",
+        "zh-CN": "把 B 站搬进 AiCode：仿 B 站首页/排行/搜索/我的/设置五个底部导航页，点击视频进入完整详情页（简介、合集、标签、相关推荐、点赞投币收藏关注分享、UP 主卡片），评论区仿 B 站支持楼中楼预览与回复页；播放页顶部 AI 工作台实时显示多会话状态、任务清单与流式正文，可折叠且可调透明度与高度；支持扫码/Cookie 登录、系统悬浮窗（可拖动、可关闭）、断点续播等 50+ 项功能与 30+ 项设置。"
       },
       "author": "losting886",
       "repository": "https://github.com/losting886/shortflow",
-      "version": "1.10.0",
+      "version": "3.0.0",
       "license": "MIT",
       "tags": [
         "ui",
         "integration"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/losting886.shortflow_1.10.0.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/losting886.shortflow_3.0.0.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/losting886.shortflow.png"
     },
     {

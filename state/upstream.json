@@ -351,13 +351,13 @@
   },
   "lcs.skill-market": {
     "patched": false,
-    "sha256": "3ed612522ca94010074869cc0aa76e712377b6f716dab9e5c1b50e074e1cdfce",
+    "sha256": "7ceaa0ad2ec7dbb534a3707e0093d9e91c6c5dde61570e6f3179ca8051ad888a",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "lcs.skill-market",
     "upstream_package_url": null,
-    "upstream_sha256": "3ed612522ca94010074869cc0aa76e712377b6f716dab9e5c1b50e074e1cdfce",
-    "version": "1.1.0"
+    "upstream_sha256": "7ceaa0ad2ec7dbb534a3707e0093d9e91c6c5dde61570e6f3179ca8051ad888a",
+    "version": "1.2.0"
   },
   "lcs.workbuddy": {
     "patched": false,
@@ -511,13 +511,13 @@
   },
   "losting886.shortflow": {
     "patched": false,
-    "sha256": "5f39c58acc36833916d1bf53cc379f8cb8bdad37f3dbea4e16791041cdab91b4",
+    "sha256": "8fdb6965464f01dc05677cc37f796811538a8e9ca1be5040103057f4ae6321f1",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "losting886.shortflow",
     "upstream_package_url": null,
-    "upstream_sha256": "5f39c58acc36833916d1bf53cc379f8cb8bdad37f3dbea4e16791041cdab91b4",
-    "version": "1.10.0"
+    "upstream_sha256": "8fdb6965464f01dc05677cc37f796811538a8e9ca1be5040103057f4ae6321f1",
+    "version": "3.0.0"
   },
   "mi.spoof-proxy": {
     "patched": false,

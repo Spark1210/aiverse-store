@@ -818,13 +818,13 @@
       },
       "author": "liulei92",
       "repository": "https://github.com/liulei92/aiverse-plugins",
-      "version": "1.0.25",
+      "version": "1.0.26",
       "license": "MIT",
       "tags": [
         "provider",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.dumate-gateway_1.0.25.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.dumate-gateway_1.0.26.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.dumate-gateway.png"
     },
     {
@@ -860,13 +860,13 @@
       },
       "author": "liulei92",
       "repository": "https://github.com/liulei92/aiverse-plugins",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "license": "MIT",
       "tags": [
         "provider",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.loomy-gateway_1.0.5.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.loomy-gateway_1.0.6.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.loomy-gateway.png"
     },
     {
@@ -1015,8 +1015,8 @@
         "ui",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/52971bd2a44876387ca9699538c816b0b1d26a02/packages/losting886.music_1.6.1.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/52971bd2a44876387ca9699538c816b0b1d26a02/icons/losting886.music.png"
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/losting886.music_1.6.1.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/losting886.music.png"
     },
     {
       "id": "losting886.shortflow",

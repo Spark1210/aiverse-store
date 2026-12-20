@@ -411,13 +411,13 @@
   },
   "liulei92.dumate-gateway": {
     "patched": false,
-    "sha256": "944f62b486f9843080a4d6a14882e946872963102b4878dabc0386bd32716401",
+    "sha256": "da469fc11772af499b9d37a0f27c92453e9315aeb8c7f7668a8fdefd031bafb4",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.dumate-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "944f62b486f9843080a4d6a14882e946872963102b4878dabc0386bd32716401",
-    "version": "1.0.25"
+    "upstream_sha256": "da469fc11772af499b9d37a0f27c92453e9315aeb8c7f7668a8fdefd031bafb4",
+    "version": "1.0.26"
   },
   "liulei92.gpt-gateway": {
     "patched": false,
@@ -431,13 +431,13 @@
   },
   "liulei92.loomy-gateway": {
     "patched": false,
-    "sha256": "4219011c890f93ddd87f12856f856034cb04e8f9f57b550b65062ca65c975c78",
+    "sha256": "b6880638ace7d2aea79f5de0fac4722d699b09f83b5192ca7eb955ee057ec11a",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.loomy-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "4219011c890f93ddd87f12856f856034cb04e8f9f57b550b65062ca65c975c78",
-    "version": "1.0.5"
+    "upstream_sha256": "b6880638ace7d2aea79f5de0fac4722d699b09f83b5192ca7eb955ee057ec11a",
+    "version": "1.0.6"
   },
   "liulei92.prompt-presets": {
     "patched": false,
@@ -500,10 +500,11 @@
     "version": "1.0.3"
   },
   "losting886.music": {
+    "last_failure": "REJECT: 单文件过大 dist/pages/assets/AuroraSansSC-Bold-CxYSlI08.woff2",
     "patched": false,
     "sha256": "42f6967a4521381ab33feee135f41b982d2c0822e5305472396b1d43c0d860af",
     "source": "AiCode",
-    "stale_rounds": 0,
+    "stale_rounds": 1,
     "upstream_id": "losting886.music",
     "upstream_package_url": null,
     "upstream_sha256": "42f6967a4521381ab33feee135f41b982d2c0822e5305472396b1d43c0d860af",

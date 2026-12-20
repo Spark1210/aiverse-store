@@ -1251,22 +1251,22 @@
     {
       "id": "wxichen.dsh-pet",
       "name": {
-        "default": "DSH Pet",
-        "zh-CN": "AiCode 桌宠"
+        "default": "AiCode Pet (Multi-Pet)",
+        "zh-CN": "AiCode 桌宠（多桌宠）"
       },
       "description": {
-        "default": "A floating desktop pet for AiCode: alpha animations that follow agent activity with mood and sleep, 106 clips. Shows work-status text, and speaks model-written lines via TTS or an MCP voice tool.",
-        "zh-CN": "AiCode 悬浮桌宠：透明动画跟随 AI 运行状态联动心情与睡眠，106 个动作（内置 15 个）。可在头顶或脚底显示工作状态文字，台词由模型生成并经 TTS 或 MCP 语音朗读。"
+        "default": "Floating desktop pets for AiCode. Transparent animations react to agent activity, mood and sleep; work-status text can sit above the pet or at its feet, and lines written by the model are spoken through TTS or an MCP voice tool. Optional 16 AI Sisters character pack: switch the pet character, or show up to 3 characters on screen at once, with mirror-accelerated downloads and per-character animation lists.",
+        "zh-CN": "AiCode 悬浮桌宠：透明动画随 AI 运行状态联动心情与睡眠；可在头顶或脚底显示工作状态文字，台词由模型生成并经 TTS 或 MCP 语音朗读。可选 16 位 AI 姐妹角色包：可切换桌宠角色，或最多 3 位角色同屏；支持镜像加速下载与按角色查看动画清单。"
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "1.5.7",
+      "version": "1.6.9",
       "license": "MIT",
       "tags": [
         "ui",
         "other"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.dsh-pet_1.5.7.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.dsh-pet_1.6.9.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.dsh-pet.png"
     },
     {
@@ -1335,6 +1335,28 @@
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.memory_1.0.1.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.memory.png",
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/memory-manager"
+    },
+    {
+      "id": "wxichen.perks",
+      "name": {
+        "default": "Free Model Perks",
+        "zh-CN": "免费模型福利"
+      },
+      "description": {
+        "default": "Curated free model perks in one place: limited-time web chat offers, free OpenAI-compatible APIs with one-tap provider import, and sign-up rewards with countdowns. The perk list updates remotely without reinstalling the plugin, and expiry states are always computed in Beijing time.",
+        "zh-CN": "汇总能免费白嫖的模型福利：网页限免体验、可直接导入的免费 API、自行注册领取的福利，带截止倒计时。福利清单支持远程更新，不用重新安装插件；到期状态统一按北京时间计算。"
+      },
+      "author": "wxichen",
+      "repository": "https://github.com/wxichen/aicode-plugins",
+      "version": "1.0.8",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "provider"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.perks_1.0.8.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.perks.png",
+      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/perks"
     },
     {
       "id": "wxichen.yunget",

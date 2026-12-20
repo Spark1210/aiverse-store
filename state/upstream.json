@@ -499,6 +499,16 @@
     "upstream_sha256": "1f3ab2dc894bd4b7d2bee17fe33cfbd35ea52f3b799f672a273ddfd8ddc48687",
     "version": "1.0.3"
   },
+  "losting886.music": {
+    "patched": false,
+    "sha256": "42f6967a4521381ab33feee135f41b982d2c0822e5305472396b1d43c0d860af",
+    "source": "AiCode",
+    "stale_rounds": 0,
+    "upstream_id": "losting886.music",
+    "upstream_package_url": null,
+    "upstream_sha256": "42f6967a4521381ab33feee135f41b982d2c0822e5305472396b1d43c0d860af",
+    "version": "1.6.1"
+  },
   "losting886.shortflow": {
     "patched": false,
     "sha256": "8fdb6965464f01dc05677cc37f796811538a8e9ca1be5040103057f4ae6321f1",

@@ -13,8 +13,10 @@
      否则安装预览会以 FIELD_INVALID / REPOSITORY_MISMATCH 拒绕。
   2. 客户端优先用 package_url 直链下载，命中就不再调 GitHub API 列 packages/ 目录。
   3. 幂等：内容 sha256 没变就不落盘、不提交；上游下架的插件默认移除。
-  4. 抓取失败不立刻下架（keep-last-good）：FAIL/RETRY 时沿用上一轮的包与索引条目，
-     连续失败超过 MAX_STALE_ROUNDS 轮才真正下架并告警；插件从所有上游索引消失时直接下架。
+  4. 本轮拿不到合格新版不立刻下架（keep-last-good）：抓取 FAIL/RETRY、以及曾上架
+     插件本轮校验 REJECT 时，沿用上一轮的包与索引条目，连续失败超过
+     MAX_STALE_ROUNDS 轮才真正下架并告警；插件从所有上游索引消失时直接下架。
+     上一轮的包若已被 prune，按上一轮条目的 package_url 回源恢复并校验 sha256。
   5. GitHub API 暂时不可用（限流/5xx/网络）单独记 RETRY，与「资产不存在」区分，
      不会因为一次限流把整仓插件误报成抓取失败。
   6. 已知不兼容插件（sources.json 的 known_incompatible）降级为提示级 KNOWN，
@@ -504,8 +506,9 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
     report: list[dict] = []
     best: dict[str, dict] = {}
     release_cache: dict = {}
-    # 本轮抓取层失败（FAIL/RETRY），按上游 id 记，用于 keep-last-good 判定
-    fetch_failures: dict[str, list[tuple[str, str]]] = {}
+    # 本轮未拿到合格新版（抓取 FAIL/RETRY + 曾上架插件校验 REJECT），
+    # 按上游 id 记，用于 keep-last-good 判定
+    keep_failures: dict[str, list[tuple[str, str]]] = {}
 
     for src in cfg["sources"]:
         name = src["name"]
@@ -539,11 +542,11 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
                 resolved = resolve_nox(item, repo_root) if src["package"] == "package_url" else resolve_release(item, release_cache)
             except ApiUnavailable as e:
                 report.append({"source": name, "id": pid, "status": "RETRY", "why": f"GitHub API 暂时不可用: {e}"})
-                fetch_failures.setdefault(pid, []).append(("RETRY", str(e)))
+                keep_failures.setdefault(pid, []).append(("RETRY", str(e)))
                 continue
             if not resolved:
                 report.append({"source": name, "id": pid, "status": "FAIL", "why": "找不到可下载的插件包"})
-                fetch_failures.setdefault(pid, []).append(("FAIL", "找不到可下载的插件包"))
+                keep_failures.setdefault(pid, []).append(("FAIL", "找不到可下载的插件包"))
                 continue
             url, version = resolved
 
@@ -552,7 +555,7 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
             except Exception as e:
                 status = "RETRY" if is_transient(e) else "FAIL"
                 report.append({"source": name, "id": pid, "status": status, "why": f"下载失败: {e}"})
-                fetch_failures.setdefault(pid, []).append((status, f"下载失败: {e}"))
+                keep_failures.setdefault(pid, []).append((status, f"下载失败: {e}"))
                 continue
             upstream_sha = hashlib.sha256(blob).hexdigest()
 
@@ -560,7 +563,7 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
                 arch_errs = check_archive(zf)
                 if "plugin.json" not in zf.namelist():
                     report.append({"source": name, "id": pid, "status": "FAIL", "why": "包根缺 plugin.json"})
-                    fetch_failures.setdefault(pid, []).append(("FAIL", "包根缺 plugin.json"))
+                    keep_failures.setdefault(pid, []).append(("FAIL", "包根缺 plugin.json"))
                     continue
                 manifest = json.loads(zf.read("plugin.json").decode("utf-8"))
 
@@ -615,6 +618,11 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
                 expected = known_incompatible.get(pid) or []
                 if expected and all(any(x in e for x in expected) for e in errs):
                     report.append({"source": name, "id": pid, "status": "KNOWN", "why": errs, "warns": warns})
+                elif final_id in prev_entries or (prev_final_by_upstream.get(pid) or pid) in prev_entries:
+                    # 曾上架插件本轮校验被拒：不立刻下架，先走 keep-last-good 沿用
+                    # 上一版（STALE），连续超轮数仍被拒才下架告警。报告行由
+                    # keep-last-good 段统一出（STALE 或过期 FAIL），这里不重复报 REJECT。
+                    keep_failures.setdefault(pid, []).append(("REJECT", "；".join(errs)))
                 else:
                     report.append({"source": name, "id": pid, "status": "REJECT", "why": errs, "warns": warns})
                 continue
@@ -635,12 +643,13 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
                 "upstream_sha": upstream_sha, "upstream_id": pid,
             }
 
-    # keep-last-good：本轮抓取失败、但上一轮上架过且包还在的插件，沿用上一轮条目。
-    # 只救 FAIL/RETRY（抓取层问题）；REJECT/KNOWN 是校验层结论，不沿用旧包。
-    # 插件从所有上游索引消失时不会进 fetch_failures，照常下架。
+    # keep-last-good：本轮未拿到合格新版（抓取 FAIL/RETRY 或曾上架插件校验
+    # REJECT）、但上一轮上架过的插件，沿用上一轮条目与包。KNOWN 是已知不兼容
+    # 的校验层结论，不沿用旧包。插件从所有上游索引消失时不会进 keep_failures，
+    # 照常下架。
     ok_upstream_ids = {c["upstream_id"] for c in best.values()}
     stale_entries: list[dict] = []
-    for pid, fails in sorted(fetch_failures.items()):
+    for pid, fails in sorted(keep_failures.items()):
         if pid in ok_upstream_ids or pid in best:
             continue  # 另一个源已经成功拿到，不需要沿用
         final_id = prev_final_by_upstream.get(pid) or pid
@@ -653,17 +662,49 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
         why = "；".join(f"{s}: {w}" for s, w in fails)
         if rounds >= MAX_STALE_ROUNDS:
             report.append({"source": prev_st.get("source", "-"), "id": final_id, "status": "FAIL",
-                           "why": f"连续 {rounds} 轮抓取失败仍未恢复，下架（{why}）"})
+                           "why": f"连续 {rounds} 轮未恢复，下架（{why}）"})
             continue
+        entry = dict(prev_entry)
         if not prev_pkg.is_file():
-            report.append({"source": prev_st.get("source", "-"), "id": final_id, "status": "FAIL",
-                           "why": f"抓取失败且上一轮的包不在仓库里，无法沿用（{why}）"})
-            continue
-        stale_entries.append(prev_entry)
+            # 上一轮的包已被 prune：按上一轮条目的 package_url 回源恢复，
+            # 并用 state 里记的 sha256 验真，验不过不沿用。
+            restored = False
+            url = str(prev_entry.get("package_url") or "")
+            if url.startswith(("http://", "https://")):
+                try:
+                    blob = get_bytes(url)
+                    want = prev_st.get("sha256")
+                    if not want or hashlib.sha256(blob).hexdigest() == want:
+                        if not dry_run:
+                            packages_dir.mkdir(parents=True, exist_ok=True)
+                            prev_pkg.write_bytes(blob)
+                        restored = True
+                except Exception:
+                    restored = False
+            if not restored:
+                report.append({"source": prev_st.get("source", "-"), "id": final_id, "status": "FAIL",
+                               "why": f"上一轮的包不在仓库里且回源恢复失败，无法沿用（{why}）"})
+                continue
+            entry["package_url"] = f"{public_base}/packages/{prev_pkg.name}"
+            # 图标同样可能已被 prune：logo 指向历史地址时回源恢复并归一化。
+            logo = str(entry.get("logo") or "")
+            if logo.startswith(("http://", "https://")):
+                ext = os.path.splitext(urllib.parse.urlparse(logo).path)[1] or ".png"
+                icon_path = icons_dir / f"{final_id}{ext}"
+                if not icon_path.is_file():
+                    try:
+                        data = get_bytes(logo, limit=512 * 1024)
+                        if not dry_run:
+                            icons_dir.mkdir(parents=True, exist_ok=True)
+                            icon_path.write_bytes(data)
+                        entry["logo"] = f"{public_base}/icons/{final_id}{ext}"
+                    except Exception:
+                        pass
+        stale_entries.append(entry)
         state[final_id] = {**prev_st, "stale_rounds": rounds + 1, "last_failure": why}
         report.append({"source": prev_st.get("source", "-"), "id": final_id, "status": "STALE",
                        "version": prev_entry.get("version", ""),
-                       "why": f"本轮抓取失败，沿用上一版（第 {rounds + 1}/{MAX_STALE_ROUNDS} 轮）：{why}"})
+                       "why": f"本轮未拿到合格新版，沿用上一版（第 {rounds + 1}/{MAX_STALE_ROUNDS} 轮）：{why}"})
 
     # 落地：包 + 图标 + 索引条目
     entries = []

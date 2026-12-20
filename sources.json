@@ -9,7 +9,8 @@
       "UNSUPPORTED_CONTRIBUTION:sessions",
       "UNSUPPORTED_CONTRIBUTION:workflows",
       "hook 事件未知:chat.model.changed"
-    ]
+    ],
+    "vanta.niang": ["hook 事件未知:agent.permission.requested"]
   },
   "sources": [
     {

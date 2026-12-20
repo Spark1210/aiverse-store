@@ -67,6 +67,12 @@ def main() -> int:
     for pid, rest in rows["STALE"]:
         listed[pid] = rest.split()[0] if rest.split() else ""
 
+    # 已被 keep-last-good 沿用上一版的插件，本轮的 FAIL/REJECT 已兜底：
+    # 不进失败栏目、不进告警指纹与计数（原因已写在 STALE 行里）。
+    stale_ids = {pid for pid, _ in rows["STALE"]}
+    for key in ("REJECT", "FAIL"):
+        rows[key] = [(pid, why) for pid, why in rows[key] if pid not in stale_ids]
+
     added = [pid for pid in listed if pid not in before]
     upgraded, downgraded = [], []
     for pid, ver in listed.items():
@@ -89,7 +95,7 @@ def main() -> int:
 
     for key, title in (("REJECT", "未通过校验"), ("FAIL", "抓取失败"),
                        ("RETRY", "暂时失败（API/网络，下一轮重试）"),
-                       ("STALE", "抓取失败，沿用上一版"),
+                       ("STALE", "本轮失败，沿用上一版"),
                        ("KNOWN", "已知不兼容（仅提示，不告警）"),
                        ("SKIP", "跳过"), ("INFO", "提示")):
         if rows[key]:

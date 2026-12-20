@@ -504,7 +504,7 @@
     "patched": false,
     "sha256": "42f6967a4521381ab33feee135f41b982d2c0822e5305472396b1d43c0d860af",
     "source": "AiCode",
-    "stale_rounds": 1,
+    "stale_rounds": 2,
     "upstream_id": "losting886.music",
     "upstream_package_url": null,
     "upstream_sha256": "42f6967a4521381ab33feee135f41b982d2c0822e5305472396b1d43c0d860af",

@@ -411,13 +411,13 @@
   },
   "liulei92.dumate-gateway": {
     "patched": false,
-    "sha256": "da469fc11772af499b9d37a0f27c92453e9315aeb8c7f7668a8fdefd031bafb4",
+    "sha256": "deb45c46a6ce6ae61d30076a29760c44d6403a90b4e40224f1adfd490bb25777",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.dumate-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "da469fc11772af499b9d37a0f27c92453e9315aeb8c7f7668a8fdefd031bafb4",
-    "version": "1.0.26"
+    "upstream_sha256": "deb45c46a6ce6ae61d30076a29760c44d6403a90b4e40224f1adfd490bb25777",
+    "version": "1.0.28"
   },
   "liulei92.gpt-gateway": {
     "patched": false,
@@ -504,7 +504,7 @@
     "patched": false,
     "sha256": "42f6967a4521381ab33feee135f41b982d2c0822e5305472396b1d43c0d860af",
     "source": "AiCode",
-    "stale_rounds": 2,
+    "stale_rounds": 3,
     "upstream_id": "losting886.music",
     "upstream_package_url": null,
     "upstream_sha256": "42f6967a4521381ab33feee135f41b982d2c0822e5305472396b1d43c0d860af",

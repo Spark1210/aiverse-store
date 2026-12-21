@@ -1000,22 +1000,22 @@
     {
       "id": "losting886.music",
       "name": {
-        "default": "Cloud Music",
-        "zh-CN": "云音乐"
+        "default": "Cloud Music Aurora",
+        "zh-CN": "云音乐 · 极光"
       },
       "description": {
-        "default": "A netease cloud music player inside AiCode: search, rankings, playlists, albums, favorites, downloads with local playback, comments, full-screen lyrics with glow effects, six themes, and a draggable in-app floating lyric bar. QR login and playback position memory included.",
-        "zh-CN": "在 AiCode 内听网易云音乐：搜索、榜单、歌单、专辑、收藏、下载与本地播放、评论、全屏发光歌词、六套主题，以及可拖动的应用内悬浮歌词条。支持扫码登录与播放位置记忆。"
+        "default": "！下次更新MV！Aurora 2.0 rebuild of Cloud Music for AiCode: QQ Music-inspired player and word-by-word lyric stage, cover-palette adaptive theming, draggable cross-app floating lyric window with lock mode, swipe feed, rankings, playlists, albums, artists, comments, downloads, QR login, listening stats, in-plugin membership center with expiry and check-in tasks, a built-in free FLAC music library (search, direct streaming, MP3 export) and one-tap close buttons on every floating-lyric layout.",
+        "zh-CN": "！MV影院上线！云音乐 2.0「极光」大版本（2.0.6）：封面主色自适应主题、整行高亮歌词舞台与 MV 影院、可拖动可锁定且任意形态可一键关闭的跨应用悬浮歌词窗、自制免费 FLAC 无损音乐库（搜索/曲库内网易云 VIP 热歌/MV 影院/直链播放/下载转 MP3）、沉浸刷歌、榜单/歌单/专辑/歌手/评论/下载/扫码登录、听歌周报与签到积分会员中心。"
       },
       "author": "losting886",
-      "repository": "https://github.com/losting886/cloud-music",
-      "version": "1.6.1",
+      "repository": "https://github.com/Spark1210/aiverse-store",
+      "version": "2.0.6",
       "license": "MIT",
       "tags": [
         "ui",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/losting886.music_1.6.1.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/losting886.music_2.0.6.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/losting886.music.png"
     },
     {

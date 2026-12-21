@@ -500,15 +500,14 @@
     "version": "1.0.3"
   },
   "losting886.music": {
-    "last_failure": "REJECT: 单文件过大 dist/pages/assets/AuroraSansSC-Bold-CxYSlI08.woff2",
-    "patched": false,
-    "sha256": "42f6967a4521381ab33feee135f41b982d2c0822e5305472396b1d43c0d860af",
+    "patched": true,
+    "sha256": "c5767a3eda74f320495fab26b5efcfd3d257774a155abbaa31a26cd59a657653",
     "source": "AiCode",
-    "stale_rounds": 6,
+    "stale_rounds": 0,
     "upstream_id": "losting886.music",
     "upstream_package_url": null,
-    "upstream_sha256": "42f6967a4521381ab33feee135f41b982d2c0822e5305472396b1d43c0d860af",
-    "version": "1.6.1"
+    "upstream_sha256": "d0779dd4259597290521bbb4bd1267362f4e0efe2194e3c89daefaca2b3f712a",
+    "version": "2.0.6"
   },
   "losting886.shortflow": {
     "patched": false,

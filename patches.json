@@ -4,7 +4,10 @@
     "每次同步都会对上游新下载的包重新套补丁，所以上游发新版时会自动跟着重打包。",
     "new_publisher 必须是小写 ASCII，且等于 new_id 的第一段（AiVerse 的硬约束）。",
     "repository 写 store：表示改成仓库自身地址（重打包后的包确实由本仓库产出）。",
-    "retire_if_upstream_ok: 一旦上游 publisher 自己变成合法 ASCII 且与 id 首段一致，补丁自动失效、回到薄镜像。"
+    "retire_if_upstream_ok: 一旦上游 publisher 自己变成合法 ASCII 且与 id 首段一致，补丁自动失效、回到薄镜像。",
+    "replace_oversized_file: 命中的超限文件内容换成包内同族未超限文件（文件名不变、引用零改动），无替代时移除该条目。",
+    "retire_if_no_oversized_match: 上游包里已无命中的超限文件时补丁自动退役，回到薄镜像。",
+    "只修包内文件的补丁可省略 new_id/new_publisher，id/publisher 原样保留。"
   ],
   "version": 1,
   "patches": {
@@ -57,6 +60,18 @@
         "zh-CN": "（AiVerse 兼容重打包版：上游包 id 为 plan.planfirst、publisher 为 mira-dawn，不满足「id 首段=publisher」，已改名为 mira-dawn.planfirst）"
       },
       "retire_if_upstream_ok": true
+    },
+    "losting886.music": {
+      "repository": "store",
+      "description_append": {
+        "default": " Repacked for AiVerse: oversized Bold font replaced with Regular.",
+        "zh-CN": "（AiVerse 重打包：Bold 字体超 4MB 上限，已以 Regular 替代，粗体以常规/合成粗体呈现）"
+      },
+      "replace_oversized_file": {
+        "pattern": "dist/pages/assets/AuroraSansSC-Bold-*.woff2",
+        "with_sibling_pattern": "dist/pages/assets/AuroraSansSC-Regular-*.woff2"
+      },
+      "retire_if_no_oversized_match": true
     }
   }
 }

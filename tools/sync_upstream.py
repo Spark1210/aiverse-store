@@ -26,6 +26,7 @@
 from __future__ import annotations
 
 import argparse
+import fnmatch
 import hashlib
 import io
 import json
@@ -400,23 +401,56 @@ def store_repo_url(public_base: str) -> str:
     return f"https://github.com/{m.group(1)}/{m.group(2)}" if m else public_base
 
 
+def oversized_match(blob: bytes, patch: dict) -> bool:
+    """补丁的 replace_oversized_file 规则在当前包里是否仍命中超限文件。"""
+    rule = patch.get("replace_oversized_file") or {}
+    pattern = rule.get("pattern")
+    if not pattern:
+        return False
+    with zipfile.ZipFile(io.BytesIO(blob)) as zf:
+        return any(fnmatch.fnmatch(info.filename, pattern) and info.file_size > MAX_FILE
+                   for info in zf.infolist())
+
+
 def repack(blob: bytes, patch: dict, old_id: str, store_repo: str) -> bytes:
     """按补丁重写 plugin.json，并把包内写死的旧 id 全量替换。
+
+    new_id/new_publisher 可缺省（id 本就合规、只需修包内文件的补丁，如超限字体）：
+    缺省时 id/publisher 原样保留，也不做文本 id 替换。
+    replace_oversized_file：命中的超限文件内容替换为包内 with_sibling_pattern
+    命中的未超限同族文件（文件名不变，CSS @font-face 等引用零改动；找不到
+    替代文件时移除该条目，浏览器对缺失字体自动回退系统字体）。
 
     逐条保留原 entry 顺序、压缩方式与时间戳，保证同一输入两次重打包产出字节一致
     （同步流水线靠 sha256 判断「有没有变」，不确定性会让它每轮都误判成有更新）。
     """
     src = zipfile.ZipFile(io.BytesIO(blob))
-    new_id = patch["new_id"]
+    new_id = patch.get("new_id") or old_id
+    rule = patch.get("replace_oversized_file") or {}
+    pattern, sibling_pattern = rule.get("pattern"), rule.get("with_sibling_pattern")
+    replacement = None
+    if pattern and sibling_pattern:
+        for info in sorted(src.infolist(), key=lambda i: i.filename):
+            if fnmatch.fnmatch(info.filename, sibling_pattern) \
+                    and not fnmatch.fnmatch(info.filename, pattern) \
+                    and info.file_size <= MAX_FILE:
+                replacement = src.read(info)
+                break
     out = io.BytesIO()
     with zipfile.ZipFile(out, "w") as dst:
         for info in src.infolist():
             data = src.read(info)
             name = info.filename
-            if name == "plugin.json":
+            if pattern and fnmatch.fnmatch(name, pattern) and info.file_size > MAX_FILE:
+                if replacement is None:
+                    continue  # 无替代文件：移除超限条目，引用方回退系统字体
+                data = replacement
+            elif name == "plugin.json":
                 manifest = json.loads(data.decode("utf-8"))
-                manifest["id"] = new_id
-                manifest["publisher"] = patch["new_publisher"]
+                if patch.get("new_id"):
+                    manifest["id"] = new_id
+                if patch.get("new_publisher"):
+                    manifest["publisher"] = patch["new_publisher"]
                 if patch.get("repository") == "store":
                     manifest["repository"] = store_repo
                 append = patch.get("description_append") or {}
@@ -428,7 +462,7 @@ def repack(blob: bytes, patch: dict, old_id: str, store_repo: str) -> bytes:
                         suffix = append.get(key) or append.get("default") or ""
                         desc[key] = desc[key] + suffix
                 data = (json.dumps(manifest, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
-            elif Path(name).suffix.lower() in TEXT_PATCH_EXT:
+            elif new_id != old_id and Path(name).suffix.lower() in TEXT_PATCH_EXT:
                 try:
                     data = data.decode("utf-8").replace(old_id, new_id).encode("utf-8")
                 except UnicodeDecodeError:
@@ -531,8 +565,9 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
                 continue
             patch = patches.get(pid)
             base_errs = check_index_entry(item)
-            if patch:
-                # 有补丁的条目，id/author 由重打包修好，不再按上游索引值判死
+            if patch and patch.get("new_id"):
+                # 改 id 的补丁条目，id/author 由重打包修好，不再按上游索引值判死；
+                # 只修包内文件（如超限字体）的补丁不改 id，索引仍按原规则校验。
                 base_errs = [e for e in base_errs if not e.startswith(("index author", "index id"))]
             if base_errs:
                 report.append({"source": name, "id": pid, "status": "SKIP", "why": base_errs})
@@ -580,10 +615,19 @@ def build_index(out_dir: Path, cfg: dict, public_base: str, patches: dict,
                         and PUBLISHER.match(mpub) and mid.split(".")[0] == mpub:
                     report.append({"source": name, "id": pid, "status": "INFO",
                                    "why": "上游已合规，补丁自动退役"})
+                elif patch.get("retire_if_no_oversized_match") \
+                        and not oversized_match(blob, patch):
+                    # 超限文件补丁：上游包里已无命中的超限文件（修好了字体），
+                    # 补丁自动退役、回到薄镜像，不再改 repository/description。
+                    report.append({"source": name, "id": pid, "status": "INFO",
+                                   "why": "上游已无超限文件，补丁自动退役"})
                 else:
                     blob = repack(blob, patch, pid, store_repo)
                     with zipfile.ZipFile(io.BytesIO(blob)) as zf:
                         manifest = json.loads(zf.read("plugin.json").decode("utf-8"))
+                        # 校验对象是重打包后的包：arch_errs 必须按新包重算，
+                        # 否则上游的「单文件过大」会继续把已修好的包判死。
+                        arch_errs = check_archive(zf)
                     patched = True
 
             sha = hashlib.sha256(blob).hexdigest()

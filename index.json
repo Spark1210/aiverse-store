@@ -1348,13 +1348,13 @@
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "1.0.8",
+      "version": "1.0.11",
       "license": "MIT",
       "tags": [
         "ui",
         "provider"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.perks_1.0.8.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.perks_1.0.11.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.perks.png",
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/perks"
     },

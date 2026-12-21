@@ -504,7 +504,7 @@
     "patched": false,
     "sha256": "42f6967a4521381ab33feee135f41b982d2c0822e5305472396b1d43c0d860af",
     "source": "AiCode",
-    "stale_rounds": 4,
+    "stale_rounds": 5,
     "upstream_id": "losting886.music",
     "upstream_package_url": null,
     "upstream_sha256": "42f6967a4521381ab33feee135f41b982d2c0822e5305472396b1d43c0d860af",
@@ -662,13 +662,13 @@
   },
   "wxichen.perks": {
     "patched": false,
-    "sha256": "13add1aca127ab990222be2a37c3f0ff612de2e9c6c7d695dc839bd8297d766a",
+    "sha256": "9205a4627ec1b003992a8c92cd6bd1ea3b13ed22c9651ea39b4b48e3f3425fce",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.perks",
     "upstream_package_url": null,
-    "upstream_sha256": "13add1aca127ab990222be2a37c3f0ff612de2e9c6c7d695dc839bd8297d766a",
-    "version": "1.0.8"
+    "upstream_sha256": "9205a4627ec1b003992a8c92cd6bd1ea3b13ed22c9651ea39b4b48e3f3425fce",
+    "version": "1.0.11"
   },
   "wxichen.yunget": {
     "patched": false,

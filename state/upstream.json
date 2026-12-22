@@ -611,13 +611,23 @@
   },
   "vanta.gateway": {
     "patched": false,
-    "sha256": "1b785e437e5488682af86413558709b45682a938335b210f70e28aba20ee1197",
+    "sha256": "6b48157d74604a0389fc9e8bcbcb9249fedb28cc86f91a2d0c970c56c4ce21fe",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "vanta.gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "1b785e437e5488682af86413558709b45682a938335b210f70e28aba20ee1197",
-    "version": "1.0.185"
+    "upstream_sha256": "6b48157d74604a0389fc9e8bcbcb9249fedb28cc86f91a2d0c970c56c4ce21fe",
+    "version": "1.0.186"
+  },
+  "wxichen.artex-ops": {
+    "patched": false,
+    "sha256": "a4d7a3cfcd61bcc281154ed3fad909545e83b4004203e3438db8f464cf189fe6",
+    "source": "AiCode",
+    "stale_rounds": 0,
+    "upstream_id": "wxichen.artex-ops",
+    "upstream_package_url": null,
+    "upstream_sha256": "a4d7a3cfcd61bcc281154ed3fad909545e83b4004203e3438db8f464cf189fe6",
+    "version": "1.0.0"
   },
   "wxichen.dsh-pet": {
     "patched": false,

@@ -1238,15 +1238,37 @@
       },
       "author": "vanta",
       "repository": "https://github.com/Hye-steam/VantaCode",
-      "version": "1.0.185",
+      "version": "1.0.186",
       "license": "GPL-3.0",
       "tags": [
         "provider",
         "integration"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/vanta.gateway_1.0.185.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/vanta.gateway_1.0.186.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/vanta.gateway.png",
       "homepage": "https://github.com/Hye-steam/VantaCode"
+    },
+    {
+      "id": "wxichen.artex-ops",
+      "name": {
+        "default": "ARTEX Ops",
+        "zh-CN": "ARTEX 渗透编排"
+      },
+      "description": {
+        "default": "Conversational penetration-testing orchestration for authorized testing. A state layer plus 31 pt_* tools: mission and phase machine, intent queue, asset graph, attack-chain assertions, evidence-gated findings, 64-class coverage matrix, active probes, auth diffing, bypass variants, OAST callbacks and HAR import. State stays on the phone; outbound requests, OOB listener and recording proxy run in the current execution environment (local container or SSH server via a deployed bridge). Authorized testing, CTF and own assets only.",
+        "zh-CN": "对话式渗透测试编排（仅限授权测试）。由状态层与 31 个 pt_* 工具组成：mission 与阶段机、意图队列与多 worker 交接、资产图、攻击链断言、证据门、64 类漏洞覆盖矩阵、确定性主动探针、多身份认证差分、网关绕过、OAST 回连、HAR 流量导入与业务逻辑不变量。同时支持本地容器与 SSH 远程执行环境：状态留在手机端，出站请求、OOB 监听与录制代理通过部署的桥在当前执行环境运行。仅限已书面授权的渗透测试、CTF、靶场与自有资产使用。"
+      },
+      "author": "wxichen",
+      "repository": "https://github.com/wxichen/aicode-plugins",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tags": [
+        "tool",
+        "skill"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.artex-ops_1.0.0.zip",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.artex-ops.png",
+      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/artex-ops"
     },
     {
       "id": "wxichen.dsh-pet",

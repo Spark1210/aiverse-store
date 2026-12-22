@@ -411,13 +411,13 @@
   },
   "liulei92.dumate-gateway": {
     "patched": false,
-    "sha256": "deb45c46a6ce6ae61d30076a29760c44d6403a90b4e40224f1adfd490bb25777",
+    "sha256": "0a144d4ba7c07b393cb36fcaa638961c5779d4635d105f3cf0f7dc2253649779",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.dumate-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "deb45c46a6ce6ae61d30076a29760c44d6403a90b4e40224f1adfd490bb25777",
-    "version": "1.0.28"
+    "upstream_sha256": "0a144d4ba7c07b393cb36fcaa638961c5779d4635d105f3cf0f7dc2253649779",
+    "version": "1.0.29"
   },
   "liulei92.gpt-gateway": {
     "patched": false,
@@ -431,13 +431,13 @@
   },
   "liulei92.loomy-gateway": {
     "patched": false,
-    "sha256": "b6880638ace7d2aea79f5de0fac4722d699b09f83b5192ca7eb955ee057ec11a",
+    "sha256": "ca84ee9936f277df5897ab91e6c225c8b55ff11e36adb9dca105169dc6be0757",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.loomy-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "b6880638ace7d2aea79f5de0fac4722d699b09f83b5192ca7eb955ee057ec11a",
-    "version": "1.0.6"
+    "upstream_sha256": "ca84ee9936f277df5897ab91e6c225c8b55ff11e36adb9dca105169dc6be0757",
+    "version": "1.0.7"
   },
   "liulei92.prompt-presets": {
     "patched": false,

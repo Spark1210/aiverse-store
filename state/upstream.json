@@ -401,13 +401,13 @@
   },
   "liulei92.doubao-jie-gateway": {
     "patched": false,
-    "sha256": "f610841366d4f57e33a592671c6bc3f8db9ad6e1638a0d08c7a7b76660b4d986",
+    "sha256": "3995dd3f345c708270eda937866da2a827bb424f1bd874a32bf9249298d00a11",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.doubao-jie-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "f610841366d4f57e33a592671c6bc3f8db9ad6e1638a0d08c7a7b76660b4d986",
-    "version": "1.0.0"
+    "upstream_sha256": "3995dd3f345c708270eda937866da2a827bb424f1bd874a32bf9249298d00a11",
+    "version": "1.0.6"
   },
   "liulei92.dumate-gateway": {
     "patched": false,
@@ -651,23 +651,23 @@
   },
   "wxichen.memory": {
     "patched": false,
-    "sha256": "4ab37488875caf93c90a5034f3abf81dded81529e7ee38caecd2adccf727a147",
+    "sha256": "d074d3d43690e7848740100c394cc46096520479d307815850c80982e31b9b59",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.memory",
     "upstream_package_url": null,
-    "upstream_sha256": "4ab37488875caf93c90a5034f3abf81dded81529e7ee38caecd2adccf727a147",
-    "version": "1.0.1"
+    "upstream_sha256": "d074d3d43690e7848740100c394cc46096520479d307815850c80982e31b9b59",
+    "version": "1.0.3"
   },
   "wxichen.perks": {
     "patched": false,
-    "sha256": "c7553f2bcb53c010746793b010bfa42782f7283473c436bf71e336d89001e9c8",
+    "sha256": "5070dc78a424fb761e4cd63020a5eb3b4732bb352fcb262f2b82df9e859ff5f5",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.perks",
     "upstream_package_url": null,
-    "upstream_sha256": "c7553f2bcb53c010746793b010bfa42782f7283473c436bf71e336d89001e9c8",
-    "version": "1.0.17"
+    "upstream_sha256": "5070dc78a424fb761e4cd63020a5eb3b4732bb352fcb262f2b82df9e859ff5f5",
+    "version": "1.0.27"
   },
   "wxichen.yunget": {
     "patched": false,
@@ -678,6 +678,16 @@
     "upstream_package_url": null,
     "upstream_sha256": "7423597328acae9d8891f564bc7dd68fcd1cb3fe5e19a635edc0cee58504148e",
     "version": "1.6.1"
+  },
+  "xixia666.workflow-panel": {
+    "patched": false,
+    "sha256": "8e383941c5696462a17f18a8a1b43d7183536261633486c2520993384b2c6895",
+    "source": "AiCode",
+    "stale_rounds": 0,
+    "upstream_id": "xixia666.workflow-panel",
+    "upstream_package_url": null,
+    "upstream_sha256": "8e383941c5696462a17f18a8a1b43d7183536261633486c2520993384b2c6895",
+    "version": "1.9.8"
   },
   "yyds0399.wb-gateway": {
     "patched": true,

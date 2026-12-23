@@ -371,13 +371,13 @@
   },
   "lianghuan2191-hub.checkin-gateway": {
     "patched": false,
-    "sha256": "e75bb05097c13329fa760aa9f4c16ae6613519492b60bf255ac971b5609a2675",
+    "sha256": "5da67d86b6d35d57d3aee71fba4d86d1a749c3ad7788e753cc15998d9b5a8189",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "lianghuan2191-hub.checkin-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "e75bb05097c13329fa760aa9f4c16ae6613519492b60bf255ac971b5609a2675",
-    "version": "1.4.4"
+    "upstream_sha256": "5da67d86b6d35d57d3aee71fba4d86d1a749c3ad7788e753cc15998d9b5a8189",
+    "version": "1.4.5"
   },
   "lianghuan2191-hub.novel-workshop": {
     "patched": false,
@@ -388,6 +388,16 @@
     "upstream_package_url": null,
     "upstream_sha256": "7126332ad553cbcc75da68184e4379b13ffdaeaaf9d18cdae2b339442ca93840",
     "version": "1.3.0"
+  },
+  "lianghuan2191-hub.qiguang-ui": {
+    "patched": false,
+    "sha256": "6b5e9627f6ee9f2b9e399fa87cf98ec43c9c447c814f25cba60d8d8e943e3641",
+    "source": "AiCode",
+    "stale_rounds": 0,
+    "upstream_id": "lianghuan2191-hub.qiguang-ui",
+    "upstream_package_url": null,
+    "upstream_sha256": "6b5e9627f6ee9f2b9e399fa87cf98ec43c9c447c814f25cba60d8d8e943e3641",
+    "version": "1.4.0"
   },
   "liulei92.clip": {
     "patched": false,
@@ -401,53 +411,53 @@
   },
   "liulei92.doubao-jie-gateway": {
     "patched": false,
-    "sha256": "3995dd3f345c708270eda937866da2a827bb424f1bd874a32bf9249298d00a11",
+    "sha256": "5f865301140b5738bafc272c77045190a2f59166489156c4de8b43aeed55b4b4",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.doubao-jie-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "3995dd3f345c708270eda937866da2a827bb424f1bd874a32bf9249298d00a11",
-    "version": "1.0.6"
+    "upstream_sha256": "5f865301140b5738bafc272c77045190a2f59166489156c4de8b43aeed55b4b4",
+    "version": "1.0.7"
   },
   "liulei92.dumate-gateway": {
     "patched": false,
-    "sha256": "0a144d4ba7c07b393cb36fcaa638961c5779d4635d105f3cf0f7dc2253649779",
+    "sha256": "338b0677095df8400db8c8966da9eb6dc0aa99f7c1efdc454644dbfef3b450f7",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.dumate-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "0a144d4ba7c07b393cb36fcaa638961c5779d4635d105f3cf0f7dc2253649779",
-    "version": "1.0.29"
+    "upstream_sha256": "338b0677095df8400db8c8966da9eb6dc0aa99f7c1efdc454644dbfef3b450f7",
+    "version": "1.0.30"
   },
   "liulei92.gpt-gateway": {
     "patched": false,
-    "sha256": "1f949a10563865cc8b6764aa632aa73ac8f27d084bb9370ef62f18debf021c23",
+    "sha256": "78de99bca39379a5c748a14000444f60b15870cac7750a0ab2cb502d4696e0fd",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.gpt-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "1f949a10563865cc8b6764aa632aa73ac8f27d084bb9370ef62f18debf021c23",
-    "version": "1.0.8"
+    "upstream_sha256": "78de99bca39379a5c748a14000444f60b15870cac7750a0ab2cb502d4696e0fd",
+    "version": "1.0.9"
   },
   "liulei92.loomy-gateway": {
     "patched": false,
-    "sha256": "ca84ee9936f277df5897ab91e6c225c8b55ff11e36adb9dca105169dc6be0757",
+    "sha256": "ceb14670433bf7fb71ebd8e8964203b0e8e4915e8639902148d2dab103d92c07",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.loomy-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "ca84ee9936f277df5897ab91e6c225c8b55ff11e36adb9dca105169dc6be0757",
-    "version": "1.0.7"
+    "upstream_sha256": "ceb14670433bf7fb71ebd8e8964203b0e8e4915e8639902148d2dab103d92c07",
+    "version": "1.0.8"
   },
   "liulei92.prompt-presets": {
     "patched": false,
-    "sha256": "e039996954f1b9dbb5e072a005318a01fa3a8989b5f9a9f832f27593b9eae816",
+    "sha256": "95c6d4bb9650008a3a3592d86238ae2b8f2fd2c788bb62cd0c62c0e222a97aa5",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.prompt-presets",
     "upstream_package_url": null,
-    "upstream_sha256": "e039996954f1b9dbb5e072a005318a01fa3a8989b5f9a9f832f27593b9eae816",
-    "version": "0.1.11"
+    "upstream_sha256": "95c6d4bb9650008a3a3592d86238ae2b8f2fd2c788bb62cd0c62c0e222a97aa5",
+    "version": "0.1.12"
   },
   "liulei92.purge-lab": {
     "patched": false,
@@ -461,23 +471,23 @@
   },
   "liulei92.sv-parser": {
     "patched": false,
-    "sha256": "afd28393704cb3771bdc94af2082242248e6c2ab980531807fb6e05cf8abb346",
+    "sha256": "57944f16c0010a1b5b519c35a62ee908ad6af97e4e9098596ce4e3ae7f63afc1",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.sv-parser",
     "upstream_package_url": null,
-    "upstream_sha256": "afd28393704cb3771bdc94af2082242248e6c2ab980531807fb6e05cf8abb346",
-    "version": "1.0.8"
+    "upstream_sha256": "57944f16c0010a1b5b519c35a62ee908ad6af97e4e9098596ce4e3ae7f63afc1",
+    "version": "1.0.9"
   },
   "liulei92.teleai-gateway": {
     "patched": false,
-    "sha256": "bc1c85d31459bcc4ec7b5000ddb33cddf6a066a49d7ed87337669977f01e8509",
+    "sha256": "d946287a525b55b1a356d49693715b98313ef8f2fd52a0a77ce4da435952aceb",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.teleai-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "bc1c85d31459bcc4ec7b5000ddb33cddf6a066a49d7ed87337669977f01e8509",
-    "version": "1.1.2"
+    "upstream_sha256": "d946287a525b55b1a356d49693715b98313ef8f2fd52a0a77ce4da435952aceb",
+    "version": "1.1.3"
   },
   "local.relay-spoof": {
     "patched": false,
@@ -671,13 +681,13 @@
   },
   "wxichen.perks": {
     "patched": false,
-    "sha256": "5070dc78a424fb761e4cd63020a5eb3b4732bb352fcb262f2b82df9e859ff5f5",
+    "sha256": "d2902d2c77e766a682b14a1f7ddf0f16cc6e72f5ec2078a1a0d0efe85c342e16",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.perks",
     "upstream_package_url": null,
-    "upstream_sha256": "5070dc78a424fb761e4cd63020a5eb3b4732bb352fcb262f2b82df9e859ff5f5",
-    "version": "1.0.27"
+    "upstream_sha256": "d2902d2c77e766a682b14a1f7ddf0f16cc6e72f5ec2078a1a0d0efe85c342e16",
+    "version": "1.0.28"
   },
   "wxichen.yunget": {
     "patched": false,

@@ -451,13 +451,13 @@
   },
   "liulei92.purge-lab": {
     "patched": false,
-    "sha256": "bffb0d9e5ea13061c9ea9d81d4abe980542601ffdc0d7508f72243cf25658ce7",
+    "sha256": "83c211a07ea5819da28e36df502ac1dba1b4083155099c37229639c1bd1b6864",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.purge-lab",
     "upstream_package_url": null,
-    "upstream_sha256": "bffb0d9e5ea13061c9ea9d81d4abe980542601ffdc0d7508f72243cf25658ce7",
-    "version": "1.2.1"
+    "upstream_sha256": "83c211a07ea5819da28e36df502ac1dba1b4083155099c37229639c1bd1b6864",
+    "version": "1.2.2"
   },
   "liulei92.sv-parser": {
     "patched": false,

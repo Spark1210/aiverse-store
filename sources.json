@@ -10,7 +10,8 @@
       "UNSUPPORTED_CONTRIBUTION:workflows",
       "hook 事件未知:chat.model.changed"
     ],
-    "vanta.niang": ["hook 事件未知:agent.permission.requested"]
+    "vanta.niang": ["hook 事件未知:agent.permission.requested"],
+    "qwq416.teamwork": ["UNSUPPORTED_CONTRIBUTION:workflows"]
   },
   "sources": [
     {

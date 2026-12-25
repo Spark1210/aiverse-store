@@ -22,29 +22,6 @@
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/adcc.mmsp-bridge_1.2.0.zip"
     },
     {
-      "id": "agnes.free-media",
-      "name": {
-        "default": "Free Image & Video",
-        "zh-CN": "免费生图生视频"
-      },
-      "description": {
-        "default": "A multi-provider image and video creation workspace for Agnes, SenseNova and Doubao Seedream/Seedance, with encrypted multi-key rotation and asynchronous task history.",
-        "zh-CN": "多供应商免费生图生视频工作台，支持 Agnes、商汤 SenseNova、豆包 Seedream/Seedance，提供加密多 Key 轮询、失败冷却、异步任务与作品历史。"
-      },
-      "author": "agnes",
-      "repository": "https://github.com/lianghuan2191-hub/aicode-video",
-      "version": "1.2.0",
-      "license": "MIT",
-      "tags": [
-        "tool",
-        "ui",
-        "skill"
-      ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/agnes.free-media_1.2.0.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/agnes.free-media.png",
-      "homepage": "https://github.com/lianghuan2191-hub/aicode-video"
-    },
-    {
       "id": "aiverse.qq-bot",
       "name": {
         "default": "QQ Bot Bridge",
@@ -1307,13 +1284,13 @@
       },
       "author": "vanta",
       "repository": "https://github.com/Hye-steam/VantaCode",
-      "version": "1.0.186",
+      "version": "1.0.188",
       "license": "GPL-3.0",
       "tags": [
         "provider",
         "integration"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/vanta.gateway_1.0.186.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/vanta.gateway_1.0.188.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/vanta.gateway.png",
       "homepage": "https://github.com/Hye-steam/VantaCode"
     },
@@ -1329,13 +1306,13 @@
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "license": "MIT",
       "tags": [
         "tool",
         "skill"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.artex-ops_1.0.1.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.artex-ops_1.0.2.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.artex-ops.png",
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/artex-ops"
     },
@@ -1351,13 +1328,13 @@
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "1.6.10",
+      "version": "1.6.13",
       "license": "MIT",
       "tags": [
         "ui",
         "other"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.dsh-pet_1.6.10.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.dsh-pet_1.6.13.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.dsh-pet.png"
     },
     {
@@ -1372,14 +1349,14 @@
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "license": "AGPL-3.0-only",
       "tags": [
         "skill",
         "ui",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.guizang-design_1.1.4.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.guizang-design_1.1.5.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.guizang-design.png",
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/guizang-design"
     },
@@ -1395,13 +1372,13 @@
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "1.6.1",
+      "version": "1.6.2",
       "license": "MIT",
       "tags": [
         "integration",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.imbridge_1.6.1.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.imbridge_1.6.2.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.imbridge.png",
       "homepage": "https://github.com/wxichen/aicode-plugins"
     },
@@ -1417,13 +1394,13 @@
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "license": "MIT",
       "tags": [
         "ui",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.memory_1.0.4.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.memory_1.0.5.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.memory.png",
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/memory-manager"
     },
@@ -1439,13 +1416,13 @@
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "1.0.28",
+      "version": "1.2.2",
       "license": "MIT",
       "tags": [
         "ui",
         "provider"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.perks_1.0.28.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.perks_1.2.2.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.perks.png",
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/perks"
     },
@@ -1461,13 +1438,13 @@
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "version": "1.6.2",
+      "version": "1.6.3",
       "license": "AGPL-3.0-only",
       "tags": [
         "tool",
         "integration"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.yunget_1.6.2.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.yunget_1.6.3.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.yunget.png",
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/yunget"
     },

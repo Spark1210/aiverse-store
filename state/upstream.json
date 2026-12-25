@@ -9,16 +9,6 @@
     "upstream_sha256": "bcbe277d350a9765eafa1cda3378352bfaebb125651fed4318eaeac621fc8991",
     "version": "1.2.0"
   },
-  "agnes.free-media": {
-    "patched": false,
-    "sha256": "4f219e2e0bdd73672a29996e4e626065a2c0a977c4e008d5b86084fde7373f53",
-    "source": "AiCode",
-    "stale_rounds": 0,
-    "upstream_id": "agnes.free-media",
-    "upstream_package_url": null,
-    "upstream_sha256": "4f219e2e0bdd73672a29996e4e626065a2c0a977c4e008d5b86084fde7373f53",
-    "version": "1.2.0"
-  },
   "aiverse.qq-bot": {
     "patched": false,
     "sha256": "06bf55b2efcf43023df63e9dfeefa1be29503e041fe5b0330236b2f344bcdd78",
@@ -641,83 +631,83 @@
   },
   "vanta.gateway": {
     "patched": false,
-    "sha256": "6b48157d74604a0389fc9e8bcbcb9249fedb28cc86f91a2d0c970c56c4ce21fe",
+    "sha256": "28ebf559adea5f106e3905570ddca18cb0e4c155fc03180b758587f9350293c0",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "vanta.gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "6b48157d74604a0389fc9e8bcbcb9249fedb28cc86f91a2d0c970c56c4ce21fe",
-    "version": "1.0.186"
+    "upstream_sha256": "28ebf559adea5f106e3905570ddca18cb0e4c155fc03180b758587f9350293c0",
+    "version": "1.0.188"
   },
   "wxichen.artex-ops": {
     "patched": false,
-    "sha256": "3518702ec0eec912cdc7b21fbdc31f668936712fb39f34a1e7f28ee768db5aa4",
+    "sha256": "160275f44d9498f8f6931a5bcdc167528a39309d48bef66834bb031ff2d81411",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.artex-ops",
     "upstream_package_url": null,
-    "upstream_sha256": "3518702ec0eec912cdc7b21fbdc31f668936712fb39f34a1e7f28ee768db5aa4",
-    "version": "1.0.1"
+    "upstream_sha256": "160275f44d9498f8f6931a5bcdc167528a39309d48bef66834bb031ff2d81411",
+    "version": "1.0.2"
   },
   "wxichen.dsh-pet": {
     "patched": false,
-    "sha256": "b8ef6bdb95b51841f4b70ea960101295a0c6f2c6326fe391e1ab8bb8ca0b5a14",
+    "sha256": "b2e578c5cc069a527cebcd5ac585dc28f842cd4e035905e9bc9ba351629a8406",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.dsh-pet",
     "upstream_package_url": null,
-    "upstream_sha256": "b8ef6bdb95b51841f4b70ea960101295a0c6f2c6326fe391e1ab8bb8ca0b5a14",
-    "version": "1.6.10"
+    "upstream_sha256": "b2e578c5cc069a527cebcd5ac585dc28f842cd4e035905e9bc9ba351629a8406",
+    "version": "1.6.13"
   },
   "wxichen.guizang-design": {
     "patched": false,
-    "sha256": "49248722c118b3ee27a9112ee23ec6d5a759b8e5be1fd8ab21198037d4d8546b",
+    "sha256": "0bedb3c6e44d6841249db869af6128ee038fa5f8c620d6ec094e37cc26682b91",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.guizang-design",
     "upstream_package_url": null,
-    "upstream_sha256": "49248722c118b3ee27a9112ee23ec6d5a759b8e5be1fd8ab21198037d4d8546b",
-    "version": "1.1.4"
+    "upstream_sha256": "0bedb3c6e44d6841249db869af6128ee038fa5f8c620d6ec094e37cc26682b91",
+    "version": "1.1.5"
   },
   "wxichen.imbridge": {
     "patched": false,
-    "sha256": "4cf1ade74432044caaa03231ae74033e371dad66ce91e7880ecc2753870e3981",
+    "sha256": "32700205f9268034e10ee6956fcb4c1beac2e8189dca9a3c14850506657fea79",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.imbridge",
     "upstream_package_url": null,
-    "upstream_sha256": "4cf1ade74432044caaa03231ae74033e371dad66ce91e7880ecc2753870e3981",
-    "version": "1.6.1"
+    "upstream_sha256": "32700205f9268034e10ee6956fcb4c1beac2e8189dca9a3c14850506657fea79",
+    "version": "1.6.2"
   },
   "wxichen.memory": {
     "patched": false,
-    "sha256": "5daca287402d60a7194f7f6143cfb31d36632177b15b5d0cd128027a50e0a58a",
+    "sha256": "15009d3c17835bf7702413d355948e76fc0792c25cfa521aaf91898a1734ab77",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.memory",
     "upstream_package_url": null,
-    "upstream_sha256": "5daca287402d60a7194f7f6143cfb31d36632177b15b5d0cd128027a50e0a58a",
-    "version": "1.0.4"
+    "upstream_sha256": "15009d3c17835bf7702413d355948e76fc0792c25cfa521aaf91898a1734ab77",
+    "version": "1.0.5"
   },
   "wxichen.perks": {
     "patched": false,
-    "sha256": "d2902d2c77e766a682b14a1f7ddf0f16cc6e72f5ec2078a1a0d0efe85c342e16",
+    "sha256": "1dc601301d34b9019e8e997aae1c592ab211e911c0bb9d5b9542ed1c04090de5",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.perks",
     "upstream_package_url": null,
-    "upstream_sha256": "d2902d2c77e766a682b14a1f7ddf0f16cc6e72f5ec2078a1a0d0efe85c342e16",
-    "version": "1.0.28"
+    "upstream_sha256": "1dc601301d34b9019e8e997aae1c592ab211e911c0bb9d5b9542ed1c04090de5",
+    "version": "1.2.2"
   },
   "wxichen.yunget": {
     "patched": false,
-    "sha256": "a210a11bade1a8a3fed68325f4671794935b1e623d0e1aba5baf396a95b9de16",
+    "sha256": "1435010b8be000126c8c6f9befb6b83897d626d62f526f483ba0908ad14799f9",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.yunget",
     "upstream_package_url": null,
-    "upstream_sha256": "a210a11bade1a8a3fed68325f4671794935b1e623d0e1aba5baf396a95b9de16",
-    "version": "1.6.2"
+    "upstream_sha256": "1435010b8be000126c8c6f9befb6b83897d626d62f526f483ba0908ad14799f9",
+    "version": "1.6.3"
   },
   "xixia666.workflow-panel": {
     "patched": false,

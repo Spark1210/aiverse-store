@@ -501,13 +501,13 @@
   },
   "liulei92.workbuddy-gateway": {
     "patched": false,
-    "sha256": "c11c51441120c1cc9153a02ccb418375178cb90f0beb8229cb13e6722772fd78",
+    "sha256": "a7de3078c186a3508a73d0c9e1e4b891e037623f2d84652752043352a106d83c",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.workbuddy-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "c11c51441120c1cc9153a02ccb418375178cb90f0beb8229cb13e6722772fd78",
-    "version": "1.0.2"
+    "upstream_sha256": "a7de3078c186a3508a73d0c9e1e4b891e037623f2d84652752043352a106d83c",
+    "version": "1.0.3"
   },
   "local.relay-spoof": {
     "patched": false,

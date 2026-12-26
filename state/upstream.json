@@ -499,6 +499,16 @@
     "upstream_sha256": "669cfe2c74e9b077eabe21d37af18158c5fb6ab0186d69e94dffc9ed8832f1d3",
     "version": "1.2.0"
   },
+  "liulei92.workbuddy-gateway": {
+    "patched": false,
+    "sha256": "678d2419d5405bbf734ff2e010e771123560cc0a7b3287f508521919fff46291",
+    "source": "liulei92",
+    "stale_rounds": 0,
+    "upstream_id": "liulei92.workbuddy-gateway",
+    "upstream_package_url": null,
+    "upstream_sha256": "678d2419d5405bbf734ff2e010e771123560cc0a7b3287f508521919fff46291",
+    "version": "1.0.0"
+  },
   "local.relay-spoof": {
     "patched": false,
     "sha256": "52ba03ce2b3e1da17db003104a9162c6da531d2f96a480c82c5879d204db4f38",
@@ -631,13 +641,13 @@
   },
   "vanta.gateway": {
     "patched": false,
-    "sha256": "28ebf559adea5f106e3905570ddca18cb0e4c155fc03180b758587f9350293c0",
+    "sha256": "34f39b52869159da4e981ea78533ceec064c315ea5acfccf7f5156800f370b6c",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "vanta.gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "28ebf559adea5f106e3905570ddca18cb0e4c155fc03180b758587f9350293c0",
-    "version": "1.0.188"
+    "upstream_sha256": "34f39b52869159da4e981ea78533ceec064c315ea5acfccf7f5156800f370b6c",
+    "version": "1.0.189"
   },
   "wxichen.artex-ops": {
     "patched": false,
@@ -651,13 +661,13 @@
   },
   "wxichen.dsh-pet": {
     "patched": false,
-    "sha256": "b2e578c5cc069a527cebcd5ac585dc28f842cd4e035905e9bc9ba351629a8406",
+    "sha256": "93237c49ada0a42115e44b1d12bd3ccedb2323be74a57aff8873cf020143ca87",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.dsh-pet",
     "upstream_package_url": null,
-    "upstream_sha256": "b2e578c5cc069a527cebcd5ac585dc28f842cd4e035905e9bc9ba351629a8406",
-    "version": "1.6.13"
+    "upstream_sha256": "93237c49ada0a42115e44b1d12bd3ccedb2323be74a57aff8873cf020143ca87",
+    "version": "1.6.18"
   },
   "wxichen.guizang-design": {
     "patched": false,

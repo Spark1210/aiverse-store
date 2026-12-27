@@ -329,6 +329,16 @@
     "upstream_sha256": "a50c0bf8d3b76cfe00641c6b58b0b7bf682f57e2d67d95211c1cdc31026af71d",
     "version": "1.1.1"
   },
+  "kilon.agent-vscreen": {
+    "patched": false,
+    "sha256": "36bd9fcc80803ac19fc3d710bc73dde9533ca3b9be69b4ef9d1f3742febd90db",
+    "source": "AiCode",
+    "stale_rounds": 0,
+    "upstream_id": "kilon.agent-vscreen",
+    "upstream_package_url": null,
+    "upstream_sha256": "36bd9fcc80803ac19fc3d710bc73dde9533ca3b9be69b4ef9d1f3742febd90db",
+    "version": "1.4.1"
+  },
   "larou.toolkit": {
     "patched": false,
     "sha256": "1a628b43c71d81818686da8c604acac8ef68c37e9e852c536a8c55a51b7416f5",
@@ -431,13 +441,13 @@
   },
   "liulei92.dumate-gateway": {
     "patched": false,
-    "sha256": "4dc6ea8a6183d3c54c4fdfdaf3cad89f90914521e7b7ce8538ac4f341af60710",
+    "sha256": "e607c70b2bfdbde53c3a739172f9a7c6cc58115b8afb225e3bc9e9e28db45d24",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.dumate-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "4dc6ea8a6183d3c54c4fdfdaf3cad89f90914521e7b7ce8538ac4f341af60710",
-    "version": "1.0.32"
+    "upstream_sha256": "e607c70b2bfdbde53c3a739172f9a7c6cc58115b8afb225e3bc9e9e28db45d24",
+    "version": "1.0.33"
   },
   "liulei92.gpt-gateway": {
     "patched": false,
@@ -501,13 +511,13 @@
   },
   "liulei92.workbuddy-gateway": {
     "patched": false,
-    "sha256": "a7de3078c186a3508a73d0c9e1e4b891e037623f2d84652752043352a106d83c",
+    "sha256": "92fe1023955368b024bf5f5c1abb8feea33d175418db7877642d5da47eb9717c",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.workbuddy-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "a7de3078c186a3508a73d0c9e1e4b891e037623f2d84652752043352a106d83c",
-    "version": "1.0.3"
+    "upstream_sha256": "92fe1023955368b024bf5f5c1abb8feea33d175418db7877642d5da47eb9717c",
+    "version": "1.0.4"
   },
   "local.relay-spoof": {
     "patched": false,
@@ -541,13 +551,13 @@
   },
   "losting886.shortflow": {
     "patched": false,
-    "sha256": "8fdb6965464f01dc05677cc37f796811538a8e9ca1be5040103057f4ae6321f1",
+    "sha256": "60eef3d7cc0856a619253aeb961f9994f6b7baa94ae8214bad5b17fc719b8a2e",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "losting886.shortflow",
     "upstream_package_url": null,
-    "upstream_sha256": "8fdb6965464f01dc05677cc37f796811538a8e9ca1be5040103057f4ae6321f1",
-    "version": "3.0.0"
+    "upstream_sha256": "60eef3d7cc0856a619253aeb961f9994f6b7baa94ae8214bad5b17fc719b8a2e",
+    "version": "3.1.3"
   },
   "mi.spoof-proxy": {
     "patched": false,
@@ -661,13 +671,13 @@
   },
   "wxichen.dsh-pet": {
     "patched": false,
-    "sha256": "93237c49ada0a42115e44b1d12bd3ccedb2323be74a57aff8873cf020143ca87",
+    "sha256": "952d9b9866c87ea012f5f4d3696204401a4ecde5154945ee619b9591a026328b",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.dsh-pet",
     "upstream_package_url": null,
-    "upstream_sha256": "93237c49ada0a42115e44b1d12bd3ccedb2323be74a57aff8873cf020143ca87",
-    "version": "1.6.18"
+    "upstream_sha256": "952d9b9866c87ea012f5f4d3696204401a4ecde5154945ee619b9591a026328b",
+    "version": "2.0.3"
   },
   "wxichen.guizang-design": {
     "patched": false,

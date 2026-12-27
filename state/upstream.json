@@ -511,13 +511,13 @@
   },
   "liulei92.workbuddy-gateway": {
     "patched": false,
-    "sha256": "9891e2d2315b620cc385ee0178915590db08349a86ed4d0e93f1f25e11e4469a",
+    "sha256": "96fa3d1dbe602d2bfa143e4fc8c1e746c1ce616a53675c4d7f90ad42c4c73673",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.workbuddy-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "9891e2d2315b620cc385ee0178915590db08349a86ed4d0e93f1f25e11e4469a",
-    "version": "1.0.5"
+    "upstream_sha256": "96fa3d1dbe602d2bfa143e4fc8c1e746c1ce616a53675c4d7f90ad42c4c73673",
+    "version": "1.0.6"
   },
   "local.relay-spoof": {
     "patched": false,

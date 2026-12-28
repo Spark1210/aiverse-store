@@ -335,7 +335,7 @@
         "integration"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jieapi.backup-helper_1.0.0.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/jieapi.backup-helper.png"
+      "logo": "https://raw.githubusercontent.com/jieapi/aicode-plugins/main/backup-helper/icons/icon.png"
     },
     {
       "id": "jieapi.cpa-gateway",
@@ -739,7 +739,7 @@
         "integration"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lcs.workbuddy_1.0.0.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/lcs.workbuddy.png"
+      "logo": "https://raw.githubusercontent.com/Hakusho1dhsj/wuziqi/aicode-plugins/lcs.workbuddy/icons/icon.png"
     },
     {
       "id": "lianghuan2191-hub.checkin-gateway",
@@ -761,7 +761,7 @@
         "ui"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lianghuan2191-hub.checkin-gateway_1.4.6.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/lianghuan2191-hub.checkin-gateway.png",
+      "logo": "https://raw.githubusercontent.com/lianghuan2191-hub/aicode-qiandaowanguan/main/icons/mark.png",
       "homepage": "https://github.com/lianghuan2191-hub/aicode-qiandaowanguan"
     },
     {
@@ -830,7 +830,7 @@
         "ui"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lianghuan2191-hub.qiguang-ui_1.4.0.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/lianghuan2191-hub.qiguang-ui.png",
+      "logo": "https://raw.githubusercontent.com/lianghuan2191-hub/aicode-ui/main/qiguang-ui-studio/icons/qiguang-ui-256.png",
       "homepage": "https://github.com/lianghuan2191-hub/aicode-ui"
     },
     {
@@ -872,7 +872,7 @@
         "tool"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.doubao-jie-gateway_1.0.7.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.doubao-jie-gateway.png"
+      "logo": "https://raw.githubusercontent.com/liulei92/aiverse-plugins/main/doubao-jie-gateway/assets/icon.png"
     },
     {
       "id": "liulei92.dumate-gateway",
@@ -886,13 +886,13 @@
       },
       "author": "liulei92",
       "repository": "https://github.com/liulei92/aiverse-plugins",
-      "version": "1.0.33",
+      "version": "1.0.36",
       "license": "MIT",
       "tags": [
         "provider",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.dumate-gateway_1.0.33.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.dumate-gateway_1.0.36.zip",
       "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.dumate-gateway.png"
     },
     {
@@ -999,7 +999,7 @@
         "integration"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.sv-parser_1.0.9.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.sv-parser.png"
+      "logo": "https://raw.githubusercontent.com/liulei92/aiverse-plugins/main/sv-parser/assets/icon.png"
     },
     {
       "id": "liulei92.teleai-gateway",
@@ -1034,14 +1034,14 @@
       },
       "author": "liulei92",
       "repository": "https://github.com/liulei92/aiverse-plugins",
-      "version": "1.0.6",
+      "version": "1.0.8",
       "license": "MIT",
       "tags": [
         "provider",
         "tool"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.workbuddy-gateway_1.0.6.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.workbuddy-gateway.png"
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.workbuddy-gateway_1.0.8.zip",
+      "logo": "https://raw.githubusercontent.com/liulei92/aiverse-plugins/main/workbuddy-gateway/icons/icon.png"
     },
     {
       "id": "local.relay-spoof",
@@ -1334,7 +1334,7 @@
         "integration"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/vanta.gateway_1.0.203.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/vanta.gateway.png",
+      "logo": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/assets/vanta.gateway.png",
       "homepage": "https://github.com/Hye-steam/VantaCode"
     },
     {
@@ -1422,7 +1422,7 @@
         "tool"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.imbridge_1.6.2.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.imbridge.png",
+      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/imbridge/icons/icon.png",
       "homepage": "https://github.com/wxichen/aicode-plugins"
     },
     {

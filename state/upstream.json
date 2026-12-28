@@ -70,10 +70,11 @@
     "version": "0.9.1"
   },
   "demo.background-approval": {
+    "last_failure": "RETRY: 下载失败: HTTP 503: https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/demo.background-approval_1.1.1.zip",
     "patched": false,
     "sha256": "e09e45f34fa2215c6d8441d4a62bb79c0fff6a7b8be59df43e712d710b2a2965",
     "source": "Nox",
-    "stale_rounds": 0,
+    "stale_rounds": 1,
     "upstream_id": "demo.background-approval",
     "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/demo.background-approval_1.1.1.zip",
     "upstream_sha256": "e09e45f34fa2215c6d8441d4a62bb79c0fff6a7b8be59df43e712d710b2a2965",
@@ -90,20 +91,22 @@
     "version": "1.0.0"
   },
   "demo.chat-bridge": {
+    "last_failure": "RETRY: 下载失败: HTTP 503: https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/demo.chat-bridge_1.2.0.zip",
     "patched": false,
     "sha256": "9f5895f882d4cba26d1c41e8d47223273e4d1e793f1842679662a24bdcd87b88",
     "source": "Nox",
-    "stale_rounds": 0,
+    "stale_rounds": 1,
     "upstream_id": "demo.chat-bridge",
     "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/demo.chat-bridge_1.2.0.zip",
     "upstream_sha256": "9f5895f882d4cba26d1c41e8d47223273e4d1e793f1842679662a24bdcd87b88",
     "version": "1.2.0"
   },
   "demo.gallery": {
+    "last_failure": "RETRY: 下载失败: HTTP 503: https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/demo.gallery_1.1.0.zip",
     "patched": false,
     "sha256": "df298593d1476d1bc3df152fb8d02834c82586ae98b250986e2eb69aeac1d701",
     "source": "Nox",
-    "stale_rounds": 0,
+    "stale_rounds": 1,
     "upstream_id": "demo.gallery",
     "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/demo.gallery_1.1.0.zip",
     "upstream_sha256": "df298593d1476d1bc3df152fb8d02834c82586ae98b250986e2eb69aeac1d701",
@@ -280,10 +283,11 @@
     "version": "1.2.1"
   },
   "jinghan.dafeiyu-pet": {
+    "last_failure": "RETRY: 下载失败: HTTP 503: https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.dafeiyu-pet_2.9.1.zip",
     "patched": false,
     "sha256": "6ae6c946d010f9c3645554e982ebc559151add937baae0c08f7e6d4baea5c2ff",
     "source": "Nox",
-    "stale_rounds": 0,
+    "stale_rounds": 1,
     "upstream_id": "jinghan.dafeiyu-pet",
     "upstream_package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.dafeiyu-pet_2.9.1.zip",
     "upstream_sha256": "6ae6c946d010f9c3645554e982ebc559151add937baae0c08f7e6d4baea5c2ff",
@@ -441,13 +445,13 @@
   },
   "liulei92.dumate-gateway": {
     "patched": false,
-    "sha256": "e607c70b2bfdbde53c3a739172f9a7c6cc58115b8afb225e3bc9e9e28db45d24",
+    "sha256": "f6b89a57e6d727d613b74741d4e6533427a2cfa5743a19400f78982903234c1a",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.dumate-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "e607c70b2bfdbde53c3a739172f9a7c6cc58115b8afb225e3bc9e9e28db45d24",
-    "version": "1.0.33"
+    "upstream_sha256": "f6b89a57e6d727d613b74741d4e6533427a2cfa5743a19400f78982903234c1a",
+    "version": "1.0.36"
   },
   "liulei92.gpt-gateway": {
     "patched": false,
@@ -511,13 +515,13 @@
   },
   "liulei92.workbuddy-gateway": {
     "patched": false,
-    "sha256": "96fa3d1dbe602d2bfa143e4fc8c1e746c1ce616a53675c4d7f90ad42c4c73673",
+    "sha256": "cf091592e954ed6f58a120972662e093ff5a98bfb99045e649c3d6ac76f1f7ba",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.workbuddy-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "96fa3d1dbe602d2bfa143e4fc8c1e746c1ce616a53675c4d7f90ad42c4c73673",
-    "version": "1.0.6"
+    "upstream_sha256": "cf091592e954ed6f58a120972662e093ff5a98bfb99045e649c3d6ac76f1f7ba",
+    "version": "1.0.8"
   },
   "local.relay-spoof": {
     "patched": false,

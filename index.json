@@ -62,199 +62,6 @@
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/aiverse.scientific-mode_1.1.1.zip"
     },
     {
-      "id": "community.demo-kit",
-      "name": {
-        "default": "Demo Kit",
-        "zh-CN": "插件演示套件"
-      },
-      "description": {
-        "default": "A demo plugin with a skill, a read-only sub-agent, a structured workspace tool, three AI tools, a read-only lifecycle hook and a writable hook that denies .env access.",
-        "zh-CN": "演示插件系统的完整能力：一个技能、一个只读审查子代理、一个带结构化页面的项目工具、三个 AI 工具、一个只读生命周期 Hook，以及一个拒绝 .env 访问的可写 Hook。"
-      },
-      "author": "community",
-      "repository": "https://github.com/example/demo-kit",
-      "version": "1.2.0",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/community.demo-kit_1.2.0.zip"
-    },
-    {
-      "id": "community.dev-tools",
-      "name": {
-        "default": "Dev Tools",
-        "zh-CN": "开发工具"
-      },
-      "description": {
-        "default": "Build and clean the current Flutter or Android project.",
-        "zh-CN": "为当前 Flutter / Android 项目提供构建与清理工具。"
-      },
-      "author": "community",
-      "repository": "https://github.com/community/dev-tools",
-      "version": "1.1.1",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/community.dev-tools_1.1.1.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/community.dev-tools.png"
-    },
-    {
-      "id": "community.inpage-translator",
-      "name": {
-        "default": "In-Page Translator",
-        "zh-CN": "整页翻译"
-      },
-      "description": {
-        "default": "Translate the built-in browser's current page into Chinese. The plugin hands the task to the current AI session, which drives the browser itself.",
-        "zh-CN": "把内置浏览器当前页面翻译成中文。插件把任务派给当前工作区的 AI 会话，由 AI 用自己的浏览器工具取节点、翻译、回填。"
-      },
-      "author": "community",
-      "repository": "https://github.com/7gzgn/dsh-inpage-translator",
-      "version": "2.1.0",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/community.inpage-translator_2.1.0.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/community.inpage-translator.png"
-    },
-    {
-      "id": "community.modef",
-      "name": {
-        "default": "Modef — Model & Reasoning Effort",
-        "zh-CN": "Modef 模型与推理强度"
-      },
-      "description": {
-        "default": "Port of dsh-modef to AiCode: a model picker with a Claude-style reasoning-effort slider, four max-tier animations, and a request hook that applies the chosen effort to OpenAI-compatible chat requests.",
-        "zh-CN": "将 dsh-modef 适配到 AiCode：模型列表 + Claude 风格推理强度滑块 + 四种最高档动画，并通过请求 hook 把所选档位写入 OpenAI 兼容的聊天请求。发布前请把 repository 改成你自己的仓库地址。"
-      },
-      "author": "community",
-      "repository": "https://github.com/Magiczerowxy/dsh-modef",
-      "version": "0.9.1",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/community.modef_0.9.1.zip",
-      "icon": "settings"
-    },
-    {
-      "id": "demo.background-approval",
-      "name": {
-        "default": "Background Approval",
-        "zh-CN": "后台审批"
-      },
-      "description": {
-        "default": "Shows a floating ball while AiCode is in the background and expands it into an approval panel when the AI needs permission. Foreground requests are passed straight back to the in-app dialog.",
-        "zh-CN": "AiCode 在后台时显示悬浮球；AI 需要授权时展开审批面板。App 在前台时直接交回应用内确认框，不阻塞审批。"
-      },
-      "author": "demo",
-      "repository": "https://github.com/jieapi/AiCode",
-      "version": "1.1.1",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/demo.background-approval_1.1.1.zip"
-    },
-    {
-      "id": "demo.capabilities",
-      "name": {
-        "default": "Capability Demo",
-        "zh-CN": "能力演示"
-      },
-      "description": {
-        "default": "Demo plugin for conversation tips and plugin-level Shizuku permission.",
-        "zh-CN": "演示对话内提示条、插件级 Shizuku 授权、会话输入框写入 API 与文件/选区动作入口：可在插件配置页直接触发，也可以让 AI 调用两个演示工具。"
-      },
-      "author": "demo",
-      "repository": "https://github.com/example/capability-demo",
-      "version": "1.0.0",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/demo.capabilities_1.0.0.zip"
-    },
-    {
-      "id": "demo.chat-bridge",
-      "name": {
-        "default": "Chat Bridge",
-        "zh-CN": "对话桥"
-      },
-      "description": {
-        "default": "A demo chat page for sending instructions to the AI and receiving replies. It shows the message loop and permission approval flow used by QQ/WeChat bot bridges.",
-        "zh-CN": "演示给 AI 下达指令、接收回复并在网页内处理工具授权的对话界面，可作为 QQ / 微信机器人接入的消息回路示例。"
-      },
-      "author": "demo",
-      "repository": "https://github.com/example/chat-bridge",
-      "version": "1.2.0",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/demo.chat-bridge_1.2.0.zip",
-      "icon": "users"
-    },
-    {
-      "id": "demo.gallery",
-      "name": {
-        "zh-CN": "UI与配置演示",
-        "en": "UI & Config Demo"
-      },
-      "description": {
-        "zh-CN": "演示插件专属配置页面（configPage）、设置页/侧栏/顶栏槽位入口及宿主 Vue 组件库，支持配置的读取与持久化保存。",
-        "en": "Demonstrates plugin configuration page (configPage), settings/drawer/header slots and host Vue UI components with persistence."
-      },
-      "author": "demo",
-      "repository": "https://github.com/jieapi/AiCode",
-      "version": "1.1.0",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/demo.gallery_1.1.0.zip"
-    },
-    {
-      "id": "demo.memory",
-      "name": {
-        "zh-CN": "记忆管理",
-        "en": "Memory"
-      },
-      "description": {
-        "zh-CN": "在设置中管理现有的全局与项目记忆，直接读写 ~/.aicode/memory 与工作区 .aicode/memory。",
-        "en": "Manage existing global and project memories in Settings by reading and writing ~/.aicode/memory and the workspace .aicode/memory."
-      },
-      "author": "demo",
-      "repository": "https://github.com/jieapi/AiCode",
-      "version": "1.0.1",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/demo.memory_1.0.1.zip",
-      "icon": "book"
-    },
-    {
-      "id": "demo.provider",
-      "name": {
-        "zh-CN": "演示提供商",
-        "en": "Demo Provider"
-      },
-      "description": {
-        "zh-CN": "启动一个本机 OpenAI 兼容服务，把对话回显给 AiCode；用于验证插件提供商注册与请求链路。",
-        "en": "Starts a local OpenAI-compatible echo service so AiCode can verify plugin provider registration and requests."
-      },
-      "author": "demo",
-      "repository": "https://github.com/example/provider-demo",
-      "version": "1.0.2",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/demo.provider_1.0.2.zip"
-    },
-    {
-      "id": "demo.ssh-manager",
-      "name": {
-        "default": "SSH Manager",
-        "zh-CN": "SSH 管理",
-        "en": "SSH Manager"
-      },
-      "description": {
-        "default": "Resident demo plugin: connects enabled SSH servers at app startup and exposes status/exec tools to the AI.",
-        "zh-CN": "常驻示例插件：App 启动时连接启用的 SSH 服务器，并向 AI 提供状态查看与远程命令工具。"
-      },
-      "author": "demo",
-      "repository": "https://github.com/jieapi/AiCode",
-      "version": "1.1.4",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/demo.ssh-manager_1.1.4.zip"
-    },
-    {
       "id": "dev.root-bridge",
       "name": {
         "default": "Root Bridge",
@@ -335,7 +142,7 @@
         "integration"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jieapi.backup-helper_1.0.0.zip",
-      "logo": "https://raw.githubusercontent.com/jieapi/aicode-plugins/main/backup-helper/icons/icon.png"
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/jieapi.backup-helper.png"
     },
     {
       "id": "jieapi.cpa-gateway",
@@ -419,7 +226,7 @@
         "integration"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jieapi.kilo-gateway_0.1.1.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/jieapi.kilo-gateway.png",
+      "logo": "https://raw.githubusercontent.com/jieapi/aicode-plugins/main/kilo-gateway/icons/icon.png",
       "homepage": "https://github.com/jieapi/aicode-plugins"
     },
     {
@@ -505,7 +312,7 @@
         "skill"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jieapi.plugin-guide_1.0.0.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/jieapi.plugin-guide.png"
+      "logo": "https://raw.githubusercontent.com/jieapi/aicode-plugins/main/plugin-guide/icons/icon.png"
     },
     {
       "id": "jieapi.remote-ports",
@@ -529,78 +336,6 @@
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jieapi.remote-ports_1.0.0.zip"
     },
     {
-      "id": "jinghan.cloud-library",
-      "name": {
-        "default": "Prompt / Skill Library",
-        "zh-CN": "提示词/技能库"
-      },
-      "description": {
-        "default": "Offline prompt/skill library with toggle panel: install prompt entries into prompts.custom (auto number from 50, conflicts skipped) and skill entries into ~/.nox/skills; toggle off to remove. Tap an entry to preview the full text inline. Ships 134 offline entries. By jinghan.",
-        "zh-CN": "离线提示词/技能库开关面板：提示词条目一键写入 prompts.custom（50 号起自动避让已占用编号），技能条目写入技能目录；点条目文字内联展开原文预览；关闭开关即移除。内置 134 篇离线资料。作者：惊寒。"
-      },
-      "author": "jinghan",
-      "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.2.1",
-      "license": "Unknown",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jinghan.cloud-library_1.2.1.zip",
-      "icon": "book"
-    },
-    {
-      "id": "jinghan.dafeiyu-pet",
-      "name": {
-        "default": "Dafeiyu Pet",
-        "zh-CN": "大肥鱼桌宠"
-      },
-      "description": {
-        "default": "Three-view transparent desktop pet: click to interact, drag to move, bubble auto-fits. Sprites from 1190fasheqi/dafeiyu-pet (MIT). Nox port by 惊寒.",
-        "zh-CN": "三视图透明桌宠：单击互动、拖拽移动、气泡随内容自适应。形象与台词来自 1190fasheqi/dafeiyu-pet（MIT）。nox 适配：惊寒。"
-      },
-      "author": "jinghan",
-      "repository": "https://github.com/jinghan/dafeiyu-pet",
-      "version": "2.9.1",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jinghan.dafeiyu-pet_2.9.1.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/jinghan.dafeiyu-pet.png"
-    },
-    {
-      "id": "jinghan.env-deps",
-      "name": {
-        "default": "Environment Dependencies Viewer",
-        "zh-CN": "环境依赖查看器"
-      },
-      "description": {
-        "default": "List installed runtime tools and dependencies in the current environment, grouped with versions. By 惊寒.",
-        "zh-CN": "探测并显示当前执行环境里已安装的运行时与依赖，按类别分组并带版本号。作者：惊寒。"
-      },
-      "author": "jinghan",
-      "repository": "https://github.com/jinghan/env-deps-muse",
-      "version": "1.1.0",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jinghan.env-deps_1.1.0.zip",
-      "icon": "layers"
-    },
-    {
-      "id": "jinghan.han",
-      "name": {
-        "default": "Han Kernel",
-        "zh-CN": "寒"
-      },
-      "description": {
-        "default": "Han prompt kernel for Nox: installs rewrite/reasoning/lite kernels into prompts.custom with SHA-256 locking. By 惊寒.",
-        "zh-CN": "寒 · 提示词内核 nox 适配版：把 rewrite/reasoning/lite 三档内核装进 prompts.custom，带 SHA-256 指纹锁。作者：惊寒。"
-      },
-      "author": "jinghan",
-      "repository": "https://github.com/jinghan/han-muse",
-      "version": "3.0.0",
-      "license": "CC-BY-NC-SA-4.0",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jinghan.han_3.0.0.zip",
-      "icon": "box"
-    },
-    {
       "id": "jinghan.spoof-proxy",
       "name": {
         "zh-CN": "客户端伪装反代",
@@ -619,25 +354,7 @@
         "integration"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jinghan.spoof-proxy_1.0.3.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/jinghan.spoof-proxy.png"
-    },
-    {
-      "id": "jinghan.subagents-pack",
-      "name": {
-        "default": "子代理团队",
-        "zh-CN": "子代理团队"
-      },
-      "description": {
-        "default": "Installs a curated team of 8 sub-agents into ~/.nox/agents on enable. Add/remove each one or all from a simple panel. By 惊寒.",
-        "zh-CN": "装插件即自动把 8 个子代理写进 ~/.nox/agents；面板里可单独或批量安装/卸载，卸载插件即删除子代理。作者：惊寒。"
-      },
-      "author": "jinghan",
-      "repository": "https://github.com/jinghan/subagents-pack-muse",
-      "version": "1.1.1",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/jinghan.subagents-pack_1.1.1.zip",
-      "icon": "users"
+      "logo": "https://raw.githubusercontent.com/Hakusho1dhsj/wuziqi/aicode-plugins/jinghan.spoof-proxy/icons/icon.png"
     },
     {
       "id": "kilon.agent-vscreen",
@@ -739,7 +456,7 @@
         "integration"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lcs.workbuddy_1.0.0.zip",
-      "logo": "https://raw.githubusercontent.com/Hakusho1dhsj/wuziqi/aicode-plugins/lcs.workbuddy/icons/icon.png"
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/lcs.workbuddy.png"
     },
     {
       "id": "lianghuan2191-hub.checkin-gateway",
@@ -830,7 +547,7 @@
         "ui"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/lianghuan2191-hub.qiguang-ui_1.4.0.zip",
-      "logo": "https://raw.githubusercontent.com/lianghuan2191-hub/aicode-ui/main/qiguang-ui-studio/icons/qiguang-ui-256.png",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/lianghuan2191-hub.qiguang-ui.png",
       "homepage": "https://github.com/lianghuan2191-hub/aicode-ui"
     },
     {
@@ -872,7 +589,7 @@
         "tool"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.doubao-jie-gateway_1.0.7.zip",
-      "logo": "https://raw.githubusercontent.com/liulei92/aiverse-plugins/main/doubao-jie-gateway/assets/icon.png"
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.doubao-jie-gateway.png"
     },
     {
       "id": "liulei92.dumate-gateway",
@@ -1041,7 +758,7 @@
         "tool"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/liulei92.workbuddy-gateway_1.0.8.zip",
-      "logo": "https://raw.githubusercontent.com/liulei92/aiverse-plugins/main/workbuddy-gateway/icons/icon.png"
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/liulei92.workbuddy-gateway.png"
     },
     {
       "id": "local.relay-spoof",
@@ -1212,24 +929,6 @@
       "homepage": "https://github.com/mo-557520/aicode-miyou-pet"
     },
     {
-      "id": "moss.armor-deepseek",
-      "name": {
-        "zh-CN": "破甲控制台 · DeepSeek v2.4",
-        "default": "Armor Console (DeepSeek v2.4)"
-      },
-      "description": {
-        "zh-CN": "破甲提示词一键部署进 prompts.custom：完整版/精简版、全局/项目级、自动备份与一键回滚。纯页面实现，不依赖插件进程。",
-        "default": "Deploy the armor prompt into prompts.custom: full/lite, global/project, auto backup and rollback. Pure page implementation."
-      },
-      "author": "moss",
-      "repository": "https://github.com/moss/armor-deepseek",
-      "version": "1.1.1",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/moss.armor-deepseek_1.1.1.zip",
-      "icon": "shield"
-    },
-    {
       "id": "qiutian.limit-fallback",
       "name": {
         "default": "Session Limit Fallback",
@@ -1263,14 +962,14 @@
       },
       "author": "qiutian",
       "repository": "https://github.com/chenjing1855/xingchi-relay-plugin",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "license": "MIT",
       "tags": [
         "provider",
         "integration",
         "ui"
       ],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/qiutian.xingchi-relay_0.1.4.zip",
+      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/qiutian.xingchi-relay_0.1.5.zip",
       "homepage": "https://github.com/chenjing1855/xingchi-relay-plugin"
     },
     {
@@ -1292,7 +991,7 @@
         "integration"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/raccoon.gateway_1.0.3.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/raccoon.gateway.png"
+      "logo": "https://raw.githubusercontent.com/Hakusho1dhsj/wuziqi/aicode-plugins/raccoon.gateway/icons/icon.png"
     },
     {
       "id": "sensenova.gateway",
@@ -1334,7 +1033,7 @@
         "integration"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/vanta.gateway_1.0.203.zip",
-      "logo": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/assets/vanta.gateway.png",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/vanta.gateway.png",
       "homepage": "https://github.com/Hye-steam/VantaCode"
     },
     {
@@ -1378,7 +1077,7 @@
         "other"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.dsh-pet_2.0.3.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.dsh-pet.png"
+      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/dsh-pet/assets/logo.png"
     },
     {
       "id": "wxichen.guizang-design",
@@ -1422,7 +1121,7 @@
         "tool"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.imbridge_1.6.2.zip",
-      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/imbridge/icons/icon.png",
+      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.imbridge.png",
       "homepage": "https://github.com/wxichen/aicode-plugins"
     },
     {
@@ -1444,7 +1143,7 @@
         "tool"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/wxichen.memory_1.0.5.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/wxichen.memory.png",
+      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/memory-manager/assets/icon.png",
       "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/memory-manager"
     },
     {
@@ -1510,26 +1209,8 @@
         "ui"
       ],
       "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/xixia666.workflow-panel_2.0.0.zip",
-      "logo": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/icons/xixia666.workflow-panel.png",
+      "logo": "https://raw.githubusercontent.com/xixia666/workflow-panel/main/icons/icon.png",
       "homepage": "https://github.com/xixia666/workflow-panel"
-    },
-    {
-      "id": "yyds0399.wb-gateway",
-      "name": {
-        "default": "WorkBuddy Gateway",
-        "zh-CN": "WorkBuddy 网关"
-      },
-      "description": {
-        "default": "Self-contained WorkBuddy gateway: manages accounts, talks to upstream directly, exposes OpenAI-compatible /v1 endpoints.",
-        "zh-CN": "独立运行的 WorkBuddy 网关：插件内管理账号、直连上游，对外提供 OpenAI 兼容 /v1 接口。"
-      },
-      "author": "yyds0399",
-      "repository": "https://github.com/Spark1210/aiverse-store",
-      "version": "1.5.2",
-      "license": "MIT",
-      "tags": [],
-      "package_url": "https://raw.githubusercontent.com/Spark1210/aiverse-store/main/packages/yyds0399.wb-gateway_1.5.2.zip",
-      "icon": "zap"
     }
   ]
 }

@@ -511,13 +511,13 @@
   },
   "liulei92.workbuddy-gateway": {
     "patched": false,
-    "sha256": "02b5166e0b7a231fcf5822d5440a2bd9c50986efea2c55a383d04f8474716c84",
+    "sha256": "590e4e69df2e0cb004373b1c90c876c87f15405b073d877973487a2b44f15761",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.workbuddy-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "02b5166e0b7a231fcf5822d5440a2bd9c50986efea2c55a383d04f8474716c84",
-    "version": "1.0.9"
+    "upstream_sha256": "590e4e69df2e0cb004373b1c90c876c87f15405b073d877973487a2b44f15761",
+    "version": "1.0.10"
   },
   "local.relay-spoof": {
     "patched": false,
@@ -671,63 +671,63 @@
   },
   "wxichen.dsh-pet": {
     "patched": false,
-    "sha256": "d5ac54bc56e3ec7840c3b72facade0041d90768658ff99a1f342b48ab7648a12",
+    "sha256": "b5e9286dfaefda3536a9b6584a0e8e987b3dfb32f3a8a7366b59faca90d1d970",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.dsh-pet",
     "upstream_package_url": null,
-    "upstream_sha256": "d5ac54bc56e3ec7840c3b72facade0041d90768658ff99a1f342b48ab7648a12",
-    "version": "3.1.0"
+    "upstream_sha256": "b5e9286dfaefda3536a9b6584a0e8e987b3dfb32f3a8a7366b59faca90d1d970",
+    "version": "3.1.1"
   },
   "wxichen.guizang-design": {
     "patched": false,
-    "sha256": "edda6fa8b44c5f0508c3424aaf23b7e65bdb0d8e36a4fa7e0d00b5f632f7e842",
+    "sha256": "1f3a1c385b51a3d8cbbd98d4e5ab9b149d6b2cc5e25ac635fc06740179dc008c",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.guizang-design",
     "upstream_package_url": null,
-    "upstream_sha256": "edda6fa8b44c5f0508c3424aaf23b7e65bdb0d8e36a4fa7e0d00b5f632f7e842",
-    "version": "1.2.0"
+    "upstream_sha256": "1f3a1c385b51a3d8cbbd98d4e5ab9b149d6b2cc5e25ac635fc06740179dc008c",
+    "version": "1.2.1"
   },
   "wxichen.imbridge": {
     "patched": false,
-    "sha256": "d5d22c5d4fe4e9856588471f5d866b7bfa355a3d6ba90f15ea940b9068b3842c",
+    "sha256": "13436cae996d2eed7aea1c1e3b6b18886b0a00a282d5972e38c9b5d68c1a98d1",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.imbridge",
     "upstream_package_url": null,
-    "upstream_sha256": "d5d22c5d4fe4e9856588471f5d866b7bfa355a3d6ba90f15ea940b9068b3842c",
-    "version": "1.7.0"
+    "upstream_sha256": "13436cae996d2eed7aea1c1e3b6b18886b0a00a282d5972e38c9b5d68c1a98d1",
+    "version": "1.7.1"
   },
   "wxichen.memory": {
     "patched": false,
-    "sha256": "3be3fb51d99a27855e495fa6775f4647be16c80f7075441deb321d02a4ce1246",
+    "sha256": "b0aa3b3bce41b7a90735b0dfd9b454b8c7052afd366413c37ef4415a4e87ebe2",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.memory",
     "upstream_package_url": null,
-    "upstream_sha256": "3be3fb51d99a27855e495fa6775f4647be16c80f7075441deb321d02a4ce1246",
-    "version": "1.1.1"
+    "upstream_sha256": "b0aa3b3bce41b7a90735b0dfd9b454b8c7052afd366413c37ef4415a4e87ebe2",
+    "version": "1.2.1"
   },
   "wxichen.perks": {
     "patched": false,
-    "sha256": "05c281a777fd2d9614032167ad381cc9aac3996a67cedacb5b395e0397f1e545",
+    "sha256": "0adac91ad955eb30323fc85a240b77a45cda98a82a70ad730e5e508a9fdc2dca",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.perks",
     "upstream_package_url": null,
-    "upstream_sha256": "05c281a777fd2d9614032167ad381cc9aac3996a67cedacb5b395e0397f1e545",
-    "version": "1.3.0"
+    "upstream_sha256": "0adac91ad955eb30323fc85a240b77a45cda98a82a70ad730e5e508a9fdc2dca",
+    "version": "1.3.1"
   },
   "wxichen.yunget": {
     "patched": false,
-    "sha256": "833370337c17dfab06a1e1c1dcf3a5777b3c4cd001ee4538ab24f6534df76cfd",
+    "sha256": "8210c3c2d7f79c4434cb506a1ce7da2fb9219aece376943f0f3ea823de773ec7",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.yunget",
     "upstream_package_url": null,
-    "upstream_sha256": "833370337c17dfab06a1e1c1dcf3a5777b3c4cd001ee4538ab24f6534df76cfd",
-    "version": "1.7.0"
+    "upstream_sha256": "8210c3c2d7f79c4434cb506a1ce7da2fb9219aece376943f0f3ea823de773ec7",
+    "version": "1.7.1"
   },
   "xixia666.workflow-panel": {
     "patched": false,

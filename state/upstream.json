@@ -511,13 +511,13 @@
   },
   "liulei92.workbuddy-gateway": {
     "patched": false,
-    "sha256": "da5c1148da58d4ac485154422a790029f2a605257b1c980c2c9d2d6bdb205de9",
+    "sha256": "b7e6f4e7be74acd77c89cc4998c168274e509c91b4d8d644f149996aed5af12c",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.workbuddy-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "da5c1148da58d4ac485154422a790029f2a605257b1c980c2c9d2d6bdb205de9",
-    "version": "1.0.13"
+    "upstream_sha256": "b7e6f4e7be74acd77c89cc4998c168274e509c91b4d8d644f149996aed5af12c",
+    "version": "1.0.15"
   },
   "local.relay-spoof": {
     "patched": false,
@@ -560,10 +560,11 @@
     "version": "3.1.3"
   },
   "mi.spoof-proxy": {
+    "last_failure": "REJECT: description.default 非法",
     "patched": false,
     "sha256": "9ccc5b5527aa9788f1aab64bd09dfe3b6bd35c6e5cf3f9e9bfb5eda5251c388a",
     "source": "AiCode",
-    "stale_rounds": 0,
+    "stale_rounds": 1,
     "upstream_id": "mi.spoof-proxy",
     "upstream_package_url": null,
     "upstream_sha256": "9ccc5b5527aa9788f1aab64bd09dfe3b6bd35c6e5cf3f9e9bfb5eda5251c388a",
@@ -691,13 +692,13 @@
   },
   "wxichen.imbridge": {
     "patched": false,
-    "sha256": "5bb17584dc321e81958686396fd9ff67ed9ddeefc23d21f10cd373065a29cfbc",
+    "sha256": "e33e0d153dfcdc7fd2d3b5773f487492e211d6c20ce0a5e59f0ecf4360f25adf",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.imbridge",
     "upstream_package_url": null,
-    "upstream_sha256": "5bb17584dc321e81958686396fd9ff67ed9ddeefc23d21f10cd373065a29cfbc",
-    "version": "1.7.2"
+    "upstream_sha256": "e33e0d153dfcdc7fd2d3b5773f487492e211d6c20ce0a5e59f0ecf4360f25adf",
+    "version": "1.7.3"
   },
   "wxichen.memory": {
     "patched": false,
@@ -711,13 +712,13 @@
   },
   "wxichen.perks": {
     "patched": false,
-    "sha256": "9d976521c33071a2475455ec29080a532538c7e229a4b1b53713b36102823f2e",
+    "sha256": "b1f353a9e173c552db51939f06bbca081b9176066742dfd78df0662ad79dcec0",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.perks",
     "upstream_package_url": null,
-    "upstream_sha256": "9d976521c33071a2475455ec29080a532538c7e229a4b1b53713b36102823f2e",
-    "version": "1.3.2"
+    "upstream_sha256": "b1f353a9e173c552db51939f06bbca081b9176066742dfd78df0662ad79dcec0",
+    "version": "1.3.8"
   },
   "wxichen.yunget": {
     "patched": false,

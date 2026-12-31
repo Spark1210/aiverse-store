@@ -511,13 +511,13 @@
   },
   "liulei92.workbuddy-gateway": {
     "patched": false,
-    "sha256": "b7e6f4e7be74acd77c89cc4998c168274e509c91b4d8d644f149996aed5af12c",
+    "sha256": "02a718c514749337336e8481c5f6f8b87c46ec066ecfe8aa403d6fd6612783ef",
     "source": "liulei92",
     "stale_rounds": 0,
     "upstream_id": "liulei92.workbuddy-gateway",
     "upstream_package_url": null,
-    "upstream_sha256": "b7e6f4e7be74acd77c89cc4998c168274e509c91b4d8d644f149996aed5af12c",
-    "version": "1.0.15"
+    "upstream_sha256": "02a718c514749337336e8481c5f6f8b87c46ec066ecfe8aa403d6fd6612783ef",
+    "version": "1.0.18"
   },
   "local.relay-spoof": {
     "patched": false,
@@ -560,15 +560,14 @@
     "version": "3.1.3"
   },
   "mi.spoof-proxy": {
-    "last_failure": "REJECT: description.default 非法",
     "patched": false,
-    "sha256": "9ccc5b5527aa9788f1aab64bd09dfe3b6bd35c6e5cf3f9e9bfb5eda5251c388a",
+    "sha256": "82a4ba6a4e5a53b6d30369b801f1c43ecc41afd62b891b6be6f718a9477b6fad",
     "source": "AiCode",
-    "stale_rounds": 1,
+    "stale_rounds": 0,
     "upstream_id": "mi.spoof-proxy",
     "upstream_package_url": null,
-    "upstream_sha256": "9ccc5b5527aa9788f1aab64bd09dfe3b6bd35c6e5cf3f9e9bfb5eda5251c388a",
-    "version": "1.2.76"
+    "upstream_sha256": "82a4ba6a4e5a53b6d30369b801f1c43ecc41afd62b891b6be6f718a9477b6fad",
+    "version": "1.2.102"
   },
   "mira-dawn.dsh-purge": {
     "patched": false,
@@ -712,13 +711,13 @@
   },
   "wxichen.perks": {
     "patched": false,
-    "sha256": "b1f353a9e173c552db51939f06bbca081b9176066742dfd78df0662ad79dcec0",
+    "sha256": "ff35872a953fdbafef7cba8ec1eb71e211312c21d31a7992251db72257966ccc",
     "source": "AiCode",
     "stale_rounds": 0,
     "upstream_id": "wxichen.perks",
     "upstream_package_url": null,
-    "upstream_sha256": "b1f353a9e173c552db51939f06bbca081b9176066742dfd78df0662ad79dcec0",
-    "version": "1.3.8"
+    "upstream_sha256": "ff35872a953fdbafef7cba8ec1eb71e211312c21d31a7992251db72257966ccc",
+    "version": "1.3.10"
   },
   "wxichen.yunget": {
     "patched": false,
